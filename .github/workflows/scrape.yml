@@ -14,12 +14,28 @@ jobs:
       - uses: actions/setup-python@v6
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
-      - name: Scrape (saves every ~15 min)
+      - name: Scrape (saves every ~15 min, starts the mailer hourly)
         shell: bash
+        env:
+          MAILER_TOKEN: ${{ secrets.MAILER_DISPATCH_TOKEN }}
         run: |
           git config user.name "hr-scraper-bot"
           git config user.email "hr-scraper-bot@users.noreply.github.com"
+          last=0
+          kick() {  # start the private mailer hourly in its sending hours (Mon-Fri 10:30-18:00 IST, Sat 12:00 IST)
+            [ -z "$MAILER_TOKEN" ] && return
+            d=$(TZ=Asia/Kolkata date +%u); hm=$(TZ=Asia/Kolkata date +%H%M); now=$(date +%s)
+            if { [ "$d" -le 5 ] && [ "$hm" -ge 1030 ] && [ "$hm" -lt 1800 ]; } || { [ "$d" = 6 ] && [ "$hm" -ge 1200 ] && [ "$hm" -lt 1230 ]; }; then
+              if [ $((now - last)) -ge 3300 ]; then
+                code=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H "Authorization: Bearer $MAILER_TOKEN" \
+                  -H "Accept: application/vnd.github+json" \
+                  https://api.github.com/repos/shenilsurani99-lgtm/hr-mailer/actions/workflows/outreach.yml/dispatches -d '{"ref":"main"}')
+                echo "started mailer: HTTP $code (204 = ok)"; [ "$code" = 204 ] && last=$now
+              fi
+            fi
+          }
           for i in $(seq 1 21); do
+            kick
             python scrape.py 900 2>&1 | tail -3 | tee -a "$GITHUB_STEP_SUMMARY" || true
             git add data/scraper.db data/contacts.json
             git commit -qm "scrape $(date -u +%F_%H%M)" || true
