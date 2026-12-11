@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-11T12:42:26",
+"updated": "2026-12-11T12:56:54",
 "stats": {
 "companies": 1624,
-"waiting_to_search": 27,
+"waiting_to_search": 0,
 "no_email": 21,
-"with_email": 1573
+"with_email": 1600
 },
 "contacts": [
 {
@@ -15666,6 +15666,267 @@
 "name": "Snowflake",
 "domain": "snowflake.tech",
 "co_source": "remoteok"
+},
+{
+"email": "askpeople@clickup.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-11T12:42:56",
+"name": "Clickup",
+"domain": "clickup.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@esendex.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:06",
+"name": "Esendex",
+"domain": "esendex.com",
+"co_source": "remoteok"
+},
+{
+"email": "info@researchgate.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:06",
+"name": "Researchgate",
+"domain": "researchgate.in",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@clarium.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:07",
+"name": "Clarium",
+"domain": "clarium.com",
+"co_source": "remoteok"
+},
+{
+"email": "contact@glimmer.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:10",
+"name": "Glimmer",
+"domain": "glimmer.io",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@kraken.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:11",
+"name": "Kraken",
+"domain": "kraken.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@bigblue.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:12",
+"name": "Bigblue",
+"domain": "bigblue.io",
+"co_source": "arbeitnow"
+},
+{
+"email": "contact@spiralyze.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:12",
+"name": "Spiralyze",
+"domain": "spiralyze.com",
+"co_source": "remoteok"
+},
+{
+"email": "pr@jfrog.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:13",
+"name": "Jfrog",
+"domain": "jfrog.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "copyright@jfrog.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:13",
+"name": "Jfrog",
+"domain": "jfrog.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@miratech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:13",
+"name": "Miratech",
+"domain": "miratech.com",
+"co_source": "remoteok"
+},
+{
+"email": "careers@busright.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:13",
+"name": "BusRight",
+"domain": "busright.com",
+"co_source": "remoteok"
+},
+{
+"email": "careers@impruvon.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:15",
+"name": "Impruvon",
+"domain": "impruvon.com",
+"co_source": "remoteok"
+},
+{
+"email": "careers@cohere.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:15",
+"name": "Cohere",
+"domain": "cohere.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@soracom.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:15",
+"name": "Soracom",
+"domain": "soracom.io",
+"co_source": "arbeitnow"
+},
+{
+"email": "tara.shahnavaz@netlight.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:21",
+"name": "Netlight",
+"domain": "netlight.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "info@netlight.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:21",
+"name": "Netlight",
+"domain": "netlight.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@clariness.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:22",
+"name": "Clariness GmbH",
+"domain": "clariness.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@elastic.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:34",
+"name": "Elastic",
+"domain": "elastic.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@lastpass.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:39",
+"name": "LastPass",
+"domain": "lastpass.com",
+"co_source": "remoteok"
+},
+{
+"email": "careers@walkme.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-11T12:44:43",
+"name": "Walkme",
+"domain": "walkme.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@skdse.app",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:45:43",
+"name": "Skdse",
+"domain": "skdse.app",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@almedia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:45:47",
+"name": "Almedia",
+"domain": "almedia.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@taxfix.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:45:50",
+"name": "Taxfix",
+"domain": "taxfix.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@kirbygroupengineering.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:45:50",
+"name": "Kirbygroupengineering",
+"domain": "kirbygroupengineering.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@hellofresh.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:45:58",
+"name": "hellofresh",
+"domain": "hellofresh.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@apryse.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:45:58",
+"name": "Apryse",
+"domain": "apryse.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "hello@paragonfitwear.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-11T12:46:05",
+"name": "Paragon Partners GmbH",
+"domain": "paragonfitwear.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@ralph.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-11T12:46:09",
+"name": "Ralph",
+"domain": "ralph.ai",
+"co_source": "arbeitnow"
 }
 ]
 }
