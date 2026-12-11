@@ -78,6 +78,12 @@ FREE_MAIL = ("gmail.com", "googlemail.com", "yahoo.", "hotmail.", "outlook.com",
              "protonmail.", "proton.me", "aol.com", "gmx.", "zoho.com", "yandex.", "mail.com", "hey.com", "fastmail.")
 
 
+import re as _re
+# Universities, schools, government and military: not companies.
+NOT_COMPANY = _re.compile(r"(\.edu|\.ac\.[a-z]{2}|\.edu\.[a-z]{2}|\.gov|\.gov\.[a-z]{2}|\.mil|\.nic\.in|\.k12\.[a-z.]+|\.sch\.[a-z]{2})$"
+                         r"|(^|\.)(univ|university|college|school)[a-z-]*\.", _re.I)
+
+
 def cleanup():
     """Remove contacts that must never be emailed: job seekers, personal mailboxes, job-board domains."""
     from .web import is_aggregator
@@ -95,9 +101,10 @@ def cleanup():
             c.execute("INSERT INTO kv(k,v) VALUES('hn_purged_v2','1')")
         bad_co = [r[0] for r in c.execute(
             "SELECT id FROM companies WHERE name LIKE 'Location:%' OR name LIKE '%Willing to relocate%' "
-            "OR name LIKE 'Remote:%' OR name LIKE '%SEEKING WORK%' OR name LIKE '%Technologies:%'")]
+            "OR name LIKE 'Remote:%' OR name LIKE '%SEEKING WORK%' OR name LIKE '%Technologies:%' "
+            "OR name LIKE '%University%' OR name LIKE '%College%' OR name LIKE '%School of%' OR name LIKE '%Government%'")]
         for cid, dom in c.execute("SELECT id, domain FROM companies WHERE status!='skip'").fetchall():
-            if is_aggregator(dom):
+            if is_aggregator(dom) or NOT_COMPANY.search(dom or ""):
                 bad_co.append(cid)
         n1 = 0
         if bad_co:
@@ -107,7 +114,7 @@ def cleanup():
         n2 = 0
         for cid, email in c.execute("SELECT id, email FROM contacts WHERE status='new'").fetchall():
             dom = email.split("@")[-1]
-            if any(dom.startswith(f) or dom == f for f in FREE_MAIL):
+            if any(dom.startswith(f) or dom == f for f in FREE_MAIL) or NOT_COMPANY.search(dom):
                 c.execute("UPDATE contacts SET status='unsub' WHERE id=?", (cid,))
                 n2 += 1
     if n1 or n2:
