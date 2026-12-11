@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-11T14:22:38",
+"updated": "2026-12-11T14:36:56",
 "stats": {
 "companies": 1624,
 "waiting_to_search": 0,
 "no_email": 21,
-"with_email": 1600
+"with_email": 1597
 },
 "contacts": [
 {
@@ -95,15 +95,6 @@
 "created_at": "2026-12-11T10:04:10",
 "name": "Lyra",
 "domain": "lyraspace.co",
-"co_source": "hn-hiring"
-},
-{
-"email": "tracyt28@uw.edu",
-"confidence": 95,
-"source": "hn",
-"created_at": "2026-12-11T10:04:10",
-"name": "Applied Physics Laboratory University of Washington",
-"domain": "uw.edu",
 "co_source": "hn-hiring"
 },
 {
@@ -4697,24 +4688,6 @@
 "co_source": "yc"
 },
 {
-"email": "study@turingcollege.com",
-"confidence": 50,
-"source": "crawl",
-"created_at": "2026-12-11T10:45:14",
-"name": "Turing College",
-"domain": "turingcollege.com",
-"co_source": "yc"
-},
-{
-"email": "lukas@turingcollege.com",
-"confidence": 50,
-"source": "crawl",
-"created_at": "2026-12-11T10:45:14",
-"name": "Turing College",
-"domain": "turingcollege.com",
-"co_source": "yc"
-},
-{
 "email": "careers@jiga.io",
 "confidence": 55,
 "source": "crawl",
@@ -4982,15 +4955,6 @@
 "created_at": "2026-12-11T10:47:35",
 "name": "Varos",
 "domain": "varos.com",
-"co_source": "yc"
-},
-{
-"email": "admissions@algouniversity.com",
-"confidence": 50,
-"source": "crawl",
-"created_at": "2026-12-11T10:47:41",
-"name": "AlgoUniversity",
-"domain": "algouniversity.com",
 "co_source": "yc"
 },
 {
