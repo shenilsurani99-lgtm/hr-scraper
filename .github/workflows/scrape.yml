@@ -1,0 +1,31 @@
+name: scrape
+on:
+  schedule:
+    - cron: "23 */6 * * *"   # safety net; normally each run starts the next one
+  workflow_dispatch: {}
+concurrency: { group: scrape, cancel-in-progress: false }
+permissions: { contents: write, actions: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Scrape (saves every ~15 min)
+        shell: bash
+        run: |
+          git config user.name "hr-scraper-bot"
+          git config user.email "hr-scraper-bot@users.noreply.github.com"
+          for i in $(seq 1 21); do
+            python scrape.py 900 2>&1 | tail -3 | tee -a "$GITHUB_STEP_SUMMARY" || true
+            git add data/scraper.db data/contacts.json
+            git commit -qm "scrape $(date -u +%F_%H%M)" || true
+            for k in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 5; done
+          done
+      - name: Start the next run
+        if: always()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run scrape.yml --ref main

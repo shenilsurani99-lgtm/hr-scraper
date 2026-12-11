@@ -1,0 +1,123 @@
+# Public scraper settings. No personal data here.
+profile:
+  target_roles:
+  - MarTech
+  - Marketing Technology
+  - Marketing Automation
+  - Marketing Operations
+  - HubSpot
+  - CRM Manager
+  - Revenue Operations
+  - Growth Marketing
+  - Lifecycle Marketing
+  - Email Marketing
+  - Demand Generation
+  - Automation Specialist
+  require_role_match: false
+  target_industries:
+  - SaaS
+  - B2B software
+  - fintech
+  - e-commerce
+  - D2C brand
+  - edtech
+  - healthtech
+  - AI
+  - marketing agency
+  - digital agency
+  - IT services
+  - cybersecurity
+  - cloud consulting
+  - Microsoft partner
+  - HubSpot partner
+  - martech
+  - adtech
+  - logistics tech
+  - proptech
+  - travel tech
+  - gaming
+  - media
+  - consumer app
+  - HR tech
+  - legal tech
+  role_keywords:
+  - martech
+  - marketing technolog
+  - marketing automation
+  - marketing operations
+  - marketing ops
+  - mops
+  - hubspot
+  - crm
+  - revenue operations
+  - revops
+  - growth
+  - lifecycle
+  - email marketing
+  - demand gen
+  - campaign
+  - automation specialist
+  - automation engineer
+  - no-code
+  - n8n
+  - marketing analyst
+  - marketing manager
+  - marketing specialist
+  - marketing executive
+  - digital marketing
+  - performance marketing
+  - product marketing
+  - gtm
+  - go-to-market
+  - crm admin
+  - marketing engineer
+  - retention marketing
+  exclude_keywords:
+  - director
+  - 'vp '
+  - vice president
+  - head of
+  - chief
+  - principal
+  - intern
+  - sales executive
+  - account executive
+  - field sales
+  - telesales
+  - nurse
+  - teacher
+  locations: []
+  search_locations:
+  - ''
+  - remote
+  - India
+  - Mumbai
+  - Bengaluru
+  - USA
+  - UK
+  - Germany
+  - Singapore
+  - Dubai
+  - Canada
+  - Netherlands
+  - Australia
+sending:
+  max_per_company: 2
+finder:
+  pages:
+  - ''
+  - careers
+  - career
+  - jobs
+  - contact
+  - contact-us
+  - about
+  - about-us
+  - team
+  - join-us
+  - work-with-us
+  use_search: true
+  generic_fallback: true
+  request_delay_sec: 2
+  max_pages: 12
+  smtp_verify: false
