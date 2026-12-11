@@ -23,15 +23,17 @@ def new_count():
         return c.execute("SELECT COUNT(*) FROM companies WHERE status='new'").fetchone()[0]
 
 # Discovery in its own thread so the queue never runs dry.
+stop = threading.Event()
+
 def discover_loop():
-    while time.time() < end - 60:
+    while time.time() < end - 60 and not stop.is_set():
         if new_count() < 300:
             try:
                 discover.tick(n_queries=2)
             except Exception as e:
                 db.log("error", f"discover: {e}")
         else:
-            time.sleep(20)
+            stop.wait(20)
 
 dt = threading.Thread(target=discover_loop, daemon=True)
 dt.start()
@@ -44,6 +46,9 @@ while time.time() < end - 45:
     for t in ts:
         t.join(timeout=max(1, end - time.time()))
     searched += st[0]; found += st[1]
+
+stop.set()
+dt.join(timeout=180)  # let discovery finish its write before we save
 
 # Export for the private sender.
 with db.conn() as c:

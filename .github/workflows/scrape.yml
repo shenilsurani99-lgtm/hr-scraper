@@ -37,9 +37,10 @@ jobs:
           for i in $(seq 1 21); do
             kick
             python scrape.py 900 2>&1 | tail -3 | tee -a "$GITHUB_STEP_SUMMARY" || true
-            git add data/scraper.db data/contacts.json
+            git status --short | head -5
+            git add -A data
             git commit -qm "scrape $(date -u +%F_%H%M)" || true
-            for k in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 5; done
+            for k in 1 2 3; do git pull -q --rebase --autostash -X theirs origin main && git push -q && echo "saved" && break; sleep 5; done
           done
       - name: Start the next run
         if: always()
