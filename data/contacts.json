@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-13T09:59:38",
+"updated": "2026-12-13T10:14:07",
 "stats": {
-"companies": 1714,
+"companies": 1752,
 "waiting_to_search": 0,
 "no_email": 21,
-"with_email": 1687
+"with_email": 1725
 },
 "contacts": [
 {
@@ -16764,6 +16764,402 @@
 "name": "Dashlane",
 "domain": "dashlane.com",
 "co_source": "arbeitnow"
+},
+{
+"email": "subpoenas@paxos.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-13T10:05:59",
+"name": "Paxos",
+"domain": "paxos.com",
+"co_source": "remoteok"
+},
+{
+"email": "careers@datadog.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:06:02",
+"name": "Datadog",
+"domain": "datadog.com",
+"co_source": "remoteok"
+},
+{
+"email": "careers@qualtrics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:06:07",
+"name": "Qualtrics",
+"domain": "qualtrics.com",
+"co_source": "remoteok"
+},
+{
+"email": "care@lyrahealth.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-13T10:06:10",
+"name": "Lyra Health",
+"domain": "lyrahealth.com",
+"co_source": "remoteok"
+},
+{
+"email": "channels@lyrahealth.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-13T10:06:10",
+"name": "Lyra Health",
+"domain": "lyrahealth.com",
+"co_source": "remoteok"
+},
+{
+"email": "info@salsify.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-13T10:06:14",
+"name": "Salsify",
+"domain": "salsify.com",
+"co_source": "remoteok"
+},
+{
+"email": "awaber@salsify.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-13T10:06:14",
+"name": "Salsify",
+"domain": "salsify.com",
+"co_source": "remoteok"
+},
+{
+"email": "careers@modeln.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:06:18",
+"name": "Model N",
+"domain": "modeln.com",
+"co_source": "remoteok"
+},
+{
+"email": "hello@metabase.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-13T10:06:56",
+"name": "Metabase",
+"domain": "metabase.com",
+"co_source": "remoteok"
+},
+{
+"email": "careers@benzinga.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:07:21",
+"name": "Benzinga",
+"domain": "benzinga.com",
+"co_source": "remoteok"
+},
+{
+"email": "publicrelations@qad.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-13T10:07:49",
+"name": "QAD, Inc.",
+"domain": "qad.com",
+"co_source": "remoteok"
+},
+{
+"email": "industryanalyst@qad.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-13T10:07:49",
+"name": "QAD, Inc.",
+"domain": "qad.com",
+"co_source": "remoteok"
+},
+{
+"email": "careers@lucidworks.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:07:51",
+"name": "Lucidworks",
+"domain": "lucidworks.co",
+"co_source": "remoteok"
+},
+{
+"email": "careers@hostaway.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:07:57",
+"name": "Hostaway",
+"domain": "hostaway.com",
+"co_source": "remoteok"
+},
+{
+"email": "careers@climavision.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:07:58",
+"name": "Climavision",
+"domain": "climavision.com",
+"co_source": "remoteok"
+},
+{
+"email": "careers@appzen.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:08:01",
+"name": "AppZen",
+"domain": "appzen.com",
+"co_source": "remoteok"
+},
+{
+"email": "careers@lovehoney.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:09:05",
+"name": "Lovehoney Group",
+"domain": "lovehoney.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@tacto.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:09:35",
+"name": "Tacto",
+"domain": "tacto.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@focused.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:09:37",
+"name": "Focused",
+"domain": "focused.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@databricks.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:09:41",
+"name": "databricks",
+"domain": "databricks.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "info@ewor.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-13T10:09:42",
+"name": "Ewor",
+"domain": "ewor.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@vivenu.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:09:44",
+"name": "Vivenu",
+"domain": "vivenu.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@enpal.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:09:45",
+"name": "Enpal",
+"domain": "enpal.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "investor.relations@isaraerospace.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-13T10:09:48",
+"name": "isaraerospace",
+"domain": "isaraerospace.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "procurement@isaraerospace.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-13T10:09:48",
+"name": "isaraerospace",
+"domain": "isaraerospace.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@catapultsports.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:09:50",
+"name": "Catapult Sports",
+"domain": "catapultsports.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "careers@thorit.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:09:58",
+"name": "Thorit",
+"domain": "thorit.com",
+"co_source": "arbeitnow"
+},
+{
+"email": "recruiting@ntconsult.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-13T10:10:09",
+"name": "NTConsult",
+"domain": "ntconsult.com",
+"co_source": "himalayas"
+},
+{
+"email": "hr@reworkssolutions.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-13T10:10:13",
+"name": "ReWorks Solutions",
+"domain": "reworkssolutions.com",
+"co_source": "himalayas"
+},
+{
+"email": "info@reworkssolutions.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-13T10:10:13",
+"name": "ReWorks Solutions",
+"domain": "reworkssolutions.com",
+"co_source": "himalayas"
+},
+{
+"email": "hr@mantech.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-13T10:10:22",
+"name": "ManTech",
+"domain": "mantech.com",
+"co_source": "himalayas"
+},
+{
+"email": "careers@mantech.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-13T10:10:22",
+"name": "ManTech",
+"domain": "mantech.com",
+"co_source": "himalayas"
+},
+{
+"email": "hello@unbounded.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-13T10:11:29",
+"name": "UnboundEd",
+"domain": "unbounded.ai",
+"co_source": "himalayas"
+},
+{
+"email": "careers@comcast.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:11:36",
+"name": "Comcast",
+"domain": "comcast.in",
+"co_source": "himalayas"
+},
+{
+"email": "careers@toyota.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:11:36",
+"name": "Toyota Tsusho Systems",
+"domain": "toyota.com",
+"co_source": "himalayas"
+},
+{
+"email": "careers@coursedog.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:11:37",
+"name": "Coursedog",
+"domain": "coursedog.com",
+"co_source": "himalayas"
+},
+{
+"email": "careers@tripleten.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:11:38",
+"name": "TripleTen",
+"domain": "tripleten.com",
+"co_source": "himalayas"
+},
+{
+"email": "careers@doxyme.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:11:40",
+"name": "doxy.me",
+"domain": "doxyme.com",
+"co_source": "himalayas"
+},
+{
+"email": "careers@cleo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:11:41",
+"name": "Cleo",
+"domain": "cleo.com",
+"co_source": "himalayas"
+},
+{
+"email": "careers@welocalize.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:11:41",
+"name": "Welocalize",
+"domain": "welocalize.com",
+"co_source": "himalayas"
+},
+{
+"email": "careers@ritchiebros.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:11:43",
+"name": "Ritchie Bros.",
+"domain": "ritchiebros.in",
+"co_source": "himalayas"
+},
+{
+"email": "careers@customconnect.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:11:43",
+"name": "Custom Connect",
+"domain": "customconnect.co",
+"co_source": "himalayas"
+},
+{
+"email": "careers@caci.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-13T10:11:44",
+"name": "CACI International Inc",
+"domain": "caci.com",
+"co_source": "himalayas"
+},
+{
+"email": "contact@liftoffllc.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-13T10:11:52",
+"name": "Liftoff LLC",
+"domain": "liftoffllc.com",
+"co_source": "himalayas"
 }
 ]
 }
