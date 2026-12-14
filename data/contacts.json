@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-14T11:21:12",
+"updated": "2026-12-14T11:36:19",
 "stats": {
 "companies": 6144,
-"waiting_to_search": 1451,
-"no_email": 97,
-"with_email": 4568
+"waiting_to_search": 1294,
+"no_email": 103,
+"with_email": 4719
 },
 "contacts": [
 {
@@ -50174,6 +50174,1776 @@
 "created_at": "2026-12-14T11:21:09",
 "name": "Acko",
 "domain": "acko.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "jobs@ae.studio",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:21:33",
+"name": "Agency Enterprise Studio",
+"domain": "ae.studio",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "contact@ae.studio",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:21:33",
+"name": "Agency Enterprise Studio",
+"domain": "ae.studio",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hr@airtable.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:21:54",
+"name": "Airtable",
+"domain": "airtable.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@getadmiral.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:21:56",
+"name": "Admiral",
+"domain": "getadmiral.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@getadmiral.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:21:56",
+"name": "Admiral",
+"domain": "getadmiral.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@airbase.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:22:52",
+"name": "Airbase",
+"domain": "airbase.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@acumenci.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:22:52",
+"name": "Acumen",
+"domain": "acumenci.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@affinipay.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:22:53",
+"name": "Affinipay",
+"domain": "affinipay.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@1000.software",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:22:53",
+"name": "1000.software",
+"domain": "1000.software",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@adex.network",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:22:58",
+"name": "AdEx Network",
+"domain": "adex.network",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@adevait.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:22:58",
+"name": "Adeva",
+"domain": "adevait.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@adnymics.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:22:59",
+"name": "Adnymics",
+"domain": "adnymics.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "start@adnymics.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:22:59",
+"name": "Adnymics",
+"domain": "adnymics.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "deepti@adaface.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:00",
+"name": "Adaface",
+"domain": "adaface.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "partnerships@adthena.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:02",
+"name": "Adthena",
+"domain": "adthena.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@adthena.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:02",
+"name": "Adthena",
+"domain": "adthena.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@aimotive.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:02",
+"name": "AImotive",
+"domain": "aimotive.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info.jp@aimotive.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:02",
+"name": "AImotive",
+"domain": "aimotive.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@allegro.pl",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:04",
+"name": "Allegro",
+"domain": "allegro.pl",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@ageno.pl",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:04",
+"name": "Ageno",
+"domain": "ageno.pl",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@adyen.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:04",
+"name": "Adyen",
+"domain": "adyen.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@adcellerant.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:07",
+"name": "AdCellerant",
+"domain": "adcellerant.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "jobs@aparkado.de",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:08",
+"name": "Aparkado",
+"domain": "aparkado.de",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "business@aparkado.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:08",
+"name": "Aparkado",
+"domain": "aparkado.de",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "office@allaboutapps.at",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:11",
+"name": "all about apps GmbH",
+"domain": "allaboutapps.at",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "jobs@ataccama.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:17",
+"name": "Ataccama",
+"domain": "ataccama.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "pr@ataccama.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:17",
+"name": "Ataccama",
+"domain": "ataccama.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "contact@amagi.io",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:29",
+"name": "AMAGI",
+"domain": "amagi.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@alluxi.mx",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:41",
+"name": "Alluxi",
+"domain": "alluxi.mx",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "questions@beapplied.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:51",
+"name": "Applied",
+"domain": "beapplied.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@alphasights.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:23:55",
+"name": "AlphaSights",
+"domain": "alphasights.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@artsy.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:24:08",
+"name": "Artsy",
+"domain": "artsy.net",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@automattic.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:24:09",
+"name": "Automattic",
+"domain": "automattic.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@almabase.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:24:31",
+"name": "Almabase",
+"domain": "almabase.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@apolloagriculture.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:24:38",
+"name": "Apollo Agriculture",
+"domain": "apolloagriculture.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@angaza.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:24:42",
+"name": "Angaza",
+"domain": "angaza.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@amerch.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:24:45",
+"name": "Anderson Merchandisers",
+"domain": "amerch.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@anyfin.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:24:48",
+"name": "Anyfin",
+"domain": "anyfin.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@bakkenbaeck.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:24:50",
+"name": "Bakken & B\u00e6ck",
+"domain": "bakkenbaeck.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "partnerships@bakkenbaeck.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:24:50",
+"name": "Bakken & B\u00e6ck",
+"domain": "bakkenbaeck.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "ir@auto1-group.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:24:54",
+"name": "Auto1",
+"domain": "auto1-group.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@atlan.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:24:55",
+"name": "Atlan",
+"domain": "atlan.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@axios.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:24:56",
+"name": "Axios",
+"domain": "axios.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "creditcards@avant.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:24:57",
+"name": "Avant",
+"domain": "avant.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@avarteq.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:25:00",
+"name": "Avarteq GmbH",
+"domain": "avarteq.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@articulate.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:25:04",
+"name": "Articulate",
+"domain": "articulate.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@barracuda.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:25:13",
+"name": "Barracuda View Team",
+"domain": "barracuda.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "resellers@barracuda.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:25:13",
+"name": "Barracuda View Team",
+"domain": "barracuda.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "howdy@axiacore.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:25:18",
+"name": "Axiacore",
+"domain": "axiacore.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@axelerant.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:25:21",
+"name": "Axelerant",
+"domain": "axelerant.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "contact@betterhealthcare.co",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:25:34",
+"name": "BetterPT",
+"domain": "betterhealthcare.co",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bumble.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:25:41",
+"name": "Badoo",
+"domain": "bumble.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@baesystems.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:25:47",
+"name": "BAE Systems Digital Intelligence",
+"domain": "baesystems.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@bigbinary.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:25:50",
+"name": "BigBinary",
+"domain": "bigbinary.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bigabid.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:26:06",
+"name": "BigaBid",
+"domain": "bigabid.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "jason@basecamp.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:26:17",
+"name": "Basecamp",
+"domain": "basecamp.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@beambenefits.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:26:24",
+"name": "Beam Benefits",
+"domain": "beambenefits.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@belkadigital.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:26:27",
+"name": "Belka",
+"domain": "belkadigital.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bemind.me",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:26:32",
+"name": "Bemind",
+"domain": "bemind.me",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@hellobenefex.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:26:35",
+"name": "Benefex",
+"domain": "hellobenefex.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "stephen@bendyworks.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:26:40",
+"name": "Bendyworks",
+"domain": "bendyworks.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "andrew@bendyworks.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:26:40",
+"name": "Bendyworks",
+"domain": "bendyworks.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bevelop.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:26:40",
+"name": "bevelop",
+"domain": "bevelop.de",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@betterment.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:26:49",
+"name": "Betterment",
+"domain": "betterment.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bcw.group",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:26:51",
+"name": "BCW Group",
+"domain": "bcw.group",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "jobs@blacktech.com.np",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:26:57",
+"name": "BlackTech",
+"domain": "blacktech.com.np",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@blacktech.com.np",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:26:57",
+"name": "BlackTech",
+"domain": "blacktech.com.np",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bioconnect.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:27:05",
+"name": "BioConnect",
+"domain": "bioconnect.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "comercial@bluesoft.com.br",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:27:34",
+"name": "Bluesoft",
+"domain": "bluesoft.com.br",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@bitsoflove.be",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:27:38",
+"name": "Bits of Love",
+"domain": "bitsoflove.be",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "andries@bitsoflove.be",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:27:38",
+"name": "Bits of Love",
+"domain": "bitsoflove.be",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bluebottlecoffee.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:28",
+"name": "Blue Bottle Coffee",
+"domain": "bluebottlecoffee.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@homerun.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:30",
+"name": "Blendle",
+"domain": "homerun.co",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "marketing@bonus.ly",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:31",
+"name": "Bonusly",
+"domain": "bonus.ly",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bookingsync.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:32",
+"name": "BookingSync",
+"domain": "bookingsync.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@blackdotsolutions.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:34",
+"name": "Blackdot Solutions",
+"domain": "blackdotsolutions.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bitexpert.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:37",
+"name": "bitExpert AG",
+"domain": "bitexpert.de",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bloomworks.digital",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:37",
+"name": "Bloom Works",
+"domain": "bloomworks.digital",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@bleacherreport.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:37",
+"name": "Bleacher Report",
+"domain": "bleacherreport.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "advertise@bleacherreport.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:37",
+"name": "Bleacher Report",
+"domain": "bleacherreport.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bitso.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:38",
+"name": "Bitso",
+"domain": "bitso.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@bocoup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:38",
+"name": "Bocoup",
+"domain": "bocoup.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bitpanda.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:40",
+"name": "Bitpanda",
+"domain": "bitpanda.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bitchief.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:42",
+"name": "Bitchief Technology Services",
+"domain": "bitchief.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@boomtownroi.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:43",
+"name": "BoomTown",
+"domain": "boomtownroi.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@botika.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:47",
+"name": "Botika",
+"domain": "botika.ai",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "ask@botika.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:47",
+"name": "Botika",
+"domain": "botika.ai",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@browserstack.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:28:50",
+"name": "BrowserStack",
+"domain": "browserstack.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bugcrowd.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:29:02",
+"name": "Bugcrowd",
+"domain": "bugcrowd.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@brainn.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:29:14",
+"name": "brainn.co",
+"domain": "brainn.co",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "deepti@btw.so",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:29:16",
+"name": "btw",
+"domain": "btw.so",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "linda.brattli@bouvet.no",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:29:21",
+"name": "Bouvet",
+"domain": "bouvet.no",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "kurs@bouvet.no",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:29:21",
+"name": "Bouvet",
+"domain": "bouvet.no",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@brainstation-23.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:29:31",
+"name": "BrainStation-23",
+"domain": "brainstation-23.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@broadinstitute.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:29:39",
+"name": "Broad Institute's Data Sciences Platform",
+"domain": "broadinstitute.org",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@busbud.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:29:53",
+"name": "Busbud",
+"domain": "busbud.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@breather.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:07",
+"name": "Breather",
+"domain": "breather.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "inquiries@brmbl.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:13",
+"name": "Bramble",
+"domain": "brmbl.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@brighthr.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:15",
+"name": "BrightHR",
+"domain": "brighthr.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@brooklyndata.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:18",
+"name": "Brooklyn Data Co",
+"domain": "brooklyndata.co",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "marvin@bubblin.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:20",
+"name": "Bubblin Superbooks",
+"domain": "bubblin.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "sonica@bubblin.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:20",
+"name": "Bubblin Superbooks",
+"domain": "bubblin.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@buffer.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:20",
+"name": "Buffer",
+"domain": "buffer.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "people@cashlink.de",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:21",
+"name": "CASHLINK",
+"domain": "cashlink.de",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "s.censkowsky@cashlink.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:21",
+"name": "CASHLINK",
+"domain": "cashlink.de",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@mybrightwheel.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:22",
+"name": "brightwheel",
+"domain": "mybrightwheel.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "jobs@checkout51.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:23",
+"name": "Checkout 51",
+"domain": "checkout51.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@buildkite.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:26",
+"name": "Buildkite",
+"domain": "buildkite.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@busuu.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:38",
+"name": "busuu",
+"domain": "busuu.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@buttercms.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:40",
+"name": "ButterCMS",
+"domain": "buttercms.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@cabify.careers",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:47",
+"name": "Cabify",
+"domain": "cabify.careers",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers_anz@chg-meridian.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:50",
+"name": "CHG-MERIDIAN",
+"domain": "chg-meridian.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "melissa.jaeger@chg-meridian.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:50",
+"name": "CHG-MERIDIAN",
+"domain": "chg-meridian.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@careera.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:30:52",
+"name": "Careera",
+"domain": "careera.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@bybox.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:31:00",
+"name": "ByBox",
+"domain": "bybox.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "callie@calendly.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:31:03",
+"name": "Calendly",
+"domain": "calendly.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@ctic.us",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:31:19",
+"name": "Chesapeake Technology",
+"domain": "ctic.us",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@capgemini.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:31:21",
+"name": "Capgemini UK Java Team",
+"domain": "capgemini.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@caravelo.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:31:27",
+"name": "Caravelo",
+"domain": "caravelo.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "rfp@carto.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:31:46",
+"name": "CARTO",
+"domain": "carto.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@causeway.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:31:56",
+"name": "Causeway",
+"domain": "causeway.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@chef.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:32:01",
+"name": "Chef",
+"domain": "chef.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@ciandt.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:32:06",
+"name": "CI&T",
+"domain": "ciandt.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@circleci.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:32:08",
+"name": "CircleCI",
+"domain": "circleci.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@civisanalytics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:32:12",
+"name": "Civis Analytics",
+"domain": "civisanalytics.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@clarisights.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:32:22",
+"name": "Clarisights",
+"domain": "clarisights.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info.se@cj.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:32:24",
+"name": "CJ Affiliate",
+"domain": "cj.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "cjspain@cj.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:32:24",
+"name": "CJ Affiliate",
+"domain": "cj.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "contact@clara.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:32:26",
+"name": "Clara Lending",
+"domain": "clara.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "contacto@clara.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:32:26",
+"name": "Clara Lending",
+"domain": "clara.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@clickmagick.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:32:31",
+"name": "ClickMagick",
+"domain": "clickmagick.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hr@cogent.co.jp",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:32:37",
+"name": "Cogent Labs",
+"domain": "cogent.co.jp",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@condenastinternational.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:33:31",
+"name": "Cond\u00e9 Nast International",
+"domain": "condenastinternational.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@comcast.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:33:32",
+"name": "Comcast India Engineering Center",
+"domain": "comcast.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@cognitran.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:33:35",
+"name": "Cognitran",
+"domain": "cognitran.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@contentful.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:33:45",
+"name": "Contentful",
+"domain": "contentful.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@combyne.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:03",
+"name": "combyne",
+"domain": "combyne.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "contact-ita@contentsquare.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:04",
+"name": "ContentSquare",
+"domain": "contentsquare.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@colonist.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:08",
+"name": "Colonist",
+"domain": "colonist.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "order@cph.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:08",
+"name": "Concordia Publishing House",
+"domain": "cph.org",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "apps@cph.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:08",
+"name": "Concordia Publishing House",
+"domain": "cph.org",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@cloudconsultants.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:08",
+"name": "Cloud Consultants",
+"domain": "cloudconsultants.ch",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "jobs@cossacklabs.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:10",
+"name": "Cossack Labs",
+"domain": "cossacklabs.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@cossacklabs.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:10",
+"name": "Cossack Labs",
+"domain": "cossacklabs.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "london@contino.io",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:11",
+"name": "Contino",
+"domain": "contino.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@code-orange.nl",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:12",
+"name": "Code Orange",
+"domain": "code-orange.nl",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "jelle@code-orange.nl",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:12",
+"name": "Code Orange",
+"domain": "code-orange.nl",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@cwconsult.dk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:12",
+"name": "Clockwork Consulting",
+"domain": "cwconsult.dk",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@clipboardhealth.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:12",
+"name": "Clipboard",
+"domain": "clipboardhealth.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@clusterdev.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:13",
+"name": "ClusterDev",
+"domain": "clusterdev.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@cloudbees.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:15",
+"name": "CloudBees",
+"domain": "cloudbees.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "contact@collabora.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:16",
+"name": "Collabora",
+"domain": "collabora.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@container-solutions.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:16",
+"name": "Container Solutions",
+"domain": "container-solutions.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@compeon.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:18",
+"name": "COMPEON",
+"domain": "compeon.de",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@cultivatehq.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:20",
+"name": "Cultivate",
+"domain": "cultivatehq.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "contact@cultivatehq.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:20",
+"name": "Cultivate",
+"domain": "cultivatehq.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@kit.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:37",
+"name": "ConvertKit",
+"domain": "kit.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@cueston.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:34:50",
+"name": "Cueston",
+"domain": "cueston.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@datamade.us",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:02",
+"name": "DataMade",
+"domain": "datamade.us",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@coverhound.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:08",
+"name": "CoverHound, Inc.",
+"domain": "coverhound.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@culturefoundry.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:15",
+"name": "Culture Foundry",
+"domain": "culturefoundry.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@convious.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:30",
+"name": "Convious",
+"domain": "convious.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@cookpad.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:42",
+"name": "Cookpad",
+"domain": "cookpad.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "contact@coorpacademy.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:44",
+"name": "Coorp Academy",
+"domain": "coorpacademy.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@crownstone.rocks",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:47",
+"name": "Crownstone",
+"domain": "crownstone.rocks",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@cube19.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:52",
+"name": "cube19",
+"domain": "cube19.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@currencytransfer.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:54",
+"name": "CurrencyTransfer",
+"domain": "currencytransfer.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@cosium.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:56",
+"name": "Cosium",
+"domain": "cosium.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "ventas@cosium.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:56",
+"name": "Cosium",
+"domain": "cosium.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@datatheorem.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:58",
+"name": "Data Theorem",
+"domain": "datatheorem.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "sandhill@datatheorem.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:58",
+"name": "Data Theorem",
+"domain": "datatheorem.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hi@datachef.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:59",
+"name": "DataChef",
+"domain": "datachef.co",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@dare.global",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:35:59",
+"name": "Dare",
+"domain": "dare.global",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@coyoapp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:36:02",
+"name": "COYO",
+"domain": "coyoapp.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@detroitlabs.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T11:36:02",
+"name": "Detroit Labs",
+"domain": "detroitlabs.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@deskbookers.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:36:14",
+"name": "Deskbookers",
+"domain": "deskbookers.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@desmart.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T11:36:18",
+"name": "DeSmart",
+"domain": "desmart.com",
 "co_source": "hww",
 "city": null
 }
