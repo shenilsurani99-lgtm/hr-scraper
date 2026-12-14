@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-14T12:06:36",
+"updated": "2026-12-14T12:21:46",
 "stats": {
 "companies": 6144,
-"waiting_to_search": 987,
-"no_email": 114,
-"with_email": 5015
+"waiting_to_search": 836,
+"no_email": 117,
+"with_email": 5163
 },
 "contacts": [
 {
@@ -55294,6 +55294,1706 @@
 "created_at": "2026-12-14T12:06:29",
 "name": "Philo",
 "domain": "philo.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@prokeep.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:07:07",
+"name": "Prokeep",
+"domain": "prokeep.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@prokeep.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:07:07",
+"name": "Prokeep",
+"domain": "prokeep.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "office@platogo.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:07:17",
+"name": "Platogo Interactive Entertainment GmbH",
+"domain": "platogo.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "vanja@platogo.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:07:17",
+"name": "Platogo Interactive Entertainment GmbH",
+"domain": "platogo.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "help@primary.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:07:21",
+"name": "Primary",
+"domain": "primary.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "sustainability@primary.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:07:21",
+"name": "Primary",
+"domain": "primary.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@premiumbeat.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:07:41",
+"name": "PremiumBeat",
+"domain": "premiumbeat.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@popstand.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:07:43",
+"name": "Popstand",
+"domain": "popstand.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@pygmalios.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:05",
+"name": "Pygmalios",
+"domain": "pygmalios.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@pixiumdigital.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:14",
+"name": "Pixium Digital",
+"domain": "pixiumdigital.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@platform.sh",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:18",
+"name": "Platform.sh",
+"domain": "platform.sh",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@pleo.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:18",
+"name": "Pleo",
+"domain": "pleo.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@posit.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:19",
+"name": "Posit",
+"domain": "posit.co",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@platform45.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:19",
+"name": "Platform45",
+"domain": "platform45.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@popularpays.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:22",
+"name": "Popular Pays",
+"domain": "popularpays.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@progressive.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:22",
+"name": "Progressive",
+"domain": "progressive.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@pragma.team",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:23",
+"name": "Pragmateam",
+"domain": "pragma.team",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "juliano@pragma.team",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:23",
+"name": "Pragmateam",
+"domain": "pragma.team",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@pismo.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:23",
+"name": "Pismo",
+"domain": "pismo.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "jobs@railslove.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:24",
+"name": "Railslove",
+"domain": "railslove.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "team@railslove.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:24",
+"name": "Railslove",
+"domain": "railslove.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "agencyservice@pieinsurance.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:25",
+"name": "Pie Insurance",
+"domain": "pieinsurance.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "claims@pieinsurance.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:25",
+"name": "Pie Insurance",
+"domain": "pieinsurance.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@poki.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:26",
+"name": "Poki",
+"domain": "poki.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "advertising@poki.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:26",
+"name": "Poki",
+"domain": "poki.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "apply@railscarma.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:40",
+"name": "Railscarma",
+"domain": "railscarma.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@railscarma.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:40",
+"name": "Railscarma",
+"domain": "railscarma.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@quizizz.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:42",
+"name": "Quizizz",
+"domain": "quizizz.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@quietlightcom.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:44",
+"name": "Quiet Light Communications",
+"domain": "quietlightcom.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@red-gate.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:52",
+"name": "Redgate",
+"domain": "red-gate.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@red-gate.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:52",
+"name": "Redgate",
+"domain": "red-gate.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@relabe.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:08:59",
+"name": "Relabe",
+"domain": "relabe.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "juhana.huotarinen@rebase.fi",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:09:08",
+"name": "Rebase Consulting",
+"domain": "rebase.fi",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "kustaa.huhtala@rebase.fi",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:09:08",
+"name": "Rebase Consulting",
+"domain": "rebase.fi",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@promptworks.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:09:09",
+"name": "PromptWorks",
+"domain": "promptworks.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@propertycaptain.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:09:10",
+"name": "PropertyCaptain",
+"domain": "propertycaptain.ch",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@quizlet.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:09:12",
+"name": "Quizlet",
+"domain": "quizlet.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@rapptrlabs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:09:54",
+"name": "Rapptr Labs",
+"domain": "rapptrlabs.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@ragnarson.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:09:58",
+"name": "Ragnarson",
+"domain": "ragnarson.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@red-badger.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:05",
+"name": "Red Badger",
+"domain": "red-badger.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@rapidapi.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:06",
+"name": "RapidAPI",
+"domain": "rapidapi.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "pekka.horo@reaktor.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:07",
+"name": "Reaktor",
+"domain": "reaktor.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@reaktor.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:07",
+"name": "Reaktor",
+"domain": "reaktor.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@redballoonsecurity.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:07",
+"name": "Red Balloon Security",
+"domain": "redballoonsecurity.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@ramp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:07",
+"name": "Ramp",
+"domain": "ramp.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@rapyuta-robotics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:07",
+"name": "Rapyuta Robotics",
+"domain": "rapyuta-robotics.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@raisingit.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:07",
+"name": "Raising IT",
+"domain": "raisingit.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@restaurantops.co",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:13",
+"name": "RestaurantOps",
+"domain": "restaurantops.co",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "help@restaurantops.co",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:13",
+"name": "RestaurantOps",
+"domain": "restaurantops.co",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@rentify.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:22",
+"name": "Rentify",
+"domain": "rentify.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@reducer.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:23",
+"name": "Reducer",
+"domain": "reducer.co.uk",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@reflektive.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:25",
+"name": "Reflektive",
+"domain": "reflektive.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hr@rexsoftware.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:28",
+"name": "Rex Software",
+"domain": "rexsoftware.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "marketing@rexsoftware.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:28",
+"name": "Rex Software",
+"domain": "rexsoftware.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@repl.it",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:45",
+"name": "Repl.it",
+"domain": "repl.it",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@resin.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:49",
+"name": "Resin.io",
+"domain": "resin.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@render.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:54",
+"name": "Render",
+"domain": "render.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "help@remote.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:10:55",
+"name": "Remote",
+"domain": "remote.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@rubygarage.org",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:11:01",
+"name": "RubyGarage",
+"domain": "rubygarage.org",
+"co_source": "hww",
+"city": null
+},
+{
+"email": " info@rubygarage.org",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:11:01",
+"name": "RubyGarage",
+"domain": "rubygarage.org",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@resourcify.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:11:35",
+"name": "Resourcify",
+"domain": "resourcify.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@retailpulse.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:11:42",
+"name": "Retail Pulse",
+"domain": "retailpulse.ai",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@reverscore.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:11:45",
+"name": "Rever",
+"domain": "reverscore.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@rockerbox.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:11:46",
+"name": "Rockerbox",
+"domain": "rockerbox.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@rizk.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:11:48",
+"name": "Rizk.com",
+"domain": "rizk.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@rocketalumnisolutions.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:11:51",
+"name": "Rocket Alumni Solutions",
+"domain": "rocketalumnisolutions.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@rocketmiles.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:11:52",
+"name": "Rocket Travel",
+"domain": "rocketmiles.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@reviewtrackers.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:11:58",
+"name": "ReviewTrackers",
+"domain": "reviewtrackers.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@rockode.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:12:06",
+"name": "Rockode",
+"domain": "rockode.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@rosedigital.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:12:17",
+"name": "Rose Digital",
+"domain": "rosedigital.co",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@ruangguru.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:12:18",
+"name": "Ruangguru",
+"domain": "ruangguru.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "recruitment@rvu.co.uk",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:12:27",
+"name": "RVU",
+"domain": "rvu.co.uk",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "jobs@seitenbau.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:12:31",
+"name": "SEITENBAU",
+"domain": "seitenbau.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@seitenbau.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:12:31",
+"name": "SEITENBAU",
+"domain": "seitenbau.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "jobs@sakari.io",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:12:40",
+"name": "Sakari",
+"domain": "sakari.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "recruiting@sensortower.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:12:53",
+"name": "Sensor Tower",
+"domain": "sensortower.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "marketing@salecycle.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:12:54",
+"name": "SaleCycle",
+"domain": "salecycle.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@safgroup.ca",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:13:00",
+"name": "SAF Group",
+"domain": "safgroup.ca",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "contact@serpapi.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:13:01",
+"name": "SerpApi",
+"domain": "serpapi.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@simplybusiness.co.uk",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:13:14",
+"name": "Simply Business",
+"domain": "simplybusiness.co.uk",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "recruiting@skylight.digital",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:13:19",
+"name": "Skylight Digital",
+"domain": "skylight.digital",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@skylight.digital",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:13:19",
+"name": "Skylight Digital",
+"domain": "skylight.digital",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hi@simpli.fi",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:13:35",
+"name": "Simpli.fi",
+"domain": "simpli.fi",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@welcometothejungle.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:13:58",
+"name": "SimpliField",
+"domain": "welcometothejungle.co",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@sentisis.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:13:59",
+"name": "S\u00e9ntisis",
+"domain": "sentisis.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@segment.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:14:03",
+"name": "Segment",
+"domain": "segment.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@schibsted.pl",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:14:03",
+"name": "Schibsted Tech Polska",
+"domain": "schibsted.pl",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@sensu.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:14:05",
+"name": "Sensu",
+"domain": "sensu.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@sailingbyte.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:14:07",
+"name": "Sailing Byte",
+"domain": "sailingbyte.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@shuttlecloud.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:14:08",
+"name": "ShuttleCloud",
+"domain": "shuttlecloud.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@shipandco.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:14:08",
+"name": "Ship&co",
+"domain": "shipandco.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@sertiscorp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:14:09",
+"name": "Sertis",
+"domain": "sertiscorp.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@searchapi.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:14:09",
+"name": "SearchApi",
+"domain": "searchapi.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "contact@sahaj.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:14:21",
+"name": "Sahaj Software",
+"domain": "sahaj.ai",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@signal-ai.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:14:21",
+"name": "Signal AI",
+"domain": "signal-ai.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@salesfive.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:14:22",
+"name": "Salesfive",
+"domain": "salesfive.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@sixt.jobs",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:14:47",
+"name": "Sixt",
+"domain": "sixt.jobs",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@skyrisepro.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:15:03",
+"name": "Skyrise Pro",
+"domain": "skyrisepro.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@sogilis.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:15:12",
+"name": "Sogilis",
+"domain": "sogilis.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@slack.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:15:20",
+"name": "Slack",
+"domain": "slack.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@small-improvements.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:15:42",
+"name": "Small Improvements",
+"domain": "small-improvements.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "agencycertification@smartly.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:15:42",
+"name": "Smartly.io",
+"domain": "smartly.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hi@sourcegraph.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:15:46",
+"name": "Sourcegraph",
+"domain": "sourcegraph.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@snyk.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:15:50",
+"name": "Snyk",
+"domain": "snyk.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@smile.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:15:52",
+"name": "Smile.io",
+"domain": "smile.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "marketing@spreedly.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:15:53",
+"name": "Spreedly",
+"domain": "spreedly.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@splice.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:15:57",
+"name": "Splice",
+"domain": "splice.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@softwear.nl",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:16:01",
+"name": "Softwear",
+"domain": "softwear.nl",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@springernature.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:16:02",
+"name": "Springer Nature Digital",
+"domain": "springernature.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "eline.mosterd@spronq.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:16:03",
+"name": "SpronQ",
+"domain": "spronq.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@socialtables.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:16:07",
+"name": "Social Tables",
+"domain": "socialtables.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@structura.bio",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:16:08",
+"name": "Structura Biotechnology",
+"domain": "structura.bio",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@natureasia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:16:36",
+"name": "Springer Nature (Asia)",
+"domain": "natureasia.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@squadcast.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:16:39",
+"name": "Squadcast",
+"domain": "squadcast.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@strv.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:16:39",
+"name": "STRV",
+"domain": "strv.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@squareup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:16:52",
+"name": "Square",
+"domain": "squareup.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "contact@square-sense.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:16:54",
+"name": "Square Sense",
+"domain": "square-sense.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@srijan.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:17:01",
+"name": "Srijan Technologies",
+"domain": "srijan.net",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@stacc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:17:22",
+"name": "Stacc",
+"domain": "stacc.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@stardog.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:17:22",
+"name": "Stardog Union",
+"domain": "stardog.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "pr@stashaway.sg",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:17:28",
+"name": "StashAway",
+"domain": "stashaway.sg",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@stackgenie.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:17:29",
+"name": "Stackgenie",
+"domain": "stackgenie.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@storytel.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:17:32",
+"name": "Storytel",
+"domain": "storytel.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@store2be.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:17:33",
+"name": "store2be",
+"domain": "store2be.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@statflo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:17:34",
+"name": "Statflo",
+"domain": "statflo.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@stridenyc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:17:37",
+"name": "Stride Consulting",
+"domain": "stridenyc.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@verticalchange.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:17:47",
+"name": "Subvertical (VerticalChange)",
+"domain": "verticalchange.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@stylabs.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:17:50",
+"name": "STYLABS",
+"domain": "stylabs.in",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hr@symplicity.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:18:22",
+"name": "Symplicity",
+"domain": "symplicity.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@symplicity.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:18:22",
+"name": "Symplicity",
+"domain": "symplicity.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@surglogs.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:18:29",
+"name": "Surglogs",
+"domain": "surglogs.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "natalie@surglogs.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:18:29",
+"name": "Surglogs",
+"domain": "surglogs.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "belonging@sumup.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:18:36",
+"name": "SumUp",
+"domain": "sumup.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@swiftly.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:28",
+"name": "Swiftly",
+"domain": "swiftly.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@surveysparrow.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:29",
+"name": "SurveySparrow",
+"domain": "surveysparrow.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@tailorbrands.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:29",
+"name": "Tailor Brands",
+"domain": "tailorbrands.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@take2games.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:30",
+"name": "Take-Two Interactive",
+"domain": "take2games.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@sysgarage.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:30",
+"name": "SysGarage",
+"domain": "sysgarage.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "contact@tanookilabs.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:31",
+"name": "Tanooki Labs",
+"domain": "tanookilabs.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "karin.ekman@svt.se",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:31",
+"name": "SVTi (Sveriges Television)",
+"domain": "svt.se",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "svtnyheter@svt.se",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:31",
+"name": "SVTi (Sveriges Television)",
+"domain": "svt.se",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "recruitment@tes.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:34",
+"name": "Tes",
+"domain": "tes.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@tes.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:34",
+"name": "Tes",
+"domain": "tes.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@superawesome.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:35",
+"name": "SuperAwesome",
+"domain": "superawesome.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@madeintandem.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:35",
+"name": "Tandem",
+"domain": "madeintandem.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@sulvo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:36",
+"name": "Sulvo",
+"domain": "sulvo.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@tablecheck.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:44",
+"name": "TableCheck",
+"domain": "tablecheck.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@textio.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:53",
+"name": "Textio",
+"domain": "textio.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@swisscom.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:19:57",
+"name": "Swisscom",
+"domain": "swisscom.ch",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@tattoodo.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:20:01",
+"name": "Tattoodo",
+"domain": "tattoodo.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@tenthousandcoffees.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:20:10",
+"name": "Ten Thousand Coffees",
+"domain": "tenthousandcoffees.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@teamwork.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:20:19",
+"name": "Teamwork.com",
+"domain": "teamwork.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@taxdoo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:20:22",
+"name": "Taxdoo",
+"domain": "taxdoo.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "shop@tails.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:20:32",
+"name": "tails.com",
+"domain": "tails.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@tgscope.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:20:32",
+"name": "TGScope",
+"domain": "tgscope.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "jobs@toowoxx.de",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:20:35",
+"name": "Toowoxx",
+"domain": "toowoxx.de",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@toowoxx.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:20:35",
+"name": "Toowoxx",
+"domain": "toowoxx.de",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@tesco.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:20:36",
+"name": "Tesco PLC",
+"domain": "tesco.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@thezebra.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:20:36",
+"name": "The Zebra",
+"domain": "thezebra.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@lego.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:20:37",
+"name": "The LEGO Group",
+"domain": "lego.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@testdouble.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:21:08",
+"name": "Test Double",
+"domain": "testdouble.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "katarzyna.denys@tooploox.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:21:12",
+"name": "Tooploox",
+"domain": "tooploox.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "kaja.trzasalska@tooploox.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:21:12",
+"name": "Tooploox",
+"domain": "tooploox.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "go@toucantoco.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:21:15",
+"name": "Toucan Toco",
+"domain": "toucantoco.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "hello@thinkmill.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:21:16",
+"name": "Thinkmill",
+"domain": "thinkmill.com.au",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@thoughtbot.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:21:17",
+"name": "thoughtbot",
+"domain": "thoughtbot.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@thinslices.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:21:17",
+"name": "Thinslices",
+"domain": "thinslices.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "careers@thoughtworks.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:21:22",
+"name": "ThoughtWorks",
+"domain": "thoughtworks.com",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "info@tilde.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:21:42",
+"name": "Tilde",
+"domain": "tilde.io",
+"co_source": "hww",
+"city": null
+},
+{
+"email": "marketing@threatspike.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:21:45",
+"name": "ThreatSpike Labs",
+"domain": "threatspike.com",
 "co_source": "hww",
 "city": null
 }
