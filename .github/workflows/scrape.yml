@@ -22,10 +22,10 @@ jobs:
           git config user.name "hr-scraper-bot"
           git config user.email "hr-scraper-bot@users.noreply.github.com"
           last=0
-          kick() {  # start the private mailer hourly in its sending hours (Mon-Fri 10:30-18:00 IST, Sat 12:00 IST)
+          kick() {  # start the private mailer hourly while some region is in business hours (Mon 03:00 UTC to Sat 01:00 UTC)
             [ -z "$MAILER_TOKEN" ] && return
-            d=$(TZ=Asia/Kolkata date +%u); hm=$(TZ=Asia/Kolkata date +%H%M); now=$(date +%s)
-            if { [ "$d" -le 5 ] && [ "$hm" -ge 1030 ] && [ "$hm" -lt 1800 ]; } || { [ "$d" = 6 ] && [ "$hm" -ge 1200 ] && [ "$hm" -lt 1230 ]; }; then
+            d=$(date -u +%u); h=$(date -u +%H); h=${h#0}; now=$(date +%s)
+            if { [ "$d" -le 5 ] && [ "$h" -ge 3 ]; } || { [ "$d" -ge 2 ] && [ "$d" -le 6 ] && [ "$h" -lt 1 ]; } || { [ "$d" = 6 ] && [ "$h" = 6 ]; }; then
               if [ $((now - last)) -ge 3300 ]; then
                 code=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H "Authorization: Bearer $MAILER_TOKEN" \
                   -H "Accept: application/vnd.github+json" \

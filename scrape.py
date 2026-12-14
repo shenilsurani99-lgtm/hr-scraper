@@ -52,7 +52,7 @@ dt.join(timeout=180)  # let discovery finish its write before we save
 
 # Export for the private sender.
 with db.conn() as c:
-    rows = c.execute("""SELECT ct.email, ct.confidence, ct.source, ct.created_at, co.name, co.domain, co.source AS co_source
+    rows = c.execute("""SELECT ct.email, ct.confidence, ct.source, ct.created_at, co.name, co.domain, co.source AS co_source, co.city
                         FROM contacts ct JOIN companies co ON co.id=ct.company_id
                         WHERE ct.status='new' AND co.status!='skip' ORDER BY ct.id""").fetchall()
     stats = {k: c.execute(q).fetchone()[0] for k, q in {
