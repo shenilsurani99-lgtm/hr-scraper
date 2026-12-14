@@ -11,7 +11,7 @@ Sources (all free, no keys):
 Every query is remembered and re-run after `REFRESH_DAYS`, so new postings keep
 feeding the pipeline for as long as the server runs.
 """
-import csv, datetime as dt, itertools, random, re
+import csv, datetime as dt, itertools, random, re, time
 from . import db
 from .config import CFG, DATA
 from .web import ddg, get, root_domain, is_aggregator, mx, sleep
@@ -215,6 +215,46 @@ def import_yc():
     return n
 
 
+def import_lists():
+    """More free company lists, refreshed weekly: every active YC company, Hiring Without Whiteboards,
+    and the Remote In Tech directory. Companies only; emails are found later on their own sites."""
+    if not _due("lists_last", hours=24 * REFRESH_DAYS):
+        return 0
+    db.kv_set("lists_last", db.now())
+    n = 0
+    r = get("https://yc-oss.github.io/api/companies/all.json", timeout=90)
+    if r:
+        try:
+            for co in r.json():
+                if co.get("website") and co.get("status") in (None, "Active"):
+                    n += db.add_company(co["name"], root_domain(co["website"]), "yc-all",
+                                        city=co.get("all_locations"), industry=co.get("industry"))
+        except ValueError:
+            pass
+    r = get("https://raw.githubusercontent.com/poteto/hiring-without-whiteboards/main/README.md", timeout=60)
+    if r:
+        for name, url in re.findall(r"^- \[([^\]]+)\]\((https?://[^)\s]+)\) \|", r.text, re.M):
+            n += db.add_company(name.strip(), root_domain(url), "hww")
+    r = get("https://api.github.com/repos/remoteintech/remote-jobs/git/trees/main?recursive=1", timeout=60)
+    if r:
+        try:
+            paths = [t["path"] for t in r.json().get("tree", []) if re.match(r"src/companies/[^/]+\.md$", t["path"])]
+        except ValueError:
+            paths = []
+        for pth in paths:
+            if time.time() > _deadline[0] > 0:
+                break
+            m = get(f"https://raw.githubusercontent.com/remoteintech/remote-jobs/main/{pth}", timeout=20)
+            if not m:
+                continue
+            w = re.search(r"^website:\s*['\"]?(https?://[^\s'\"]+)", m.text, re.M)
+            t = re.search(r"^title:\s*['\"]?(.+?)['\"]?\s*$", m.text, re.M)
+            if w:
+                n += db.add_company((t.group(1) if t else root_domain(w.group(1))).strip(), root_domain(w.group(1)), "remoteintech")
+    db.log("discover", f"company lists: +{n} companies")
+    return n
+
+
 # ---------- free public job APIs (no search engine needed) ----------
 def _due(key, hours=24):
     last = db.kv_get(key)
@@ -334,6 +374,10 @@ def import_hn():
 def tick(n_queries=4):
     """One discovery round. Called repeatedly by the scheduler."""
     added = import_csv() + import_yc()
+    try:
+        added += import_lists()
+    except Exception as e:
+        db.log("error", f"import_lists: {e}")
     for fn in (import_hn, import_job_apis):
         try:
             added += fn()
