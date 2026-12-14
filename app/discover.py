@@ -7,6 +7,7 @@ Sources (all free, no keys):
   2. General web search for "<role> jobs <location> careers" -> company sites.
   3. Y Combinator companies currently hiring (public open-data list).
   4. Your own data/companies.csv (optional).
+  5. Wikidata companies by country (India weighted), plus YC / HWW / remoteintech lists.
 
 Every query is remembered and re-run after `REFRESH_DAYS`, so new postings keep
 feeding the pipeline for as long as the server runs.
@@ -255,6 +256,49 @@ def import_lists():
     return n
 
 
+# ---------- Wikidata: the open, community-checked database behind Wikipedia ----------
+# Real registered companies with an official website, still operating, per country.
+# One country per weekly slot so each query stays small and reliable.
+WD_COUNTRIES = [("Q668", "India"), ("Q668", "India"), ("Q30", "United States"), ("Q145", "United Kingdom"),
+                ("Q183", "Germany"), ("Q16", "Canada"), ("Q408", "Australia"), ("Q334", "Singapore"),
+                ("Q878", "United Arab Emirates"), ("Q55", "Netherlands"), ("Q27", "Ireland"), ("Q142", "France"),
+                ("Q34", "Sweden"), ("Q39", "Switzerland")]
+WD_TYPES = "wd:Q4830453 wd:Q783794 wd:Q6881511 wd:Q891723 wd:Q18388277 wd:Q1589009 wd:Q21980538"
+WD_Q = """SELECT ?c ?cLabel ?site (SAMPLE(?hqL) AS ?hq) WHERE {
+  VALUES ?t { %s } ?c wdt:P31 ?t; wdt:P17 wd:%s; wdt:P856 ?site; rdfs:label ?cLabel. FILTER(LANG(?cLabel)="en")
+  FILTER NOT EXISTS { ?c wdt:P576 ?end } FILTER NOT EXISTS { ?c wdt:P1366 ?succ }
+  OPTIONAL { ?c wdt:P159 ?h. ?h rdfs:label ?hqL FILTER(LANG(?hqL)="en") }
+} GROUP BY ?c ?cLabel ?site LIMIT 25000"""
+
+def import_wikidata():
+    """Every few hours, pull one country's companies from Wikidata (rotating; India twice per cycle)."""
+    if not _due("wd_last", hours=4):
+        return 0
+    db.kv_set("wd_last", db.now())
+    i = int(db.kv_get("wd_i") or 0)
+    db.kv_set("wd_i", str((i + 1) % len(WD_COUNTRIES)))
+    qid, country = WD_COUNTRIES[i % len(WD_COUNTRIES)]
+    r = get("https://query.wikidata.org/sparql", timeout=90, params={"query": WD_Q % (WD_TYPES, qid), "format": "json"},
+            headers={"Accept": "application/sparql-results+json", "User-Agent": "company-list-bot/1.0 (open-data research)"})
+    if not r:
+        db.log("discover", f"wikidata {country}: no answer")
+        return 0
+    n = 0
+    try:
+        rows = r.json()["results"]["bindings"]
+    except (ValueError, KeyError):
+        return 0
+    for b in rows:
+        name = b.get("cLabel", {}).get("value", "")
+        dom = root_domain(b["site"]["value"])
+        if not dom or re.fullmatch(r"Q\d+", name) or is_aggregator(dom):
+            continue
+        hq = b.get("hq", {}).get("value")
+        n += db.add_company(name[:80], dom, "wikidata", city=f"{hq}, {country}" if hq else country)
+    db.log("discover", f"wikidata {country}: {len(rows)} rows, +{n} companies")
+    return n
+
+
 # ---------- free public job APIs (no search engine needed) ----------
 def _due(key, hours=24):
     last = db.kv_get(key)
@@ -378,7 +422,7 @@ def tick(n_queries=4):
         added += import_lists()
     except Exception as e:
         db.log("error", f"import_lists: {e}")
-    for fn in (import_hn, import_job_apis):
+    for fn in (import_wikidata, import_hn, import_job_apis):
         try:
             added += fn()
         except Exception as e:
