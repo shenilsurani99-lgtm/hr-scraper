@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-14T12:36:55",
+"updated": "2026-12-14T12:52:00",
 "stats": {
 "companies": 6144,
-"waiting_to_search": 687,
-"no_email": 120,
-"with_email": 5309
+"waiting_to_search": 541,
+"no_email": 124,
+"with_email": 5451
 },
 "contacts": [
 {
@@ -58664,6 +58664,1616 @@
 "created_at": "2026-12-14T12:36:55",
 "name": "BetterUp",
 "domain": "betterup.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "recruitment@bluecatnetworks.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:37:30",
+"name": "BlueCat Networks",
+"domain": "bluecatnetworks.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "contact@bitovi.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:37:38",
+"name": "Bitovi",
+"domain": "bitovi.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "career@boldare.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:37:44",
+"name": "Boldare",
+"domain": "boldare.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@boldare.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:37:44",
+"name": "Boldare",
+"domain": "boldare.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@bluespark.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:08",
+"name": "Bluespark",
+"domain": "bluespark.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@bluespark.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:08",
+"name": "Bluespark",
+"domain": "bluespark.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@blameless.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:33",
+"name": "Blameless",
+"domain": "blameless.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@bharatpe.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:33",
+"name": "BharatPe",
+"domain": "bharatpe.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@bitzesty.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:34",
+"name": "Bit Zesty",
+"domain": "bitzesty.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "client.services@bitzesty.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:34",
+"name": "Bit Zesty",
+"domain": "bitzesty.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@bloc.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:35",
+"name": "Bloc",
+"domain": "bloc.io",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@bitwarden.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:35",
+"name": "Bitwarden",
+"domain": "bitwarden.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@bitnami.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:36",
+"name": "Bitnami",
+"domain": "bitnami.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "payments@beyondpricing.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:38",
+"name": "BeyondPricing",
+"domain": "beyondpricing.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@beyondcompany.com.br",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:39",
+"name": "Beyond Company",
+"domain": "beyondcompany.com.br",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@bill.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:40",
+"name": "Bill",
+"domain": "bill.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@bebanjo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:41",
+"name": "BeBanjo",
+"domain": "bebanjo.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@bigcartel.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:41",
+"name": "Big Cartel",
+"domain": "bigcartel.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "contact@bigdataboutique.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:44",
+"name": "BigData Boutique",
+"domain": "bigdataboutique.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@bigdataboutique.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:44",
+"name": "BigData Boutique",
+"domain": "bigdataboutique.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@bilsteingroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:46",
+"name": "bilstein group",
+"domain": "bilsteingroup.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@bizinkonline.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:38:47",
+"name": "Bizink",
+"domain": "bizinkonline.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "bizdev@brave.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:39:08",
+"name": "Brave",
+"domain": "brave.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "accesibilidad@cabify.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:39:17",
+"name": "Cabify",
+"domain": "cabify.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@hellobonsai.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:39:25",
+"name": "Bonsai",
+"domain": "hellobonsai.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@bounteous.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:39:56",
+"name": "Bounteous",
+"domain": "bounteous.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@capital-placement.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:02",
+"name": "Capital Placement",
+"domain": "capital-placement.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@brightfunds.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:09",
+"name": "Bright Funds",
+"domain": "brightfunds.org",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@britecore.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:12",
+"name": "BriteCore",
+"domain": "britecore.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "clientservices@britecore.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:12",
+"name": "BriteCore",
+"domain": "britecore.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@broadwing.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:12",
+"name": "Broadwing",
+"domain": "broadwing.io",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@brikl.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:13",
+"name": "Brikl",
+"domain": "brikl.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "team@calamari.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:15",
+"name": "Calamari",
+"domain": "calamari.io",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@brainstormforce.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:15",
+"name": "Brainstorm Force",
+"domain": "brainstormforce.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@buysellads.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:16",
+"name": "BuySellAds",
+"domain": "buysellads.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@cal.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:19",
+"name": "Cal.com",
+"domain": "cal.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@bugfender.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:23",
+"name": "Bugfender",
+"domain": "bugfender.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@calibreapp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:28",
+"name": "Calibre",
+"domain": "calibreapp.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@canonical.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:31",
+"name": "Canonical",
+"domain": "canonical.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@cancom.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:35",
+"name": "CANCOM",
+"domain": "cancom.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "nativeteams@capchase.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:45",
+"name": "Capchase",
+"domain": "capchase.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hey@casumo.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:40:50",
+"name": "Casumo",
+"domain": "casumo.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@capmo.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:41:00",
+"name": "Capmo",
+"domain": "capmo.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "mail@cardsagainsthumanity.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:41:40",
+"name": "Cards Against Humanity",
+"domain": "cardsagainsthumanity.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "retail@cardsagainsthumanity.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:41:40",
+"name": "Cards Against Humanity",
+"domain": "cardsagainsthumanity.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@chess.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:41:40",
+"name": "Chess",
+"domain": "chess.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@carecru.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:41:46",
+"name": "CareCru",
+"domain": "carecru.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@carbonblack.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:41:48",
+"name": "Carbon Black",
+"domain": "carbonblack.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@carmatec.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:41:50",
+"name": "Carmatec",
+"domain": "carmatec.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@cartstack.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:41:51",
+"name": "CartStack",
+"domain": "cartstack.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@cartodb.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:41:55",
+"name": "CartoDB",
+"domain": "cartodb.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@chainguard.dev",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:41:56",
+"name": "Chainguard",
+"domain": "chainguard.dev",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@chainlinklabs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:41:56",
+"name": "ChainLink Labs",
+"domain": "chainlinklabs.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@charitywater.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:42:08",
+"name": "charity: water",
+"domain": "charitywater.org",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@chatgen.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:42:10",
+"name": "ChatGen",
+"domain": "chatgen.ai",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@checklyhq.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:42:15",
+"name": "Checkly",
+"domain": "checklyhq.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@chromatic.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:42:23",
+"name": "Chroma",
+"domain": "chromatic.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@chargify.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:42:29",
+"name": "Chargify",
+"domain": "chargify.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@circonus.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:42:31",
+"name": "Circonus",
+"domain": "circonus.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "resume@cloudlinux.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:42:46",
+"name": "CloudLinux",
+"domain": "cloudlinux.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "marketing@cloudlinux.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:42:46",
+"name": "CloudLinux",
+"domain": "cloudlinux.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@codeait.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:43:09",
+"name": "Codea IT",
+"domain": "codeait.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "inquiry@cognizant.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:43:13",
+"name": "Cognizant",
+"domain": "cognizant.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "accommodations@coinbase.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:43:24",
+"name": "Coinbase",
+"domain": "coinbase.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@getcloudapp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:43:33",
+"name": "CloudApp",
+"domain": "getcloudapp.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@civicactions.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:43:33",
+"name": "CivicActions",
+"domain": "civicactions.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@codepen.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:43:36",
+"name": "CodePen",
+"domain": "codepen.io",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@codingcops.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:43:42",
+"name": "CodingCops",
+"domain": "codingcops.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@codesandbox.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:44:09",
+"name": "CodeSandbox",
+"domain": "codesandbox.io",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@cloudera.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:44:10",
+"name": "CloudEra",
+"domain": "cloudera.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@coingape.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:44:11",
+"name": "Coingape",
+"domain": "coingape.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@coforma.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:44:13",
+"name": "Coforma",
+"domain": "coforma.io",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@cofense.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:44:15",
+"name": "Cofense",
+"domain": "cofense.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "manager@code-b.dev",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:44:15",
+"name": "Code B Solutions",
+"domain": "code-b.dev",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "contactus@clootrack.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:44:17",
+"name": "Clootrack",
+"domain": "clootrack.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "pr@clootrack.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:44:17",
+"name": "Clootrack",
+"domain": "clootrack.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "navigate@civo.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:44:17",
+"name": "Civo",
+"domain": "civo.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@clevertech.biz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:44:19",
+"name": "Clevertech",
+"domain": "clevertech.biz",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@codelikeagirl.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:44:29",
+"name": "Code Like a Girl",
+"domain": "codelikeagirl.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "contato@coodesh.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:44:49",
+"name": "Coodesh",
+"domain": "coodesh.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "help@coodesh.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:44:49",
+"name": "Coodesh",
+"domain": "coodesh.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@comet.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:44:58",
+"name": "Comet",
+"domain": "comet.co",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@connexa.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:04",
+"name": "Connexa",
+"domain": "connexa.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@consensys.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:08",
+"name": "ConsenSys Inc",
+"domain": "consensys.net",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@compuco.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:09",
+"name": "Compucorp",
+"domain": "compuco.io",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@creex.team",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:15",
+"name": "CREEX TEAM",
+"domain": "creex.team",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "business@creex.team",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:15",
+"name": "CREEX TEAM",
+"domain": "creex.team",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@continu.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:18",
+"name": "Continu",
+"domain": "continu.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@conversio.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:21",
+"name": "Conversio",
+"domain": "conversio.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "recruiting@crowdstrike.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:45",
+"name": "Crowdstrike",
+"domain": "crowdstrike.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@crowdstrike.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:45",
+"name": "Crowdstrike",
+"domain": "crowdstrike.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@convert.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:49",
+"name": "Convert",
+"domain": "convert.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@corgibytes.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:52",
+"name": "Corgibytes",
+"domain": "corgibytes.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@cosmic-chimps.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:54",
+"name": "Cosmic Chimps",
+"domain": "cosmic-chimps.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@coreos.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:54",
+"name": "CoreOS",
+"domain": "coreos.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@core-apps.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:55",
+"name": "Core-Apps",
+"domain": "core-apps.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@cratedb.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:45:59",
+"name": "CrateDB",
+"domain": "cratedb.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@coursera.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:46:02",
+"name": "Coursera",
+"domain": "coursera.org",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "general@crazygames.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:46:06",
+"name": "CrazyGames",
+"domain": "crazygames.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "career@datawebot.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T12:46:16",
+"name": "datawebot",
+"domain": "datawebot.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@datawebot.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:46:16",
+"name": "datawebot",
+"domain": "datawebot.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@crossover.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:46:27",
+"name": "Crossover",
+"domain": "crossover.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "help@datasciencedojo.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:46:34",
+"name": "Data Science Dojo",
+"domain": "datasciencedojo.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@cueup.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:46:39",
+"name": "Cueup",
+"domain": "cueup.io",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@cvshealth.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:46:48",
+"name": "CVS Health",
+"domain": "cvshealth.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "win@customer.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:46:51",
+"name": "Customer.io",
+"domain": "customer.io",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@mycwt.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:46:55",
+"name": "CWT",
+"domain": "mycwt.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@darecode.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:46:56",
+"name": "darecode",
+"domain": "darecode.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@cyberwhale.tech",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:46:56",
+"name": "Cyber Whale",
+"domain": "cyberwhale.tech",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@daktronics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:46:57",
+"name": "Daktronics",
+"domain": "daktronics.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "contact@dappradar.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:47:25",
+"name": "DappRadar",
+"domain": "dappradar.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "advertising@dappradar.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:47:25",
+"name": "DappRadar",
+"domain": "dappradar.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@dsbrigade.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:47:25",
+"name": "Data Science Brigade",
+"domain": "dsbrigade.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@datadoghq.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:47:34",
+"name": "Datadog",
+"domain": "datadoghq.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "analystrelations@datadoghq.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:47:34",
+"name": "Datadog",
+"domain": "datadoghq.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@datarobot.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:47:37",
+"name": "DataRobot",
+"domain": "datarobot.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@datastax.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:47:42",
+"name": "DataStax",
+"domain": "datastax.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "james.r@dealdash.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:47:50",
+"name": "DealDash",
+"domain": "dealdash.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@dave.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:47:50",
+"name": "Dave",
+"domain": "dave.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@delighted.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:48:14",
+"name": "Delighted",
+"domain": "delighted.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "recops@digitalocean.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:48:52",
+"name": "DigitalOcean",
+"domain": "digitalocean.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@dribbble.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:49:15",
+"name": "Dribbble",
+"domain": "dribbble.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@doit.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:49:15",
+"name": "Doit",
+"domain": "doit.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@dnsimple.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:49:51",
+"name": "DNSimple",
+"domain": "dnsimple.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@dropbox.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:49:54",
+"name": "Dropbox",
+"domain": "dropbox.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@devspotlight.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:49:55",
+"name": "Dev Spotlight",
+"domain": "devspotlight.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@discord.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:49:55",
+"name": "Discord",
+"domain": "discord.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@eatstreet.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:49:55",
+"name": "EatStreet",
+"domain": "eatstreet.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@designcode.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:49:56",
+"name": "Designcode",
+"domain": "designcode.io",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "information@ebsco.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:49:56",
+"name": "EBSCO Information Services",
+"domain": "ebsco.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "pr@doximity.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:49:57",
+"name": "Doximity",
+"domain": "doximity.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "bd@doximity.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:49:57",
+"name": "Doximity",
+"domain": "doximity.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@deskpass.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:49:59",
+"name": "Deskpass",
+"domain": "deskpass.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "team@discourse.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:49:59",
+"name": "Discourse",
+"domain": "discourse.org",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@dynapictures.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:49:59",
+"name": "DynaPictures",
+"domain": "dynapictures.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@devsquad.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:50:02",
+"name": "Devsquad",
+"domain": "devsquad.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "service@dowjones.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:50:09",
+"name": "Dow jones",
+"domain": "dowjones.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "communications@dowjones.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:50:09",
+"name": "Dow jones",
+"domain": "dowjones.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "candidate_accessibility@elastic.co",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:50:38",
+"name": "Elastic",
+"domain": "elastic.co",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@elastic.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:50:38",
+"name": "Elastic",
+"domain": "elastic.co",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@ebury.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:50:48",
+"name": "Ebury",
+"domain": "ebury.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@envoy.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:50:49",
+"name": "Envoy",
+"domain": "envoy.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@ecosmic.space",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:50:49",
+"name": "Ecosmic",
+"domain": "ecosmic.space",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@meetedgar.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:50:52",
+"name": "Edgar",
+"domain": "meetedgar.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@envato.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:05",
+"name": "Envato",
+"domain": "envato.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "contact@epsyhealth.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:30",
+"name": "Epsy Health",
+"domain": "epsyhealth.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "info@edify.cr",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:30",
+"name": "Edify",
+"domain": "edify.cr",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "peter.castor@embraer.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:34",
+"name": "Embraer",
+"domain": "embraer.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "saint.silva@embraer.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:34",
+"name": "Embraer",
+"domain": "embraer.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@enok.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:36",
+"name": "Enok Collective",
+"domain": "enok.co",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@epam.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:36",
+"name": "EPAM",
+"domain": "epam.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@enjoei.com.br",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:37",
+"name": "Enjoei",
+"domain": "enjoei.com.br",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "theteam@entrision.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:38",
+"name": "Entrision",
+"domain": "entrision.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "hello@elsewhen.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:41",
+"name": "Elsewhen",
+"domain": "elsewhen.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@encora.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:41",
+"name": "Encora",
+"domain": "encora.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "customersuccess@engineyard.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:42",
+"name": "EngineYard (Support Team)",
+"domain": "engineyard.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "contact@ergeon.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:43",
+"name": "Ergeon",
+"domain": "ergeon.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "pm@ergeon.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:43",
+"name": "Ergeon",
+"domain": "ergeon.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@employmenthero.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:51",
+"name": "Employment Hero",
+"domain": "employmenthero.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@epicgames.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:56",
+"name": "Epic Games",
+"domain": "epicgames.com",
+"co_source": "remoteintech",
+"city": null
+},
+{
+"email": "careers@emsisoft.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T12:51:58",
+"name": "Emsisoft",
+"domain": "emsisoft.com",
 "co_source": "remoteintech",
 "city": null
 }
