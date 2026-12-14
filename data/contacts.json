@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-14T06:18:44",
+"updated": "2026-12-14T06:33:47",
 "stats": {
 "companies": 6144,
-"waiting_to_search": 3537,
-"no_email": 43,
-"with_email": 2536
+"waiting_to_search": 3391,
+"no_email": 47,
+"with_email": 2678
 },
 "contacts": [
 {
@@ -28096,6 +28096,1576 @@
 "domain": "peoplecq.com",
 "co_source": "yc-all",
 "city": "Cairo, Cairo Governorate, Egypt"
+},
+{
+"email": "careers@nuntiustx.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T06:18:47",
+"name": "Nuntius Therapeutics",
+"domain": "nuntiustx.com",
+"co_source": "yc-all",
+"city": "London, England, United Kingdom"
+},
+{
+"email": "info@nuntiustx.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:18:47",
+"name": "Nuntius Therapeutics",
+"domain": "nuntiustx.com",
+"co_source": "yc-all",
+"city": "London, England, United Kingdom"
+},
+{
+"email": "info@arpio.io",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T06:19:30",
+"name": "Arpio",
+"domain": "arpio.io",
+"co_source": "yc-all",
+"city": "Durham, NC, USA; Remote"
+},
+{
+"email": "hello@bloomapp.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:05",
+"name": "Bloom",
+"domain": "bloomapp.com",
+"co_source": "yc-all",
+"city": "New York City, NY, USA; San Francisco, CA, USA"
+},
+{
+"email": "careers@getclearapp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:42",
+"name": "Clear",
+"domain": "getclearapp.com",
+"co_source": "yc-all",
+"city": "London, England, United Kingdom; Remote"
+},
+{
+"email": "careers@broad.app",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:42",
+"name": "Broad",
+"domain": "broad.app",
+"co_source": "yc-all",
+"city": "London, England, United Kingdom; Remote"
+},
+{
+"email": "careers@hoop.dev",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:42",
+"name": "hoop.dev",
+"domain": "hoop.dev",
+"co_source": "yc-all",
+"city": "Rio de Janeiro, RJ, Brazil; Remote"
+},
+{
+"email": "careers@estoca.com.br",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:43",
+"name": "Estoca",
+"domain": "estoca.com.br",
+"co_source": "yc-all",
+"city": "S\u00e3o Paulo, SP, Brazil"
+},
+{
+"email": "careers@djamo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:43",
+"name": "Djamo",
+"domain": "djamo.com",
+"co_source": "yc-all",
+"city": "Abidjan, Abidjan Autonomous District, Ivory Coast; Dakar, Dakar Region, Senegal"
+},
+{
+"email": "team@navattic.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:44",
+"name": "Navattic",
+"domain": "navattic.com",
+"co_source": "yc-all",
+"city": "New York City, NY, USA"
+},
+{
+"email": "info@mayan.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:46",
+"name": "Mayan",
+"domain": "mayan.co",
+"co_source": "yc-all",
+"city": "Las Vegas, NV, USA; Remote"
+},
+{
+"email": "marketing@mayan.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:46",
+"name": "Mayan",
+"domain": "mayan.co",
+"co_source": "yc-all",
+"city": "Las Vegas, NV, USA; Remote"
+},
+{
+"email": "hello@letsrecover.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:47",
+"name": "Recover",
+"domain": "letsrecover.com",
+"co_source": "yc-all",
+"city": "San Diego, CA, USA"
+},
+{
+"email": "alumnos@poliglota.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:48",
+"name": "Poliglota",
+"domain": "poliglota.org",
+"co_source": "yc-all",
+"city": "Santiago, Santiago Metropolitan Region, Chile"
+},
+{
+"email": "hola@poliglota.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:48",
+"name": "Poliglota",
+"domain": "poliglota.org",
+"co_source": "yc-all",
+"city": "Santiago, Santiago Metropolitan Region, Chile"
+},
+{
+"email": "info@somosinternet.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:48",
+"name": "Somos",
+"domain": "somosinternet.co",
+"co_source": "yc-all",
+"city": "Medell\u00edn, Antioquia, Colombia"
+},
+{
+"email": "bilal@voosh.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:49",
+"name": "Voosh",
+"domain": "voosh.ai",
+"co_source": "yc-all",
+"city": "Bengaluru, KA, India"
+},
+{
+"email": "hi@wasp-lang.dev",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:52",
+"name": "Wasp",
+"domain": "wasp-lang.dev",
+"co_source": "yc-all",
+"city": "Zagreb, Croatia; Remote"
+},
+{
+"email": "kayla.white@upchieve.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:55",
+"name": "UPchieve",
+"domain": "upchieve.org",
+"co_source": "yc-all",
+"city": "New York City, NY, USA; New York, NY, USA; Remote"
+},
+{
+"email": "hello@upchieve.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:55",
+"name": "UPchieve",
+"domain": "upchieve.org",
+"co_source": "yc-all",
+"city": "New York City, NY, USA; New York, NY, USA; Remote"
+},
+{
+"email": "careers@marqvision.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:20:57",
+"name": "MarqVision",
+"domain": "marqvision.com",
+"co_source": "yc-all",
+"city": "Los Angeles, CA, USA"
+},
+{
+"email": "careers@vendease.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:21:00",
+"name": "Vendease",
+"domain": "vendease.com",
+"co_source": "yc-all",
+"city": "Lagos, LA, Nigeria; LA, Nigeria"
+},
+{
+"email": "careers@h3x.tech",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:21:40",
+"name": "H3X Technologies",
+"domain": "h3x.tech",
+"co_source": "yc-all",
+"city": "Denver, CO, USA"
+},
+{
+"email": "careers@getkanda.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:21:55",
+"name": "Kanda",
+"domain": "getkanda.com",
+"co_source": "yc-all",
+"city": "Birmingham, England, United Kingdom; Remote"
+},
+{
+"email": "careers@camlist.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:10",
+"name": "Camlist",
+"domain": "camlist.com",
+"co_source": "yc-all",
+"city": "London, England, United Kingdom; Remote"
+},
+{
+"email": "invest@kilobaser.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:21",
+"name": "Kilobaser",
+"domain": "kilobaser.com",
+"co_source": "yc-all",
+"city": "Graz, Styria, Austria"
+},
+{
+"email": "careers@mynextderma.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:23",
+"name": "My NextDerma",
+"domain": "mynextderma.com",
+"co_source": "yc-all",
+"city": "Zapopan, Jal., Mexico"
+},
+{
+"email": "careers@chorussleep.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:23",
+"name": "Chorus Sleep",
+"domain": "chorussleep.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA; Remote"
+},
+{
+"email": "careers@ollama.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:25",
+"name": "Ollama",
+"domain": "ollama.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "careers@humance.tech",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:25",
+"name": "Humance",
+"domain": "humance.tech",
+"co_source": "yc-all",
+"city": "Seoul, Seoul, South Korea; Remote"
+},
+{
+"email": "careers@magicbell.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:25",
+"name": "MagicBell",
+"domain": "magicbell.com",
+"co_source": "yc-all",
+"city": "Barcelona, CT, Spain; Remote"
+},
+{
+"email": "contact@reshapebiotech.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:26",
+"name": "Reshape Biotech",
+"domain": "reshapebiotech.com",
+"co_source": "yc-all",
+"city": "Copenhagen, Denmark"
+},
+{
+"email": "careers@nextpay.world",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:27",
+"name": "NextPay",
+"domain": "nextpay.world",
+"co_source": "yc-all",
+"city": "Makati, NCR, Philippines"
+},
+{
+"email": "careers@aoadx.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:27",
+"name": "AOA Dx",
+"domain": "aoadx.com",
+"co_source": "yc-all",
+"city": "Denver, CO, USA; Cambridge, MA, USA"
+},
+{
+"email": "info@aoadx.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:27",
+"name": "AOA Dx",
+"domain": "aoadx.com",
+"co_source": "yc-all",
+"city": "Denver, CO, USA; Cambridge, MA, USA"
+},
+{
+"email": "careers@iflux.app",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:28",
+"name": "Flux",
+"domain": "iflux.app",
+"co_source": "yc-all",
+"city": "Lagos, LA, Nigeria; LA, Nigeria"
+},
+{
+"email": "compliance@palla.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:29",
+"name": "Palla",
+"domain": "palla.com",
+"co_source": "yc-all",
+"city": "Remote"
+},
+{
+"email": "careers@marketfeed.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:31",
+"name": "marketfeed",
+"domain": "marketfeed.com",
+"co_source": "yc-all",
+"city": "Bengaluru, KA, India"
+},
+{
+"email": "compradores@kiwify.com.br",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:34",
+"name": "Kiwify",
+"domain": "kiwify.com.br",
+"co_source": "yc-all",
+"city": "SC, Brazil; Remote"
+},
+{
+"email": "infoprodutores@kiwify.com.br",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:34",
+"name": "Kiwify",
+"domain": "kiwify.com.br",
+"co_source": "yc-all",
+"city": "SC, Brazil; Remote"
+},
+{
+"email": "business@cococart.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:41",
+"name": "Cococart",
+"domain": "cococart.co",
+"co_source": "yc-all",
+"city": "Madrid, Community of Madrid, Spain; Singapore, Singapore; Remote"
+},
+{
+"email": "help@cococart.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:41",
+"name": "Cococart",
+"domain": "cococart.co",
+"co_source": "yc-all",
+"city": "Madrid, Community of Madrid, Spain; Singapore, Singapore; Remote"
+},
+{
+"email": "info@inversionspace.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T06:22:58",
+"name": "Inversion Space",
+"domain": "inversionspace.com",
+"co_source": "yc-all",
+"city": "Los Angeles, CA, USA"
+},
+{
+"email": "careers@vuiapp.vn",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:23:06",
+"name": "Nano Technologies",
+"domain": "vuiapp.vn",
+"co_source": "yc-all",
+"city": "Hanoi, Vietnam"
+},
+{
+"email": "hello@talus.bio",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T06:23:09",
+"name": "Talus Bio",
+"domain": "talus.bio",
+"co_source": "yc-all",
+"city": "Seattle, WA, USA"
+},
+{
+"email": "contact@palettehq.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:23:27",
+"name": "PaletteHQ",
+"domain": "palettehq.com",
+"co_source": "yc-all",
+"city": "GE, Switzerland; Paris, \u00cele-de-France, France; Remote"
+},
+{
+"email": "pr@openlayer.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:23:31",
+"name": "Openlayer",
+"domain": "openlayer.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "careers@deskimo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:23:42",
+"name": "Deskimo",
+"domain": "deskimo.com",
+"co_source": "yc-all",
+"city": "Singapore, Singapore; Remote"
+},
+{
+"email": "founders@promakhos.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:23:52",
+"name": "Promakhos Therapeutics",
+"domain": "promakhos.com",
+"co_source": "yc-all",
+"city": "Boston, MA, USA"
+},
+{
+"email": "careers@blixo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:23:58",
+"name": "Blixo",
+"domain": "blixo.com",
+"co_source": "yc-all",
+"city": "Miami, FL, USA; Remote"
+},
+{
+"email": "careers@superwall.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:24:03",
+"name": "Superwall",
+"domain": "superwall.com",
+"co_source": "yc-all",
+"city": "New York City, NY, USA"
+},
+{
+"email": "careers@contalink.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:24:04",
+"name": "Contalink",
+"domain": "contalink.com",
+"co_source": "yc-all",
+"city": "Monterrey, N.L., Mexico"
+},
+{
+"email": "careers@artillery.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:24:05",
+"name": "Artillery",
+"domain": "artillery.io",
+"co_source": "yc-all",
+"city": "Limerick, County Limerick, Ireland; Remote"
+},
+{
+"email": "careers@hotglue.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:24:08",
+"name": "hotglue",
+"domain": "hotglue.com",
+"co_source": "yc-all",
+"city": "Washington, DC, USA"
+},
+{
+"email": "info@mindstate.design",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:24:09",
+"name": "Mindstate Design Labs",
+"domain": "mindstate.design",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "careers@yummysuperapp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:24:09",
+"name": "Yummy",
+"domain": "yummysuperapp.com",
+"co_source": "yc-all",
+"city": "Los Angeles, CA, USA"
+},
+{
+"email": "letschat@ourhivehealth.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:24:12",
+"name": "Hive Health",
+"domain": "ourhivehealth.com",
+"co_source": "yc-all",
+"city": "Manila, NCR, Philippines"
+},
+{
+"email": "careers@pipekit.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:24:12",
+"name": "Pipekit",
+"domain": "pipekit.io",
+"co_source": "yc-all",
+"city": "Remote"
+},
+{
+"email": "hello@customily.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:47",
+"name": "Customily",
+"domain": "customily.com",
+"co_source": "yc-all",
+"city": "St. Louis, MO, USA; Remote"
+},
+{
+"email": "careers@archbee.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:48",
+"name": "Archbee",
+"domain": "archbee.com",
+"co_source": "yc-all",
+"city": "Bucharest, Bucharest, Romania; Remote"
+},
+{
+"email": "hello@potion.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:48",
+"name": "Potion",
+"domain": "potion.ai",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "careers@carbonfact.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:48",
+"name": "Carbonfact",
+"domain": "carbonfact.com",
+"co_source": "yc-all",
+"city": "Paris, \u00cele-de-France, France"
+},
+{
+"email": "hello@affogato.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:49",
+"name": "Affogato AI",
+"domain": "affogato.ai",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "careers@jestor.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:50",
+"name": "Jestor",
+"domain": "jestor.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "hi@ananya.health",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:50",
+"name": "Ananya Health",
+"domain": "ananya.health",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "careers@levro.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:51",
+"name": "Levro",
+"domain": "levro.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "careers@concordmaterials.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:51",
+"name": "Concord Materials",
+"domain": "concordmaterials.com",
+"co_source": "yc-all",
+"city": "New York City, NY, USA; New York, NY, USA"
+},
+{
+"email": "help@flow.club",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:52",
+"name": "Flow Club",
+"domain": "flow.club",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "careers@abstra.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:53",
+"name": "Abstra",
+"domain": "abstra.io",
+"co_source": "yc-all",
+"city": "S\u00e3o Paulo, SP, Brazil; Remote"
+},
+{
+"email": "careers@catenabiosciences.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:53",
+"name": "Catena Biosciences",
+"domain": "catenabiosciences.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA; Berkeley, CA, USA"
+},
+{
+"email": "careers@karboncard.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:55",
+"name": "Karbon Card",
+"domain": "karboncard.com",
+"co_source": "yc-all",
+"city": "Bengaluru, KA, India"
+},
+{
+"email": "kosh@koshex.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:57",
+"name": "Koshex",
+"domain": "koshex.com",
+"co_source": "yc-all",
+"city": "Bengaluru, KA, India"
+},
+{
+"email": "careers@stipop.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:25:58",
+"name": "Stipop",
+"domain": "stipop.io",
+"co_source": "yc-all",
+"city": "Seoul, Seoul, South Korea; Santa Monica, CA, USA"
+},
+{
+"email": "careers@odwen.co.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:26:03",
+"name": "ODWEN",
+"domain": "odwen.co.in",
+"co_source": "yc-all",
+"city": "Delhi, DL, India"
+},
+{
+"email": "careers@plusidentity.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:26:56",
+"name": "PlusIdentity",
+"domain": "plusidentity.com",
+"co_source": "yc-all",
+"city": "New York City, NY, USA"
+},
+{
+"email": "careers@echoeshq.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:26:56",
+"name": "Echoes HQ",
+"domain": "echoeshq.com",
+"co_source": "yc-all",
+"city": "Amsterdam, NH, Netherlands; Remote"
+},
+{
+"email": "careers@socosearch.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:26:59",
+"name": "Soco",
+"domain": "socosearch.com",
+"co_source": "yc-all",
+"city": "Dallas, TX, USA"
+},
+{
+"email": "careers@instacrops.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:23",
+"name": "Instacrops",
+"domain": "instacrops.com",
+"co_source": "yc-all",
+"city": "Santiago, Santiago Metropolitan Region, Chile"
+},
+{
+"email": "careers@salarybook.co.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:27",
+"name": "SalaryBook",
+"domain": "salarybook.co.in",
+"co_source": "yc-all",
+"city": "Bengaluru, KA, India"
+},
+{
+"email": "careers@zazos.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:29",
+"name": "zaz\u26a1\ufe0fos",
+"domain": "zazos.com",
+"co_source": "yc-all",
+"city": "S\u00e3o Paulo, SP, Brazil"
+},
+{
+"email": "careers@blockerx.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:30",
+"name": "Atmana",
+"domain": "blockerx.net",
+"co_source": "yc-all",
+"city": "Dubai, Dubai, United Arab Emirates; Remote"
+},
+{
+"email": "concierge@instalab.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:31",
+"name": "Instalab",
+"domain": "instalab.com",
+"co_source": "yc-all",
+"city": "New York City, NY, USA"
+},
+{
+"email": "careers@getcabal.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:32",
+"name": "Cabal",
+"domain": "getcabal.com",
+"co_source": "yc-all",
+"city": "New York City, NY, USA; San Francisco, CA, USA; Remote"
+},
+{
+"email": "careers@getswipe.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:32",
+"name": "Swipe",
+"domain": "getswipe.in",
+"co_source": "yc-all",
+"city": "Hyderabad, Telangana, India"
+},
+{
+"email": "careers@advantageclub.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:34",
+"name": "Advantage Club",
+"domain": "advantageclub.co",
+"co_source": "yc-all",
+"city": "Gurugram, HR, India; San Francisco, CA, USA; Bengaluru, KA, India; Chicago, IL, USA; Mumbai, MH, India; Manila, NCR, Philippines; Dubai, Dubai, United Arab Emirates; Singapore, Singapore"
+},
+{
+"email": "careers@mobileboost.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:36",
+"name": "MobileBoost",
+"domain": "mobileboost.io",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA; Remote"
+},
+{
+"email": "info@biteninja.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:37",
+"name": "Bite Ninja",
+"domain": "biteninja.com",
+"co_source": "yc-all",
+"city": "Memphis, TN, USA"
+},
+{
+"email": "talento@trii.co",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:38",
+"name": "trii",
+"domain": "trii.co",
+"co_source": "yc-all",
+"city": "Medell\u00edn, Antioquia, Colombia"
+},
+{
+"email": "edisson@trii.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:38",
+"name": "trii",
+"domain": "trii.co",
+"co_source": "yc-all",
+"city": "Medell\u00edn, Antioquia, Colombia"
+},
+{
+"email": "sameer@appx.co.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:40",
+"name": "AppX",
+"domain": "appx.co.in",
+"co_source": "yc-all",
+"city": "New Delhi, DL, India"
+},
+{
+"email": "help@snapcalorie.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:47",
+"name": "SnapCalorie",
+"domain": "snapcalorie.com",
+"co_source": "yc-all",
+"city": "New York City, NY, USA; Washington, DC, USA"
+},
+{
+"email": "careers@anakin.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:48",
+"name": "Anakin",
+"domain": "anakin.io",
+"co_source": "yc-all",
+"city": "Austin, TX, USA"
+},
+{
+"email": "contact@hypercore.ai",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T06:27:59",
+"name": "Hypercore",
+"domain": "hypercore.ai",
+"co_source": "yc-all",
+"city": "Tel Aviv-Yafo, Tel Aviv District, Israel"
+},
+{
+"email": "jobs@awesomic.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T06:28:09",
+"name": "Awesomic",
+"domain": "awesomic.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "careers@instakin.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:28:28",
+"name": "InstaKin",
+"domain": "instakin.com",
+"co_source": "yc-all",
+"city": "Houston, TX, USA; Boston, MA, USA; Remote"
+},
+{
+"email": "team@studystream.live",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:28:31",
+"name": "StudyStream",
+"domain": "studystream.live",
+"co_source": "yc-all",
+"city": "London, England, United Kingdom; Remote"
+},
+{
+"email": "reporting@studystream.live",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:28:31",
+"name": "StudyStream",
+"domain": "studystream.live",
+"co_source": "yc-all",
+"city": "London, England, United Kingdom; Remote"
+},
+{
+"email": "careers@fitia.app",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:28:37",
+"name": "Fitia",
+"domain": "fitia.app",
+"co_source": "yc-all",
+"city": "Lima, Lima Province, Peru"
+},
+{
+"email": "perseus@union54.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:28:45",
+"name": "Union54",
+"domain": "union54.com",
+"co_source": "yc-all",
+"city": "Lusaka, Lusaka Province, Zambia; Remote"
+},
+{
+"email": "careers@salarybox.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:28:49",
+"name": "SalaryBox",
+"domain": "salarybox.in",
+"co_source": "yc-all",
+"city": "Gurugram, HR, India"
+},
+{
+"email": "careers@sentiyen.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:29:02",
+"name": "Sentiyen",
+"domain": "sentiyen.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA; Remote"
+},
+{
+"email": "soporte.cl@rendalomaq.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:29:02",
+"name": "RendaloMaq",
+"domain": "rendalomaq.com",
+"co_source": "yc-all",
+"city": "Santiago, Santiago Metropolitan Region, Chile"
+},
+{
+"email": "careers@britebenefits.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:29:12",
+"name": "Brite",
+"domain": "britebenefits.com",
+"co_source": "yc-all",
+"city": "Salt Lake City, UT, USA"
+},
+{
+"email": "albert@dailybot.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:29:13",
+"name": "Dailybot",
+"domain": "dailybot.com",
+"co_source": "yc-all",
+"city": "Remote, OR, USA; Remote"
+},
+{
+"email": "hello@usekaya.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:29:15",
+"name": "Kaya",
+"domain": "usekaya.com",
+"co_source": "yc-all",
+"city": "London, England, United Kingdom; Remote"
+},
+{
+"email": "reach@ivy.homes",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:29:16",
+"name": "Ivy Homes",
+"domain": "ivy.homes",
+"co_source": "yc-all",
+"city": "Bengaluru, KA, India"
+},
+{
+"email": "ventas@konta.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:29:17",
+"name": "Konta.com",
+"domain": "konta.com",
+"co_source": "yc-all",
+"city": "Monterrey, N.L., Mexico"
+},
+{
+"email": "info@konta.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:29:17",
+"name": "Konta.com",
+"domain": "konta.com",
+"co_source": "yc-all",
+"city": "Monterrey, N.L., Mexico"
+},
+{
+"email": "chris@shoplocale.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:29:24",
+"name": "Locale",
+"domain": "shoplocale.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "contactus@verihubs.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:29:25",
+"name": "Verihubs",
+"domain": "verihubs.com",
+"co_source": "yc-all",
+"city": "Jakarta, Jakarta, Indonesia"
+},
+{
+"email": "help@redbean.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:29:26",
+"name": "Redbean",
+"domain": "redbean.ai",
+"co_source": "yc-all",
+"city": "Ho Chi Minh City, Vietnam; Remote"
+},
+{
+"email": "hello@jovian.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:29:53",
+"name": "Jovian",
+"domain": "jovian.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA; Remote"
+},
+{
+"email": "hello@repool.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T06:30:28",
+"name": "Repool",
+"domain": "repool.com",
+"co_source": "yc-all",
+"city": "New York City, NY, USA; New York, NY, USA"
+},
+{
+"email": "hello@pluggy.ai",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T06:30:31",
+"name": "Pluggy",
+"domain": "pluggy.ai",
+"co_source": "yc-all",
+"city": "S\u00e3o Paulo, SP, Brazil; Remote"
+},
+{
+"email": "careers@warpfy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:30:53",
+"name": "Warpfy",
+"domain": "warpfy.com",
+"co_source": "yc-all",
+"city": "Singapore, Singapore"
+},
+{
+"email": "careers@monet.com.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:30:55",
+"name": "Monet",
+"domain": "monet.com.co",
+"co_source": "yc-all",
+"city": "Miami, FL, USA; Remote"
+},
+{
+"email": "hiring@matidor.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T06:30:58",
+"name": "Matidor.com",
+"domain": "matidor.com",
+"co_source": "yc-all",
+"city": "Vancouver, BC, Canada; Remote"
+},
+{
+"email": "info@matidor.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:30:58",
+"name": "Matidor.com",
+"domain": "matidor.com",
+"co_source": "yc-all",
+"city": "Vancouver, BC, Canada; Remote"
+},
+{
+"email": "careers@pideaky.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:21",
+"name": "Pideaky",
+"domain": "pideaky.com",
+"co_source": "yc-all",
+"city": "Monterrey, N.L., Mexico"
+},
+{
+"email": "careers@algoviral.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:27",
+"name": "AlgoViral",
+"domain": "algoviral.com",
+"co_source": "yc-all",
+"city": "London, England, United Kingdom"
+},
+{
+"email": "careers@glitzi.com.mx",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:30",
+"name": "Glitzi",
+"domain": "glitzi.com.mx",
+"co_source": "yc-all",
+"city": "Mexico City, CDMX, Mexico"
+},
+{
+"email": "careers@planet-a-foods.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:30",
+"name": "Planet A Foods",
+"domain": "planet-a-foods.com",
+"co_source": "yc-all",
+"city": "Munich, BY, Germany"
+},
+{
+"email": "accounting@govly.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:31",
+"name": "Govly",
+"domain": "govly.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA; Remote"
+},
+{
+"email": "career@momomedical.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:32",
+"name": "Momo Medical",
+"domain": "momomedical.com",
+"co_source": "yc-all",
+"city": "Delft, ZH, Netherlands; San Francisco, CA, USA"
+},
+{
+"email": "helpdesk@momomedical.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:32",
+"name": "Momo Medical",
+"domain": "momomedical.com",
+"co_source": "yc-all",
+"city": "Delft, ZH, Netherlands; San Francisco, CA, USA"
+},
+{
+"email": "careers@aitechpacks.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:32",
+"name": "AI Tech Packs",
+"domain": "aitechpacks.com",
+"co_source": "yc-all",
+"city": "Los Angeles, CA, USA"
+},
+{
+"email": "careers@okani.care",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:33",
+"name": "Okani",
+"domain": "okani.care",
+"co_source": "yc-all",
+"city": "Paris, \u00cele-de-France, France; Mexico City, CDMX, Mexico; Remote"
+},
+{
+"email": "careers@onebrief.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:33",
+"name": "Onebrief",
+"domain": "onebrief.com",
+"co_source": "yc-all",
+"city": "Honolulu, HI, USA; Remote"
+},
+{
+"email": "soporte@monto.mx",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:34",
+"name": "Monto",
+"domain": "monto.mx",
+"co_source": "yc-all",
+"city": "Monterrey, N.L., Mexico; Remote"
+},
+{
+"email": "careers@flu.ke",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:36",
+"name": "fluke",
+"domain": "flu.ke",
+"co_source": "yc-all",
+"city": "S\u00e3o Paulo, SP, Brazil"
+},
+{
+"email": "contact@ensoanalytics.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:36",
+"name": "Enso",
+"domain": "ensoanalytics.com",
+"co_source": "yc-all",
+"city": "Krak\u00f3w, Lesser Poland Voivodeship, Poland; Remote"
+},
+{
+"email": "partner@cloudanix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:37",
+"name": "Cloudanix",
+"domain": "cloudanix.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA; Sunnyvale, CA, USA"
+},
+{
+"email": "recruitment@yemaachi.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:38",
+"name": "Yemaachi Biotechnology",
+"domain": "yemaachi.com",
+"co_source": "yc-all",
+"city": "Accra, Greater Accra Region, Ghana"
+},
+{
+"email": "info@yemaachi.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:38",
+"name": "Yemaachi Biotechnology",
+"domain": "yemaachi.com",
+"co_source": "yc-all",
+"city": "Accra, Greater Accra Region, Ghana"
+},
+{
+"email": "hello@tiriel.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:40",
+"name": "Tiriel AI",
+"domain": "tiriel.ai",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "partners@tiriel.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:40",
+"name": "Tiriel AI",
+"domain": "tiriel.ai",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "careers@infiuss.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:44",
+"name": "Infiuss Health",
+"domain": "infiuss.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA; LA, Nigeria"
+},
+{
+"email": "info@infiuss.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T06:31:44",
+"name": "Infiuss Health",
+"domain": "infiuss.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA; LA, Nigeria"
+},
+{
+"email": "privacidad@burodeingresos.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:32:10",
+"name": "Bur\u00f3 de Ingresos",
+"domain": "burodeingresos.com",
+"co_source": "yc-all",
+"city": "Mexico City, CDMX, Mexico"
+},
+{
+"email": "help@shipblu.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T06:32:20",
+"name": "ShipBlu",
+"domain": "shipblu.com",
+"co_source": "yc-all",
+"city": "Cairo, Cairo Governorate, Egypt"
+},
+{
+"email": "hello@geostar.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:32:36",
+"name": "Geostar",
+"domain": "geostar.ai",
+"co_source": "yc-all",
+"city": "New York City, NY, USA; Remote"
+},
+{
+"email": "careers@cero.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:32:39",
+"name": "Cero",
+"domain": "cero.ai",
+"co_source": "yc-all",
+"city": "Santiago, Santiago Metropolitan Region, Chile; Remote"
+},
+{
+"email": "careers@arrowcheckout.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:32:41",
+"name": "Arrow",
+"domain": "arrowcheckout.com",
+"co_source": "yc-all",
+"city": "Singapore, Singapore"
+},
+{
+"email": "seller@cartpanda.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:33:07",
+"name": "Cartpanda",
+"domain": "cartpanda.com",
+"co_source": "yc-all",
+"city": "S\u00e3o Paulo, SP, Brazil; Remote"
+},
+{
+"email": "careers@mergent.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:33:08",
+"name": "Mergent",
+"domain": "mergent.co",
+"co_source": "yc-all",
+"city": "Austin, TX, USA; Remote"
+},
+{
+"email": "info@astekdx.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T06:33:13",
+"name": "Astek Diagnostics",
+"domain": "astekdx.com",
+"co_source": "yc-all",
+"city": "Baltimore, MD, USA"
+},
+{
+"email": "soporte@encuadrado.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:33:15",
+"name": "Encuadrado",
+"domain": "encuadrado.com",
+"co_source": "yc-all",
+"city": "Santiago, Santiago Metropolitan Region, Chile; Remote"
+},
+{
+"email": "careers@sequinai.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:33:16",
+"name": "Sequin",
+"domain": "sequinai.com",
+"co_source": "yc-all",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "careers@digistain.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:33:16",
+"name": "Digistain",
+"domain": "digistain.co.uk",
+"co_source": "yc-all",
+"city": "London, England, United Kingdom"
+},
+{
+"email": "hello@whalesync.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:33:17",
+"name": "Whalesync",
+"domain": "whalesync.com",
+"co_source": "yc-all",
+"city": "Saint Petersburg, FL, USA; Remote"
+},
+{
+"email": "careers@intellect.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:33:17",
+"name": "Intellect",
+"domain": "intellect.co",
+"co_source": "yc-all",
+"city": "Singapore, Singapore"
+},
+{
+"email": "careers@alephee.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:33:18",
+"name": "Aleph Solutions (Alephee)",
+"domain": "alephee.com",
+"co_source": "yc-all",
+"city": "Buenos Aires, CABA, Argentina; Buenos Aires, Buenos Aires, Argentina; Remote"
+},
+{
+"email": "careers@mallocprivacy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:33:20",
+"name": "Malloc Inc",
+"domain": "mallocprivacy.com",
+"co_source": "yc-all",
+"city": "Nicosia, Nicosia, Cyprus"
+},
+{
+"email": "careers@alrighty.me",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-14T06:33:20",
+"name": "Alrighty",
+"domain": "alrighty.me",
+"co_source": "yc-all",
+"city": "New York City, NY, USA"
+},
+{
+"email": "hola@lapzo.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-14T06:33:20",
+"name": "lapzo",
+"domain": "lapzo.com",
+"co_source": "yc-all",
+"city": "Monterrey, N.L., Mexico; N.L., Mexico; Remote"
+},
+{
+"email": "complaints@lemfi.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:33:21",
+"name": "LemFi",
+"domain": "lemfi.com",
+"co_source": "yc-all",
+"city": "London, England, United Kingdom"
+},
+{
+"email": "hola@vincoed.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-14T06:33:29",
+"name": "Vinco",
+"domain": "vincoed.com",
+"co_source": "yc-all",
+"city": "Monterrey, N.L., Mexico"
 }
 ]
 }
