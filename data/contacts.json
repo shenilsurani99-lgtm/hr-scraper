@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-15T12:55:12",
+"updated": "2026-12-15T13:10:19",
 "stats": {
 "companies": 29956,
-"waiting_to_search": 11331,
-"no_email": 1525,
-"with_email": 16970
+"waiting_to_search": 11162,
+"no_email": 1544,
+"with_email": 17120
 },
 "contacts": [
 {
@@ -192356,6 +192356,1746 @@
 "domain": "mdsave.com",
 "co_source": "wikidata",
 "city": "Brentwood, United States"
+},
+{
+"email": "gtamrecruiting@goldentree.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T12:55:29",
+"name": "GoldenTree Asset Management",
+"domain": "goldentree.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "info@goldentree.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:55:29",
+"name": "GoldenTree Asset Management",
+"domain": "goldentree.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "careers@vanu.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T12:55:42",
+"name": "Vanu inc",
+"domain": "vanu.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@vanu.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T12:55:42",
+"name": "Vanu inc",
+"domain": "vanu.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@lfafighting.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:56:19",
+"name": "Legacy Fighting Alliance",
+"domain": "lfafighting.com",
+"co_source": "wikidata",
+"city": "Texas, United States"
+},
+{
+"email": "careers@cumberlandpharma.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:56:25",
+"name": "Cumberland Pharmaceuticals (United States)",
+"domain": "cumberlandpharma.com",
+"co_source": "wikidata",
+"city": "Nashville, United States"
+},
+{
+"email": "careers@dataminr.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:56:28",
+"name": "Dataminr",
+"domain": "dataminr.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "careers@fusiongps.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:56:50",
+"name": "Fusion GPS",
+"domain": "fusiongps.com",
+"co_source": "wikidata",
+"city": "Washington, D.C., United States"
+},
+{
+"email": "kelly.barbeau@hshs.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:56:53",
+"name": "Hospital Sisters Health System",
+"domain": "hshs.org",
+"co_source": "wikidata",
+"city": "Springfield, United States"
+},
+{
+"email": "careers@crashlytics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:56:54",
+"name": "Crashlytics",
+"domain": "crashlytics.com",
+"co_source": "wikidata",
+"city": "Boston, United States"
+},
+{
+"email": "careers@dirtybirdrecords.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:56:55",
+"name": "Dirtybird Records",
+"domain": "dirtybirdrecords.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@etubics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:56:56",
+"name": "Etubics (United States)",
+"domain": "etubics.com",
+"co_source": "wikidata",
+"city": "Seattle, United States"
+},
+{
+"email": "careers@getclef.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:56:57",
+"name": "Clef",
+"domain": "getclef.com",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "jkoo@koo-associates.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:56:59",
+"name": "Koo & Associates International",
+"domain": "koo-associates.com",
+"co_source": "wikidata",
+"city": "Austin, United States"
+},
+{
+"email": "rma@patriotmemory.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:00",
+"name": "Patriot Memory",
+"domain": "patriotmemory.com",
+"co_source": "wikidata",
+"city": "Fremont, United States"
+},
+{
+"email": "marketingteam@patriotmemory.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:00",
+"name": "Patriot Memory",
+"domain": "patriotmemory.com",
+"co_source": "wikidata",
+"city": "Fremont, United States"
+},
+{
+"email": "careers@ofsoptics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:01",
+"name": "OFS",
+"domain": "ofsoptics.com",
+"co_source": "wikidata",
+"city": "Norcross, United States"
+},
+{
+"email": "peopleservices@matthey.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:05",
+"name": "Johnson Matthey (United States)",
+"domain": "matthey.com",
+"co_source": "wikidata",
+"city": "Wayne, United States"
+},
+{
+"email": "group.charity@matthey.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:05",
+"name": "Johnson Matthey (United States)",
+"domain": "matthey.com",
+"co_source": "wikidata",
+"city": "Wayne, United States"
+},
+{
+"email": "careers@hvac.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:05",
+"name": "HVAC.com",
+"domain": "hvac.com",
+"co_source": "wikidata",
+"city": "Davidson, United States"
+},
+{
+"email": "careers@zen-bio.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:11",
+"name": "Zen Bio",
+"domain": "zen-bio.com",
+"co_source": "wikidata",
+"city": "Durham, United States"
+},
+{
+"email": "careers@premise.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:15",
+"name": "Premise",
+"domain": "premise.com",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "careers@kpodj.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:23",
+"name": "KPODJ Lighting & DJ Gear",
+"domain": "kpodj.com",
+"co_source": "wikidata",
+"city": "Hopatcong, United States"
+},
+{
+"email": "recruiting@qiagen.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:23",
+"name": "Qiagen (United States)",
+"domain": "qiagen.com",
+"co_source": "wikidata",
+"city": "Valencia, United States"
+},
+{
+"email": "careers@marondahomes.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:25",
+"name": "Maronda Homes",
+"domain": "marondahomes.com",
+"co_source": "wikidata",
+"city": "Imperial, United States"
+},
+{
+"email": "human.resources@diag.bracco.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:33",
+"name": "Bracco (United States)",
+"domain": "bracco.com",
+"co_source": "wikidata",
+"city": "Princeton Meadows, United States"
+},
+{
+"email": "vuebox@bracco.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:33",
+"name": "Bracco (United States)",
+"domain": "bracco.com",
+"co_source": "wikidata",
+"city": "Princeton Meadows, United States"
+},
+{
+"email": "verifyoffer@magna.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:48",
+"name": "Magna International (United States)",
+"domain": "magna.com",
+"co_source": "wikidata",
+"city": "Troy, United States"
+},
+{
+"email": "agfahealthcarehrna@agfa.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:56",
+"name": "Agfa-Gevaert (United States)",
+"domain": "agfa.com",
+"co_source": "wikidata",
+"city": "Goose Creek, United States"
+},
+{
+"email": "viviane.dictus@agfa.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:57:56",
+"name": "Agfa-Gevaert (United States)",
+"domain": "agfa.com",
+"co_source": "wikidata",
+"city": "Goose Creek, United States"
+},
+{
+"email": "careers@magnitude.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:10",
+"name": "Magnitude Software",
+"domain": "magnitude.com",
+"co_source": "wikidata",
+"city": "Austin, United States"
+},
+{
+"email": "careers@lundbeck.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:24",
+"name": "Lundbeck (United States)",
+"domain": "lundbeck.com",
+"co_source": "wikidata",
+"city": "Deerfield, United States"
+},
+{
+"email": "careers@kuka.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:38",
+"name": "KUKA (United States)",
+"domain": "kuka.com",
+"co_source": "wikidata",
+"city": "Sterling Heights, United States"
+},
+{
+"email": "careers@chiesiusa.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:41",
+"name": "Chiesi (United States)",
+"domain": "chiesiusa.com",
+"co_source": "wikidata",
+"city": "Cary, United States"
+},
+{
+"email": "careers@neuralink.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:42",
+"name": "Neuralink",
+"domain": "neuralink.com",
+"co_source": "wikidata",
+"city": "Pioneer Building, United States"
+},
+{
+"email": "info@neuralink.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:42",
+"name": "Neuralink",
+"domain": "neuralink.com",
+"co_source": "wikidata",
+"city": "Pioneer Building, United States"
+},
+{
+"email": "careers@statuslabs.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:42",
+"name": "Status Labs",
+"domain": "statuslabs.com",
+"co_source": "wikidata",
+"city": "Austin, United States"
+},
+{
+"email": "tunnels@boringcompany.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:43",
+"name": "The Boring Company",
+"domain": "boringcompany.com",
+"co_source": "wikidata",
+"city": "Hawthorne, United States"
+},
+{
+"email": "careline@bp.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:45",
+"name": "BP Exploration (Alaska)",
+"domain": "bp.com",
+"co_source": "wikidata",
+"city": "Houston, United States"
+},
+{
+"email": "obsluga@bp.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:45",
+"name": "BP Exploration (Alaska)",
+"domain": "bp.com",
+"co_source": "wikidata",
+"city": "Houston, United States"
+},
+{
+"email": "careers@continental-corporation.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:46",
+"name": "Continental Corporation USA",
+"domain": "continental-corporation.com",
+"co_source": "wikidata",
+"city": "Auburn Hills, United States"
+},
+{
+"email": "careers@searsvacations.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:47",
+"name": "Sears Vacations",
+"domain": "searsvacations.com",
+"co_source": "wikidata",
+"city": "Scottsdale, United States"
+},
+{
+"email": "careers@novozymes.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:51",
+"name": "Novozymes (United States)",
+"domain": "novozymes.com",
+"co_source": "wikidata",
+"city": "Franklinton, United States"
+},
+{
+"email": "dkadim@coloplast.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:59",
+"name": "Coloplast (United States)",
+"domain": "coloplast.com",
+"co_source": "wikidata",
+"city": "Minneapolis, United States"
+},
+{
+"email": "dkkhu@coloplast.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:58:59",
+"name": "Coloplast (United States)",
+"domain": "coloplast.com",
+"co_source": "wikidata",
+"city": "Minneapolis, United States"
+},
+{
+"email": "careers@huawei.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:59:01",
+"name": "Huawei (United States)",
+"domain": "huawei.com",
+"co_source": "wikidata",
+"city": "Plano, United States"
+},
+{
+"email": "careers@ottobockus.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:59:06",
+"name": "Otto Bock (United States)",
+"domain": "ottobockus.com",
+"co_source": "wikidata",
+"city": "Austin, United States"
+},
+{
+"email": "careers@danfoss.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:59:16",
+"name": "Danfoss (United States)",
+"domain": "danfoss.com",
+"co_source": "wikidata",
+"city": "Arkadelphia, United States"
+},
+{
+"email": "info@evotec.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:59:23",
+"name": "Evotec (United States)",
+"domain": "evotec.com",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "suppliercodeofconduct@riotinto.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:59:25",
+"name": "Rio Tinto (United States)",
+"domain": "riotinto.com",
+"co_source": "wikidata",
+"city": "Denver, United States"
+},
+{
+"email": "cmadminstration@riotinto.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:59:25",
+"name": "Rio Tinto (United States)",
+"domain": "riotinto.com",
+"co_source": "wikidata",
+"city": "Denver, United States"
+},
+{
+"email": "careers@chaibio.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:59:27",
+"name": "Chai Bio",
+"domain": "chaibio.com",
+"co_source": "wikidata",
+"city": "Santa Clara, United States"
+},
+{
+"email": "info@knorr-bremse.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:59:31",
+"name": "Knorr-Bremse (United States)",
+"domain": "knorr-bremse.com",
+"co_source": "wikidata",
+"city": "Watertown, United States"
+},
+{
+"email": "anika.wild@knorr-bremse.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T12:59:31",
+"name": "Knorr-Bremse (United States)",
+"domain": "knorr-bremse.com",
+"co_source": "wikidata",
+"city": "Watertown, United States"
+},
+{
+"email": "careers@kyliecosmetics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:59:43",
+"name": "Kylie Cosmetics",
+"domain": "kyliecosmetics.com",
+"co_source": "wikidata",
+"city": "Oxnard, United States"
+},
+{
+"email": "careers@faurecia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T12:59:52",
+"name": "Faurecia (United States)",
+"domain": "faurecia.com",
+"co_source": "wikidata",
+"city": "Auburn Hills, United States"
+},
+{
+"email": "careers@ifttt.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:00:19",
+"name": "IFTTT Inc.",
+"domain": "ifttt.com",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "info@kaneka.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:00:28",
+"name": "Kaneka (United States)",
+"domain": "kaneka.com",
+"co_source": "wikidata",
+"city": "Pasadena, United States"
+},
+{
+"email": "mx@kaneka.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:00:28",
+"name": "Kaneka (United States)",
+"domain": "kaneka.com",
+"co_source": "wikidata",
+"city": "Pasadena, United States"
+},
+{
+"email": "careers@voith.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:00:32",
+"name": "Voith (United States)",
+"domain": "voith.com",
+"co_source": "wikidata",
+"city": "Appleton, United States"
+},
+{
+"email": "dora.khosrof@valeo.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:00:35",
+"name": "Valeo (United States)",
+"domain": "valeo.com",
+"co_source": "wikidata",
+"city": "Seymour, United States"
+},
+{
+"email": "florentina.deca@valeo.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:00:35",
+"name": "Valeo (United States)",
+"domain": "valeo.com",
+"co_source": "wikidata",
+"city": "Seymour, United States"
+},
+{
+"email": "careers@oerlikon.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:00:36",
+"name": "Oerlikon",
+"domain": "oerlikon.com",
+"co_source": "wikidata",
+"city": "St. Petersburg, United States"
+},
+{
+"email": "careers@engieresources.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:00:39",
+"name": "Engie Resources",
+"domain": "engieresources.com",
+"co_source": "wikidata",
+"city": "Houston, United States"
+},
+{
+"email": "careers@volvogroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:00:51",
+"name": "Volvo (United States)",
+"domain": "volvogroup.com",
+"co_source": "wikidata",
+"city": "Greensboro, United States"
+},
+{
+"email": "careers@sanofi.us",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:00:53",
+"name": "Sanofi-Aventis",
+"domain": "sanofi.us",
+"co_source": "wikidata",
+"city": "Bridgewater Township, United States"
+},
+{
+"email": "hamburg@atkinsglobal.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:00:58",
+"name": "Atkins (United States)",
+"domain": "atkinsglobal.com",
+"co_source": "wikidata",
+"city": "Tampa, United States"
+},
+{
+"email": "hr@aisinusa.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T13:01:10",
+"name": "Aisin USA Manufacturing",
+"domain": "aisinusa.com",
+"co_source": "wikidata",
+"city": "Seymour, United States"
+},
+{
+"email": "careers@emdserono.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:00",
+"name": "EMD Serono (United States)",
+"domain": "emdserono.com",
+"co_source": "wikidata",
+"city": "Rockland, United States"
+},
+{
+"email": "careers@bridgepoint.eu",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:05",
+"name": "Bridgepoint (United States)",
+"domain": "bridgepoint.eu",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "careers@areva.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:22",
+"name": "Areva (United States)",
+"domain": "areva.com",
+"co_source": "wikidata",
+"city": "Charlotte, United States"
+},
+{
+"email": "careers@endo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:34",
+"name": "Endo Pharmaceuticals",
+"domain": "endo.com",
+"co_source": "wikidata",
+"city": "Malvern, United States"
+},
+{
+"email": "careers@philips.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:37",
+"name": "Philips (United States)",
+"domain": "philips.com",
+"co_source": "wikidata",
+"city": "Andover, United States"
+},
+{
+"email": "careers@fujifilmusa.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:40",
+"name": "Fujifilm (United States)",
+"domain": "fujifilmusa.com",
+"co_source": "wikidata",
+"city": "Valhalla, United States"
+},
+{
+"email": "careers@gsk.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:42",
+"name": "GlaxoSmithKline (United States)",
+"domain": "gsk.com",
+"co_source": "wikidata",
+"city": "Philadelphia, United States"
+},
+{
+"email": "careers@aegon.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:43",
+"name": "Aegon (United States)",
+"domain": "aegon.com",
+"co_source": "wikidata",
+"city": "Cedar Rapids, United States"
+},
+{
+"email": "careers@abcam.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:46",
+"name": "Abcam (United States)",
+"domain": "abcam.com",
+"co_source": "wikidata",
+"city": "Cambridge, United States"
+},
+{
+"email": "careers@cgi.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:49",
+"name": "CGI (United States)",
+"domain": "cgi.com",
+"co_source": "wikidata",
+"city": "Fairfax, United States"
+},
+{
+"email": "careers@roche.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:49",
+"name": "Roche (United States)",
+"domain": "roche.com",
+"co_source": "wikidata",
+"city": "Nutley, United States"
+},
+{
+"email": "careers@nsg.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:50",
+"name": "Nippon Sheet Glass (United States)",
+"domain": "nsg.com",
+"co_source": "wikidata",
+"city": "Toledo, United States"
+},
+{
+"email": "careers@prysmiangroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:52",
+"name": "Prysmian Group (United States)",
+"domain": "prysmiangroup.com",
+"co_source": "wikidata",
+"city": "Lexington, United States"
+},
+{
+"email": "careers@jtekt-na.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:52",
+"name": "JTEKT (United States)",
+"domain": "jtekt-na.com",
+"co_source": "wikidata",
+"city": "Cairo, United States"
+},
+{
+"email": "sustainability@e6.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:53",
+"name": "Element Six (United States)",
+"domain": "e6.com",
+"co_source": "wikidata",
+"city": "Spring, United States"
+},
+{
+"email": "careers@ihi.co.jp",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:02:59",
+"name": "IHI Corporation (United States)",
+"domain": "ihi.co.jp",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "careers@te.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:03:04",
+"name": "TE Connectivity (United States)",
+"domain": "te.com",
+"co_source": "wikidata",
+"city": "Berwyn, United States"
+},
+{
+"email": "careers@lonza.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:03:08",
+"name": "Lonza (United States)",
+"domain": "lonza.com",
+"co_source": "wikidata",
+"city": "Walkersville, United States"
+},
+{
+"email": "hello@wwm.tv",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T13:03:30",
+"name": "Westwind Media",
+"domain": "wwm.tv",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@oxonica.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:03:30",
+"name": "Oxonica (United States)",
+"domain": "oxonica.com",
+"co_source": "wikidata",
+"city": "Mountain View, United States"
+},
+{
+"email": "careers@tdk.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:03:38",
+"name": "TDK (United States)",
+"domain": "tdk.com",
+"co_source": "wikidata",
+"city": "Uniondale, United States"
+},
+{
+"email": "careers@se.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:03:40",
+"name": "Schneider Electric (United States)",
+"domain": "se.com",
+"co_source": "wikidata",
+"city": "Andover, United States"
+},
+{
+"email": "supplierdiversity@integritystaffing.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T13:03:41",
+"name": "Integrity Staffing Solutions",
+"domain": "integritystaffing.com",
+"co_source": "wikidata",
+"city": "Newark, United States"
+},
+{
+"email": "careers@knbefxgroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:03:52",
+"name": "KNB EFX Group",
+"domain": "knbefxgroup.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@cpisecurity.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:03:56",
+"name": "CPI Security Systems, Inc.",
+"domain": "cpisecurity.com",
+"co_source": "wikidata",
+"city": "Charlotte, United States"
+},
+{
+"email": "careers@4life.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:03:59",
+"name": "4Life Research",
+"domain": "4life.com",
+"co_source": "wikidata",
+"city": "Sandy, United States"
+},
+{
+"email": "careers@eisai.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:04:07",
+"name": "Eisai (United States)",
+"domain": "eisai.com",
+"co_source": "wikidata",
+"city": "Woodcliff Lake, United States"
+},
+{
+"email": "careers@splashlink.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:04:19",
+"name": "SplashLink",
+"domain": "splashlink.com",
+"co_source": "wikidata",
+"city": "Cleveland, United States"
+},
+{
+"email": "careers@boldenusa.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:04:23",
+"name": "Bolden",
+"domain": "boldenusa.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@yello.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:04:31",
+"name": "Yello",
+"domain": "yello.co",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "info@tech-res.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T13:04:33",
+"name": "Technical Resources International (United States)",
+"domain": "tech-res.com",
+"co_source": "wikidata",
+"city": "Bethesda, United States"
+},
+{
+"email": "peru@tech-res.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:04:33",
+"name": "Technical Resources International (United States)",
+"domain": "tech-res.com",
+"co_source": "wikidata",
+"city": "Bethesda, United States"
+},
+{
+"email": "careers@celsion.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:04:37",
+"name": "Celsion",
+"domain": "celsion.com",
+"co_source": "wikidata",
+"city": "Lawrenceville, United States"
+},
+{
+"email": "careers@juicero.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:04:40",
+"name": "Juicero",
+"domain": "juicero.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "jobs@hypres.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T13:04:41",
+"name": "Hypres",
+"domain": "hypres.com",
+"co_source": "wikidata",
+"city": "Elmsford, United States"
+},
+{
+"email": "careers@zijainternational.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:04:45",
+"name": "Zija",
+"domain": "zijainternational.com",
+"co_source": "wikidata",
+"city": "Lehi, United States"
+},
+{
+"email": "careers@iqsolutions.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:04:55",
+"name": "IQ Solutions",
+"domain": "iqsolutions.com",
+"co_source": "wikidata",
+"city": "Rockville, United States"
+},
+{
+"email": "careers@nanocellect.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:04:59",
+"name": "NanoCellect Biomedical",
+"domain": "nanocellect.com",
+"co_source": "wikidata",
+"city": "San Diego, United States"
+},
+{
+"email": "sahmed@mintzgroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:05:15",
+"name": "Mintz Group",
+"domain": "mintzgroup.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "kjanand@mintzgroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:05:15",
+"name": "Mintz Group",
+"domain": "mintzgroup.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "careers@endevre.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:05:16",
+"name": "Endevre Technologies",
+"domain": "endevre.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "aptservices@txu.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:05:19",
+"name": "TXU Energy",
+"domain": "txu.com",
+"co_source": "wikidata",
+"city": "Irving, United States"
+},
+{
+"email": "constructionservices@txu.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:05:19",
+"name": "TXU Energy",
+"domain": "txu.com",
+"co_source": "wikidata",
+"city": "Irving, United States"
+},
+{
+"email": "careers@getcroissant.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:05:23",
+"name": "Get Croissant",
+"domain": "getcroissant.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "careers@somagenics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:05:34",
+"name": "SomaGenics (United States)",
+"domain": "somagenics.com",
+"co_source": "wikidata",
+"city": "Santa Cruz, United States"
+},
+{
+"email": "careers@invotek.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:05:39",
+"name": "Invotek",
+"domain": "invotek.org",
+"co_source": "wikidata",
+"city": "Alma, United States"
+},
+{
+"email": "careers@pinnaclet.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:05:45",
+"name": "Pinnacle Technology",
+"domain": "pinnaclet.com",
+"co_source": "wikidata",
+"city": "Lawrence, United States"
+},
+{
+"email": "careers@novaresearch.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:05:45",
+"name": "Nova Research Company (United States)",
+"domain": "novaresearch.com",
+"co_source": "wikidata",
+"city": "Bethesda, United States"
+},
+{
+"email": "contact@psicorp.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T13:05:47",
+"name": "Physical Sciences (United States)",
+"domain": "psicorp.com",
+"co_source": "wikidata",
+"city": "Andover, United States"
+},
+{
+"email": "careers@ame-corp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:05:56",
+"name": "Advanced Medical Electronics (United States)",
+"domain": "ame-corp.com",
+"co_source": "wikidata",
+"city": "Maple Grove, United States"
+},
+{
+"email": "careers@biomarck.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:05:58",
+"name": "BioMarck Pharmaceuticals (United States)",
+"domain": "biomarck.com",
+"co_source": "wikidata",
+"city": "Durham, United States"
+},
+{
+"email": "careers@emmes.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:08",
+"name": "Emmes Corporation",
+"domain": "emmes.com",
+"co_source": "wikidata",
+"city": "Rockville, United States"
+},
+{
+"email": "careers@orcasinc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:10",
+"name": "Oregon Center For Applied Science (United States)",
+"domain": "orcasinc.com",
+"co_source": "wikidata",
+"city": "Eugene, United States"
+},
+{
+"email": "info@rmdinc.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:16",
+"name": "Radiation Monitoring Devices (United States)",
+"domain": "rmdinc.com",
+"co_source": "wikidata",
+"city": "Watertown, United States"
+},
+{
+"email": "info@microbiotix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:28",
+"name": "Microbiotix (United States)",
+"domain": "microbiotix.com",
+"co_source": "wikidata",
+"city": "Worcester, United States"
+},
+{
+"email": "employment@microbiotix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:28",
+"name": "Microbiotix (United States)",
+"domain": "microbiotix.com",
+"co_source": "wikidata",
+"city": "Worcester, United States"
+},
+{
+"email": "hr@tda.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:32",
+"name": "TDA Research",
+"domain": "tda.com",
+"co_source": "wikidata",
+"city": "Wheat Ridge, United States"
+},
+{
+"email": "sfreyta@kleinbuendel.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:33",
+"name": "Klein Buendel",
+"domain": "kleinbuendel.com",
+"co_source": "wikidata",
+"city": "Golden, United States"
+},
+{
+"email": "info@kleinbuendel.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:33",
+"name": "Klein Buendel",
+"domain": "kleinbuendel.com",
+"co_source": "wikidata",
+"city": "Golden, United States"
+},
+{
+"email": "careers@integralmolecular.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:42",
+"name": "Integral Molecular",
+"domain": "integralmolecular.com",
+"co_source": "wikidata",
+"city": "Philadelphia, United States"
+},
+{
+"email": "info@integralmolecular.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:42",
+"name": "Integral Molecular",
+"domain": "integralmolecular.com",
+"co_source": "wikidata",
+"city": "Philadelphia, United States"
+},
+{
+"email": "jobs@biotexmedical.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:47",
+"name": "Biotex (United States)",
+"domain": "biotexmedical.com",
+"co_source": "wikidata",
+"city": "Houston, United States"
+},
+{
+"email": "info@biotexmedical.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:47",
+"name": "Biotex (United States)",
+"domain": "biotexmedical.com",
+"co_source": "wikidata",
+"city": "Houston, United States"
+},
+{
+"email": "careers@rhoworld.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:48",
+"name": "Rho Federal Systems (United States)",
+"domain": "rhoworld.com",
+"co_source": "wikidata",
+"city": "Chapel Hill, United States"
+},
+{
+"email": "recruiting@riversideresearch.org",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:50",
+"name": "Riverside Research Institute",
+"domain": "riversideresearch.org",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "%20gettoknowus@riversideresearch.org",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T13:06:50",
+"name": "Riverside Research Institute",
+"domain": "riversideresearch.org",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@clevemed.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:07:28",
+"name": "Cleveland Medical Devices",
+"domain": "clevemed.com",
+"co_source": "wikidata",
+"city": "Cleveland, United States"
+},
+{
+"email": "careers@phylonix.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:07:29",
+"name": "Phylonix (United States)",
+"domain": "phylonix.com",
+"co_source": "wikidata",
+"city": "Cambridge, United States"
+},
+{
+"email": "careers@lynntech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:07:30",
+"name": "Lynntech",
+"domain": "lynntech.com",
+"co_source": "wikidata",
+"city": "College Station, United States"
+},
+{
+"email": "careers@mc3corp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:07:31",
+"name": "MC3",
+"domain": "mc3corp.com",
+"co_source": "wikidata",
+"city": "Ann Arbor, United States"
+},
+{
+"email": "careers@p2dinc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:07:32",
+"name": "P2D Bioscience (United States)",
+"domain": "p2dinc.com",
+"co_source": "wikidata",
+"city": "Cincinnati, United States"
+},
+{
+"email": "careers@ambergen.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:07:34",
+"name": "Ambergen (United States)",
+"domain": "ambergen.com",
+"co_source": "wikidata",
+"city": "Watertown, United States"
+},
+{
+"email": "careers@barron-associates.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T13:07:48",
+"name": "Barron Associates (United States)",
+"domain": "barron-associates.com",
+"co_source": "wikidata",
+"city": "Charlottesville, United States"
+},
+{
+"email": "careers@progenics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:07:54",
+"name": "Progenics Pharmaceuticals (United States)",
+"domain": "progenics.com",
+"co_source": "wikidata",
+"city": "Tarrytown, United States"
+},
+{
+"email": "careers@psychogenics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:07:55",
+"name": "PsychoGenics (United States)",
+"domain": "psychogenics.com",
+"co_source": "wikidata",
+"city": "Paramus, United States"
+},
+{
+"email": "careers@pxi.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:07:58",
+"name": "Praxis (United States)",
+"domain": "pxi.com",
+"co_source": "wikidata",
+"city": "Alexandria, United States"
+},
+{
+"email": "careers@inflexxion.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:08:00",
+"name": "Inflexxion",
+"domain": "inflexxion.com",
+"co_source": "wikidata",
+"city": "Newton, United States"
+},
+{
+"email": "careers@imsweb.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:08:04",
+"name": "Information Management Services",
+"domain": "imsweb.com",
+"co_source": "wikidata",
+"city": "Calverton, United States"
+},
+{
+"email": "careers@stratatechcorp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:08:06",
+"name": "Stratatech Corporation",
+"domain": "stratatechcorp.com",
+"co_source": "wikidata",
+"city": "Madison, United States"
+},
+{
+"email": "careers@s-3.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:08:09",
+"name": "Social and Scientific Systems (United States)",
+"domain": "s-3.com",
+"co_source": "wikidata",
+"city": "Silver Spring, United States"
+},
+{
+"email": "careers@angion.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:08:14",
+"name": "Angion Biomedica Corporation",
+"domain": "angion.com",
+"co_source": "wikidata",
+"city": "Uniondale, United States"
+},
+{
+"email": "hr@adatech.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T13:08:23",
+"name": "Ada Technologies (United States)",
+"domain": "adatech.com",
+"co_source": "wikidata",
+"city": "Littleton, United States"
+},
+{
+"email": "info@adatech.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T13:08:23",
+"name": "Ada Technologies (United States)",
+"domain": "adatech.com",
+"co_source": "wikidata",
+"city": "Littleton, United States"
+},
+{
+"email": "careers@poc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:08:30",
+"name": "Physical Optics Corporation",
+"domain": "poc.com",
+"co_source": "wikidata",
+"city": "Torrance, United States"
+},
+{
+"email": "careers@danya.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:08:30",
+"name": "Danya International, Inc.",
+"domain": "danya.com",
+"co_source": "wikidata",
+"city": "Silver Spring, United States"
+},
+{
+"email": "careers@mattek.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:08:33",
+"name": "MatTek Corporation",
+"domain": "mattek.com",
+"co_source": "wikidata",
+"city": "Ashland, United States"
+},
+{
+"email": "info@ablinc.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T13:08:35",
+"name": "Advanced Bioscience Laboratories",
+"domain": "ablinc.com",
+"co_source": "wikidata",
+"city": "Rockville, United States"
+},
+{
+"email": "careers@isagroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:14",
+"name": "ISA Associate",
+"domain": "isagroup.com",
+"co_source": "wikidata",
+"city": "Alexandria, United States"
+},
+{
+"email": "careers@fisherbioservices.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:16",
+"name": "Fisher Bioservices (United States)",
+"domain": "fisherbioservices.com",
+"co_source": "wikidata",
+"city": "Rockville, United States"
+},
+{
+"email": "careers@bellbrooklabs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:16",
+"name": "Bellbrook Labs (United States)",
+"domain": "bellbrooklabs.com",
+"co_source": "wikidata",
+"city": "Madison, United States"
+},
+{
+"email": "careers@irised.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:17",
+"name": "IRIS Educational Media",
+"domain": "irised.com",
+"co_source": "wikidata",
+"city": "Eugene, United States"
+},
+{
+"email": "careers@lucigen.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:18",
+"name": "Lucigen Corporation",
+"domain": "lucigen.com",
+"co_source": "wikidata",
+"city": "Middleton, United States"
+},
+{
+"email": "thedin@koronisbiotech.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:32",
+"name": "Koronis Biomedical Technologies (United States)",
+"domain": "koronisbiotech.com",
+"co_source": "wikidata",
+"city": "Maple Grove, United States"
+},
+{
+"email": "info@koronisbiotech.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:32",
+"name": "Koronis Biomedical Technologies (United States)",
+"domain": "koronisbiotech.com",
+"co_source": "wikidata",
+"city": "Maple Grove, United States"
+},
+{
+"email": "careers@immunetics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:35",
+"name": "Immunetics",
+"domain": "immunetics.com",
+"co_source": "wikidata",
+"city": "Boston, United States"
+},
+{
+"email": "careers@bolderbio.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:38",
+"name": "Bolder Biotechnology, Inc.",
+"domain": "bolderbio.com",
+"co_source": "wikidata",
+"city": "Boulder, United States"
+},
+{
+"email": "careers@profectusbiosciences.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:39",
+"name": "Profectus Biosciences (United States)",
+"domain": "profectusbiosciences.com",
+"co_source": "wikidata",
+"city": "Baltimore, United States"
+},
+{
+"email": "askus@moleculargps.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:41",
+"name": "Molecular GPS Technologies (United States)",
+"domain": "moleculargps.com",
+"co_source": "wikidata",
+"city": "Compton, United States"
+},
+{
+"email": "info@i-biomed.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:46",
+"name": "Infinite Biomedical Technologies (United States)",
+"domain": "i-biomed.com",
+"co_source": "wikidata",
+"city": "Baltimore, United States"
+},
+{
+"email": "careers@eiclabs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:47",
+"name": "EIC Laboratories",
+"domain": "eiclabs.com",
+"co_source": "wikidata",
+"city": "Norwood, United States"
+},
+{
+"email": "hr@irtinc.us",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:53",
+"name": "Innovation Research and Training",
+"domain": "irtinc.us",
+"co_source": "wikidata",
+"city": "Durham, United States"
+},
+{
+"email": "info@irtinc.us",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:09:53",
+"name": "Innovation Research and Training",
+"domain": "irtinc.us",
+"co_source": "wikidata",
+"city": "Durham, United States"
+},
+{
+"email": "bd@progenra.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:10:03",
+"name": "Progenra",
+"domain": "progenra.com",
+"co_source": "wikidata",
+"city": "Malvern, United States"
+},
+{
+"email": "metcalf@clinicaltools.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T13:10:06",
+"name": "Clinical Tools, Inc.",
+"domain": "clinicaltools.com",
+"co_source": "wikidata",
+"city": "Chapel Hill, United States"
+},
+{
+"email": "careers@biomedware.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:10:12",
+"name": "Biomedware",
+"domain": "biomedware.com",
+"co_source": "wikidata",
+"city": "Ann Arbor, United States"
+},
+{
+"email": "careers@compactmembrane.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T13:10:14",
+"name": "Compact Membrane Systems (United States)",
+"domain": "compactmembrane.com",
+"co_source": "wikidata",
+"city": "Newport, United States"
 }
 ]
 }
