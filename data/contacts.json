@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-15T01:02:11",
+"updated": "2026-12-15T01:17:36",
 "stats": {
 "companies": 29956,
-"waiting_to_search": 18918,
-"no_email": 543,
-"with_email": 10365
+"waiting_to_search": 18765,
+"no_email": 558,
+"with_email": 10503
 },
 "contacts": [
 {
@@ -117186,6 +117186,1606 @@
 "domain": "gregoryscoffee.com",
 "co_source": "wikidata",
 "city": "New York City, United States"
+},
+{
+"email": "recruitment@wmg.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T01:02:31",
+"name": "Warner Music Group",
+"domain": "wmg.com",
+"co_source": "wikidata",
+"city": "Paramount Plaza, United States"
+},
+{
+"email": "service@myamigo.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T01:03:22",
+"name": "Amigo Mobility International, Inc.",
+"domain": "myamigo.com",
+"co_source": "wikidata",
+"city": "Bridgeport, United States"
+},
+{
+"email": "careers@aflac.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:03:29",
+"name": "Aflac",
+"domain": "aflac.com",
+"co_source": "wikidata",
+"city": "Columbus, United States"
+},
+{
+"email": "careers@cultureopolis.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:03:30",
+"name": "Cultureopolis",
+"domain": "cultureopolis.com",
+"co_source": "wikidata",
+"city": "Belmont, United States"
+},
+{
+"email": "careers@labcyte.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:03:33",
+"name": "Labcyte (company)",
+"domain": "labcyte.com",
+"co_source": "wikidata",
+"city": "San Jose, United States"
+},
+{
+"email": "careers@helpscout.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:06",
+"name": "Help Scout",
+"domain": "helpscout.com",
+"co_source": "wikidata",
+"city": "Boston, United States"
+},
+{
+"email": "careers@tango.us",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:06",
+"name": "Tango",
+"domain": "tango.us",
+"co_source": "wikidata",
+"city": "Los Angeles, United States"
+},
+{
+"email": "ir@amg.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:08",
+"name": "Affiliated Managers Group",
+"domain": "amg.com",
+"co_source": "wikidata",
+"city": "Beverly, United States"
+},
+{
+"email": "pr@amg.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:08",
+"name": "Affiliated Managers Group",
+"domain": "amg.com",
+"co_source": "wikidata",
+"city": "Beverly, United States"
+},
+{
+"email": "careers@aglresources.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:09",
+"name": "AGL Resources",
+"domain": "aglresources.com",
+"co_source": "wikidata",
+"city": "Atlanta, United States"
+},
+{
+"email": "hello@seaters.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:10",
+"name": "Seaters",
+"domain": "seaters.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "careers@harrisonst.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:11",
+"name": "Harrison Street Real Estate Capital",
+"domain": "harrisonst.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@tirediscounters.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:11",
+"name": "Tire Discounters",
+"domain": "tirediscounters.com",
+"co_source": "wikidata",
+"city": "Cincinnati, United States"
+},
+{
+"email": "aetnasiu@aetna.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:11",
+"name": "Aetna",
+"domain": "aetna.com",
+"co_source": "wikidata",
+"city": "Hartford, United States"
+},
+{
+"email": "careers@weedgets.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:14",
+"name": "Weedgets",
+"domain": "weedgets.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@thewaltdisneycompany.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:15",
+"name": "The Walt Disney Company",
+"domain": "thewaltdisneycompany.com",
+"co_source": "wikidata",
+"city": "Burbank, United States"
+},
+{
+"email": "sell@goprimegroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:18",
+"name": "Prime Group Holdings",
+"domain": "goprimegroup.com",
+"co_source": "wikidata",
+"city": "Saratoga Springs, United States"
+},
+{
+"email": "investorrelations@goprimegroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:18",
+"name": "Prime Group Holdings",
+"domain": "goprimegroup.com",
+"co_source": "wikidata",
+"city": "Saratoga Springs, United States"
+},
+{
+"email": "careers@cpr.ca",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:25",
+"name": "Canadian Pacific Railway",
+"domain": "cpr.ca",
+"co_source": "wikidata",
+"city": "Calgary, United States"
+},
+{
+"email": "careers@clearsign.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:31",
+"name": "ClearSign Combustion",
+"domain": "clearsign.com",
+"co_source": "wikidata",
+"city": "Seattle, United States"
+},
+{
+"email": "info@clearsign.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:31",
+"name": "ClearSign Combustion",
+"domain": "clearsign.com",
+"co_source": "wikidata",
+"city": "Seattle, United States"
+},
+{
+"email": "careers@eaton.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:34",
+"name": "Eaton Corporation",
+"domain": "eaton.com",
+"co_source": "wikidata",
+"city": "Cleveland, United States"
+},
+{
+"email": "people@spire.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:39",
+"name": "Spire Global",
+"domain": "spire.com",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "careers@opentable.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:04:41",
+"name": "OpenTable",
+"domain": "opentable.com",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "info@rpminc.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:05:10",
+"name": "RPM International",
+"domain": "rpminc.com",
+"co_source": "wikidata",
+"city": "Medina, United States"
+},
+{
+"email": "investors@rpminc.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:05:10",
+"name": "RPM International",
+"domain": "rpminc.com",
+"co_source": "wikidata",
+"city": "Medina, United States"
+},
+{
+"email": "careers@artnet.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:05:14",
+"name": "Artnet",
+"domain": "artnet.com",
+"co_source": "wikidata",
+"city": "Berlin, United States"
+},
+{
+"email": "careers@sallyridescience.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:05:14",
+"name": "Sally Ride Science",
+"domain": "sallyridescience.com",
+"co_source": "wikidata",
+"city": "San Diego, United States"
+},
+{
+"email": "careers@vapotherm.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:05:16",
+"name": "Vapotherm",
+"domain": "vapotherm.com",
+"co_source": "wikidata",
+"city": "Stevensville, United States"
+},
+{
+"email": "careers@schange.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:05:29",
+"name": "SeaChange International",
+"domain": "schange.com",
+"co_source": "wikidata",
+"city": "Acton, United States"
+},
+{
+"email": "careers@ppg.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:05:31",
+"name": "PPG Industries",
+"domain": "ppg.com",
+"co_source": "wikidata",
+"city": "Pittsburgh, United States"
+},
+{
+"email": "careers@imageshack.us",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:05:45",
+"name": "ImageShack",
+"domain": "imageshack.us",
+"co_source": "wikidata",
+"city": "Los Gatos, United States"
+},
+{
+"email": "careers@catalent.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:05:52",
+"name": "Catalent Pharma Solutions",
+"domain": "catalent.com",
+"co_source": "wikidata",
+"city": "Somerset, United States"
+},
+{
+"email": "careers@gallup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:05:53",
+"name": "Gallup",
+"domain": "gallup.com",
+"co_source": "wikidata",
+"city": "Washington, D.C., United States"
+},
+{
+"email": "careers@foursquare.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:05:54",
+"name": "Foursquare Labs, Inc.",
+"domain": "foursquare.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "bj.grant@ventasreit.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:05:58",
+"name": "Ventas, Inc.",
+"domain": "ventasreit.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "kmeissner@ventasreit.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:05:58",
+"name": "Ventas, Inc.",
+"domain": "ventasreit.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "careers@sherwin-williams.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:06:00",
+"name": "Sherwin-Williams",
+"domain": "sherwin-williams.com",
+"co_source": "wikidata",
+"city": "Cleveland, United States"
+},
+{
+"email": "careers@teamhealth.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:06:10",
+"name": "Team Health Holdings",
+"domain": "teamhealth.com",
+"co_source": "wikidata",
+"city": "Knoxville, United States"
+},
+{
+"email": "careers@stxentertainment.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:06:13",
+"name": "STX Entertainment",
+"domain": "stxentertainment.com",
+"co_source": "wikidata",
+"city": "Burbank, United States"
+},
+{
+"email": "careers@synageva.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:06:21",
+"name": "Synageva",
+"domain": "synageva.com",
+"co_source": "wikidata",
+"city": "Lexington, United States"
+},
+{
+"email": "careers@teladoc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:06:21",
+"name": "Teladoc",
+"domain": "teladoc.com",
+"co_source": "wikidata",
+"city": "Purchase, United States"
+},
+{
+"email": "careers@correctcaresolutions.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:06:23",
+"name": "Correct Care Solutions",
+"domain": "correctcaresolutions.com",
+"co_source": "wikidata",
+"city": "Nashville, United States"
+},
+{
+"email": "careers@zerovfx.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T01:06:27",
+"name": "ZERO VFX",
+"domain": "zerovfx.com",
+"co_source": "wikidata",
+"city": "Boston, United States"
+},
+{
+"email": "ddicicco@zerovfx.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:06:27",
+"name": "ZERO VFX",
+"domain": "zerovfx.com",
+"co_source": "wikidata",
+"city": "Boston, United States"
+},
+{
+"email": "info@indigoag.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T01:06:43",
+"name": "Indigo Agriculture",
+"domain": "indigoag.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "indigobrasil@indigoag.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:06:43",
+"name": "Indigo Agriculture",
+"domain": "indigoag.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@lendingrobot.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:06:54",
+"name": "LendingRobot",
+"domain": "lendingrobot.com",
+"co_source": "wikidata",
+"city": "Seattle, United States"
+},
+{
+"email": "renee@quietrev.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:06:54",
+"name": "Quiet Revolution",
+"domain": "quietrev.com",
+"co_source": "wikidata",
+"city": "Nyack, United States"
+},
+{
+"email": "careers@sunbgi.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:06:55",
+"name": "Sun Broadcast Group",
+"domain": "sunbgi.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@threattrack.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:07:02",
+"name": "ThreatTrack Security",
+"domain": "threattrack.com",
+"co_source": "wikidata",
+"city": "Clearwater, United States"
+},
+{
+"email": "careers@dmesports.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:07:06",
+"name": "DME Academy",
+"domain": "dmesports.com",
+"co_source": "wikidata",
+"city": "Daytona Beach, United States"
+},
+{
+"email": "careers@covermymeds.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:07:19",
+"name": "CoverMyMeds",
+"domain": "covermymeds.com",
+"co_source": "wikidata",
+"city": "Columbus, United States"
+},
+{
+"email": "info@nomadix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:07:24",
+"name": "Nomadix",
+"domain": "nomadix.com",
+"co_source": "wikidata",
+"city": "Agoura Hills, United States"
+},
+{
+"email": "careers@g2.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:07:26",
+"name": "G2",
+"domain": "g2.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "careers@cpcscientific.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:07:29",
+"name": "CPC Scientific",
+"domain": "cpcscientific.com",
+"co_source": "wikidata",
+"city": "Sunnyvale, United States"
+},
+{
+"email": "careers@boostedboards.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:07:29",
+"name": "Boosted",
+"domain": "boostedboards.com",
+"co_source": "wikidata",
+"city": "Mountain View, United States"
+},
+{
+"email": "careers@nextnav.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:07:30",
+"name": "NextNav",
+"domain": "nextnav.com",
+"co_source": "wikidata",
+"city": "Sunnyvale, United States"
+},
+{
+"email": "randy@zesty.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:07:30",
+"name": "Zesty.io",
+"domain": "zesty.io",
+"co_source": "wikidata",
+"city": "San Diego, United States"
+},
+{
+"email": "todd.sabo@zesty.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:07:30",
+"name": "Zesty.io",
+"domain": "zesty.io",
+"co_source": "wikidata",
+"city": "San Diego, United States"
+},
+{
+"email": "partnerships@wahoofitness.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:07:32",
+"name": "Wahoo Fitness",
+"domain": "wahoofitness.com",
+"co_source": "wikidata",
+"city": "Atlanta, United States"
+},
+{
+"email": "marketing@wahoofitness.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:07:32",
+"name": "Wahoo Fitness",
+"domain": "wahoofitness.com",
+"co_source": "wikidata",
+"city": "Atlanta, United States"
+},
+{
+"email": "careers@snappii.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:08:20",
+"name": "Snappii",
+"domain": "snappii.com",
+"co_source": "wikidata",
+"city": "Rochester, United States"
+},
+{
+"email": "careers@tapiocaexpress.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:08:31",
+"name": "Tapioca Express",
+"domain": "tapiocaexpress.com",
+"co_source": "wikidata",
+"city": "South El Monte, United States"
+},
+{
+"email": "hr@rubicon.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T01:08:44",
+"name": "Rubicon Technologies",
+"domain": "rubicon.com",
+"co_source": "wikidata",
+"city": "Atlanta Plaza, United States"
+},
+{
+"email": "jobs@glassesusa.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T01:09:05",
+"name": "GlassesUSA",
+"domain": "glassesusa.com",
+"co_source": "wikidata",
+"city": "Tel Aviv, United States"
+},
+{
+"email": "service@glassesusa.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:09:05",
+"name": "GlassesUSA",
+"domain": "glassesusa.com",
+"co_source": "wikidata",
+"city": "Tel Aviv, United States"
+},
+{
+"email": "careers@uptake.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:09:31",
+"name": "Uptake",
+"domain": "uptake.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "careers@xangati.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:09:34",
+"name": "Xangati",
+"domain": "xangati.com",
+"co_source": "wikidata",
+"city": "San Jose, United States"
+},
+{
+"email": "careers@urbanengines.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:09:36",
+"name": "Urban Engines",
+"domain": "urbanengines.com",
+"co_source": "wikidata",
+"city": "Los Altos, United States"
+},
+{
+"email": "careers@credorax.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:09:46",
+"name": "Credorax",
+"domain": "credorax.com",
+"co_source": "wikidata",
+"city": "Herzliya, United States"
+},
+{
+"email": "recruiting@virtru.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T01:09:51",
+"name": "Virtru",
+"domain": "virtru.com",
+"co_source": "wikidata",
+"city": "Washington, D.C., United States"
+},
+{
+"email": "rhein-ruhr@homeinstead.de",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T01:09:53",
+"name": "Home Instead Senior Care",
+"domain": "homeinstead.de",
+"co_source": "wikidata",
+"city": "Omaha, United States"
+},
+{
+"email": "datenschutz@homeinstead.de",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T01:09:53",
+"name": "Home Instead Senior Care",
+"domain": "homeinstead.de",
+"co_source": "wikidata",
+"city": "Omaha, United States"
+},
+{
+"email": "careers@finaro.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:10:05",
+"name": "Credorax",
+"domain": "finaro.com",
+"co_source": "wikidata",
+"city": "Herzliya, United States"
+},
+{
+"email": "careers@golfwang.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:10:06",
+"name": "Golf Wang",
+"domain": "golfwang.com",
+"co_source": "wikidata",
+"city": "Los Angeles, United States"
+},
+{
+"email": "careers@studiosystem.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:10:09",
+"name": "Baseline StudioSystems",
+"domain": "studiosystem.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "tgallina@trace3.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:10:10",
+"name": "Trace3",
+"domain": "trace3.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@restream.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:10:10",
+"name": "Restream",
+"domain": "restream.io",
+"co_source": "wikidata",
+"city": "Austin, United States"
+},
+{
+"email": "customerservice@alor.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:10:10",
+"name": "Alor jewelry",
+"domain": "alor.com",
+"co_source": "wikidata",
+"city": "San Diego, United States"
+},
+{
+"email": "careers@newyorklifeinvestments.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:10:16",
+"name": "New York Life Investments",
+"domain": "newyorklifeinvestments.com",
+"co_source": "wikidata",
+"city": "Jersey City, United States"
+},
+{
+"email": "pr@quickbase.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:10:17",
+"name": "QuickBase, Inc.",
+"domain": "quickbase.com",
+"co_source": "wikidata",
+"city": "Boston, United States"
+},
+{
+"email": "careers@thetrackr.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:10:17",
+"name": "Trackr",
+"domain": "thetrackr.com",
+"co_source": "wikidata",
+"city": "Santa Barbara, United States"
+},
+{
+"email": "careers@demetscandy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:10:21",
+"name": "DeMet's Candy Company",
+"domain": "demetscandy.com",
+"co_source": "wikidata",
+"city": "Stamford, United States"
+},
+{
+"email": "careers@mediafly.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:10:22",
+"name": "Mediafly",
+"domain": "mediafly.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "careers@homeinstead.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:10:37",
+"name": "Home Instead Senior Care",
+"domain": "homeinstead.com",
+"co_source": "wikidata",
+"city": "Omaha, United States"
+},
+{
+"email": "careers@thenorthface.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:11:07",
+"name": "The North Face, Inc.",
+"domain": "thenorthface.com",
+"co_source": "wikidata",
+"city": "Denver, United States"
+},
+{
+"email": "careers@stellantisnorthamerica.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:11:19",
+"name": "Stellantis North America",
+"domain": "stellantisnorthamerica.com",
+"co_source": "wikidata",
+"city": "Chrysler Headquarters and Technology Center, United States"
+},
+{
+"email": "careers@rendition.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:11:22",
+"name": "Rendition",
+"domain": "rendition.com",
+"co_source": "wikidata",
+"city": "Mountain View, United States"
+},
+{
+"email": "careers@brookvilleequipment.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:11:24",
+"name": "Brookville Equipment",
+"domain": "brookvilleequipment.com",
+"co_source": "wikidata",
+"city": "Brookville, United States"
+},
+{
+"email": "careers@couchsurfing.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:11:28",
+"name": "CouchSurfing",
+"domain": "couchsurfing.com",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "careers@wwe.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:11:36",
+"name": "WWE",
+"domain": "wwe.com",
+"co_source": "wikidata",
+"city": "Stamford, United States"
+},
+{
+"email": "info@oaklandish.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:11:39",
+"name": "Oaklandish",
+"domain": "oaklandish.com",
+"co_source": "wikidata",
+"city": "Oakland, United States"
+},
+{
+"email": "careers@kumon.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:11:40",
+"name": "Kumon",
+"domain": "kumon.org",
+"co_source": "wikidata",
+"city": "Osaka, United States"
+},
+{
+"email": "careers@rjginc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:11:43",
+"name": "RJG Inc.",
+"domain": "rjginc.com",
+"co_source": "wikidata",
+"city": "Traverse City, United States"
+},
+{
+"email": "careers@onewestbank.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:11:55",
+"name": "OneWest Bank",
+"domain": "onewestbank.com",
+"co_source": "wikidata",
+"city": "Pasadena, United States"
+},
+{
+"email": "careers@mgm.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:11:59",
+"name": "Metro-Goldwyn-Mayer",
+"domain": "mgm.com",
+"co_source": "wikidata",
+"city": "Los Angeles, United States"
+},
+{
+"email": "careers@aes.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T01:12:00",
+"name": "AES Corporation",
+"domain": "aes.com",
+"co_source": "wikidata",
+"city": "Arlington County, United States"
+},
+{
+"email": "invest@aes.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:12:00",
+"name": "AES Corporation",
+"domain": "aes.com",
+"co_source": "wikidata",
+"city": "Arlington County, United States"
+},
+{
+"email": "careers@atkearney.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:12:02",
+"name": "Kearney",
+"domain": "atkearney.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "careers@coverity.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:12:05",
+"name": "Coverity",
+"domain": "coverity.com",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "info@ultrabac.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:12:11",
+"name": "UltraBac",
+"domain": "ultrabac.com",
+"co_source": "wikidata",
+"city": "Bellevue, United States"
+},
+{
+"email": "licensing@ultrabac.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:12:11",
+"name": "UltraBac",
+"domain": "ultrabac.com",
+"co_source": "wikidata",
+"city": "Bellevue, United States"
+},
+{
+"email": "careers@ampex.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:12:14",
+"name": "Ampex",
+"domain": "ampex.com",
+"co_source": "wikidata",
+"city": "Redwood City, United States"
+},
+{
+"email": "inforcommunity@infor.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:12:17",
+"name": "Infor Global Solutions",
+"domain": "infor.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "careers@imation.eu",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:12:26",
+"name": "GlassBridge Enterprises",
+"domain": "imation.eu",
+"co_source": "wikidata",
+"city": "Oakdale, United States"
+},
+{
+"email": "careers@adt.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:12:46",
+"name": "ADT Inc.",
+"domain": "adt.com",
+"co_source": "wikidata",
+"city": "Boca Raton, United States"
+},
+{
+"email": "careers@foxracingshox.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:12:50",
+"name": "Fox Factory",
+"domain": "foxracingshox.de",
+"co_source": "wikidata",
+"city": "Duluth, United States"
+},
+{
+"email": "careers@ridefox.ca",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:12:54",
+"name": "Fox Factory",
+"domain": "ridefox.ca",
+"co_source": "wikidata",
+"city": "Duluth, United States"
+},
+{
+"email": "servicenv@ridefox.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:13:02",
+"name": "Fox Factory",
+"domain": "ridefox.com",
+"co_source": "wikidata",
+"city": "Duluth, United States"
+},
+{
+"email": "serviceavl@ridefox.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:13:02",
+"name": "Fox Factory",
+"domain": "ridefox.com",
+"co_source": "wikidata",
+"city": "Duluth, United States"
+},
+{
+"email": "careers@teamfrm.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:13:05",
+"name": "Front Row Motorsports",
+"domain": "teamfrm.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@amctheatres.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:13:06",
+"name": "AMC Theatres",
+"domain": "amctheatres.com",
+"co_source": "wikidata",
+"city": "Kansas City, United States"
+},
+{
+"email": "careers@irobot.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:13:16",
+"name": "iRobot",
+"domain": "irobot.com",
+"co_source": "wikidata",
+"city": "Bedford, United States"
+},
+{
+"email": "careers@avatarpress.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:13:17",
+"name": "Avatar Press",
+"domain": "avatarpress.com",
+"co_source": "wikidata",
+"city": "Rantoul, United States"
+},
+{
+"email": "careers@bergdorfgoodman.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:13:20",
+"name": "Bergdorf Goodman",
+"domain": "bergdorfgoodman.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "aaonwarrantyorders@aaon.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:13:20",
+"name": "AAON",
+"domain": "aaon.com",
+"co_source": "wikidata",
+"city": "Tulsa, United States"
+},
+{
+"email": "warrantyadmin@groups.aaon.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:13:20",
+"name": "AAON",
+"domain": "aaon.com",
+"co_source": "wikidata",
+"city": "Tulsa, United States"
+},
+{
+"email": "careers@accobrands.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:13:27",
+"name": "ACCO Brands",
+"domain": "accobrands.com",
+"co_source": "wikidata",
+"city": "Lake Zurich, United States"
+},
+{
+"email": "agcoventures@agcocorp.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:13:35",
+"name": "AGCO",
+"domain": "agcocorp.com",
+"co_source": "wikidata",
+"city": "Duluth, United States"
+},
+{
+"email": "careers@aimco.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:13:36",
+"name": "Aimco",
+"domain": "aimco.com",
+"co_source": "wikidata",
+"city": "Denver, United States"
+},
+{
+"email": "careers@platinumequity.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:13:52",
+"name": "Platinum Equity",
+"domain": "platinumequity.com",
+"co_source": "wikidata",
+"city": "Beverly Hills, United States"
+},
+{
+"email": "careers@broadcom.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:13:52",
+"name": "Broadcom",
+"domain": "broadcom.com",
+"co_source": "wikidata",
+"city": "Palo Alto, United States"
+},
+{
+"email": "careers@bcrich.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:14:07",
+"name": "B.C. Rich",
+"domain": "bcrich.com",
+"co_source": "wikidata",
+"city": "Hebron, United States"
+},
+{
+"email": "webmas@bechtel.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T01:14:47",
+"name": "Bechtel",
+"domain": "bechtel.com",
+"co_source": "wikidata",
+"city": "Reston, United States"
+},
+{
+"email": "acesstmt@bechtel.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T01:14:47",
+"name": "Bechtel",
+"domain": "bechtel.com",
+"co_source": "wikidata",
+"city": "Reston, United States"
+},
+{
+"email": "careers@benjerry.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:11",
+"name": "Ben & Jerry's",
+"domain": "benjerry.co.uk",
+"co_source": "wikidata",
+"city": "South Burlington, United States"
+},
+{
+"email": "careers@beatport.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:13",
+"name": "Beatport",
+"domain": "beatport.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@teavana.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:16",
+"name": "Teavana",
+"domain": "teavana.com",
+"co_source": "wikidata",
+"city": "Atlanta, United States"
+},
+{
+"email": "careers@benjerry.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:19",
+"name": "Ben & Jerry's",
+"domain": "benjerry.com",
+"co_source": "wikidata",
+"city": "South Burlington, United States"
+},
+{
+"email": "careers@choicemutual.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:35",
+"name": "Choice Mutual",
+"domain": "choicemutual.com",
+"co_source": "wikidata",
+"city": "Reno, United States"
+},
+{
+"email": "help@choicemutual.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:35",
+"name": "Choice Mutual",
+"domain": "choicemutual.com",
+"co_source": "wikidata",
+"city": "Reno, United States"
+},
+{
+"email": "careers@beechnut.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:46",
+"name": "Beech-Nut",
+"domain": "beechnut.com",
+"co_source": "wikidata",
+"city": "Amsterdam, United States"
+},
+{
+"email": "careers@corgan.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:47",
+"name": "Corgan",
+"domain": "corgan.com",
+"co_source": "wikidata",
+"city": "Dallas, United States"
+},
+{
+"email": "careers@magellanhealth.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:47",
+"name": "Magellan Health",
+"domain": "magellanhealth.com",
+"co_source": "wikidata",
+"city": "Scottsdale, United States"
+},
+{
+"email": "careers@wrigley.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:47",
+"name": "Wrigley Company",
+"domain": "wrigley.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "hello@hill.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:48",
+"name": "Hill",
+"domain": "hill.com",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "careers@lprsound.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:49",
+"name": "LPR Sound",
+"domain": "lprsound.com",
+"co_source": "wikidata",
+"city": "Henrico, United States"
+},
+{
+"email": "hello@akto.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:50",
+"name": "akto.io",
+"domain": "akto.io",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "help@akto.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:50",
+"name": "akto.io",
+"domain": "akto.io",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "careers@duracell.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:51",
+"name": "Duracell",
+"domain": "duracell.com",
+"co_source": "wikidata",
+"city": "Bethel, United States"
+},
+{
+"email": "rosie.vega@robinsonheli.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:53",
+"name": "Robinson Helicopter Company",
+"domain": "robinsonheli.com",
+"co_source": "wikidata",
+"city": "Zamperini Field, United States"
+},
+{
+"email": "michelle.cantu@robinsonheli.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:53",
+"name": "Robinson Helicopter Company",
+"domain": "robinsonheli.com",
+"co_source": "wikidata",
+"city": "Zamperini Field, United States"
+},
+{
+"email": "careers@bellhowell.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:56",
+"name": "Bell & Howell",
+"domain": "bellhowell.net",
+"co_source": "wikidata",
+"city": "Wheeling, United States"
+},
+{
+"email": "hrc@international.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:57",
+"name": "International",
+"domain": "international.com",
+"co_source": "wikidata",
+"city": "Lisle, United States"
+},
+{
+"email": "pr@registeredagentsinc.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T01:15:59",
+"name": "Registered Agents Inc.",
+"domain": "registeredagentsinc.com",
+"co_source": "wikidata",
+"city": "Sheridan, United States"
+},
+{
+"email": "careers@hometownamerica.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:16:01",
+"name": "Hometown America",
+"domain": "hometownamerica.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "info@bdevventures.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:16:02",
+"name": "BDev Ventures",
+"domain": "bdevventures.com",
+"co_source": "wikidata",
+"city": "Mountain View, United States"
+},
+{
+"email": "workforcedev@list.ti.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T01:16:22",
+"name": "Texas Instruments",
+"domain": "ti.com",
+"co_source": "wikidata",
+"city": "Dallas, United States"
+},
+{
+"email": "connect@gogoair.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T01:16:32",
+"name": "Gogo Inflight Internet",
+"domain": "gogoair.com",
+"co_source": "wikidata",
+"city": "Itasca, United States"
+},
+{
+"email": "seaguirre@gogoair.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:16:32",
+"name": "Gogo Inflight Internet",
+"domain": "gogoair.com",
+"co_source": "wikidata",
+"city": "Itasca, United States"
+},
+{
+"email": "careers@atrisk.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:16:48",
+"name": "Atrisk",
+"domain": "atrisk.co",
+"co_source": "wikidata",
+"city": "Wilmington, United States"
+},
+{
+"email": "investor@atrisk.us",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:16:56",
+"name": "Atrisk",
+"domain": "atrisk.us",
+"co_source": "wikidata",
+"city": "Wilmington, United States"
+},
+{
+"email": "business@atrisk.us",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:16:56",
+"name": "Atrisk",
+"domain": "atrisk.us",
+"co_source": "wikidata",
+"city": "Wilmington, United States"
+},
+{
+"email": "careers@oneworld.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:17:19",
+"name": "Oneworld",
+"domain": "oneworld.com",
+"co_source": "wikidata",
+"city": "Fort Worth, United States"
+},
+{
+"email": "careers@zenoss.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:17:24",
+"name": "Zenoss",
+"domain": "zenoss.com",
+"co_source": "wikidata",
+"city": "Austin, United States"
+},
+{
+"email": "careers@zend.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:17:24",
+"name": "Perforce Zend",
+"domain": "zend.com",
+"co_source": "wikidata",
+"city": "Minneapolis, United States"
+},
+{
+"email": "careers@gozerog.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T01:17:30",
+"name": "Zero Gravity Corporation",
+"domain": "gozerog.com",
+"co_source": "wikidata",
+"city": "Arlington County, United States"
+},
+{
+"email": "info@zenith.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:17:34",
+"name": "Zenith Electronics",
+"domain": "zenith.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "john.taylor@zenith.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T01:17:34",
+"name": "Zenith Electronics",
+"domain": "zenith.com",
+"co_source": "wikidata",
+"city": "United States"
 }
 ]
 }
