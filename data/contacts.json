@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-15T09:52:52",
+"updated": "2026-12-15T10:08:02",
 "stats": {
 "companies": 29956,
-"waiting_to_search": 13251,
-"no_email": 1299,
-"with_email": 15276
+"waiting_to_search": 13073,
+"no_email": 1329,
+"with_email": 15424
 },
 "contacts": [
 {
@@ -173214,6 +173214,1666 @@
 "created_at": "2026-12-15T09:52:52",
 "name": "Wilco",
 "domain": "farmstore.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "jobs@yeticycles.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T09:53:13",
+"name": "Yeti Cycles",
+"domain": "yeticycles.com",
+"co_source": "wikidata",
+"city": "Golden, United States"
+},
+{
+"email": "info@yeticycles.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:53:13",
+"name": "Yeti Cycles",
+"domain": "yeticycles.com",
+"co_source": "wikidata",
+"city": "Golden, United States"
+},
+{
+"email": "ventas@ludicorp.com.mx",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T09:53:50",
+"name": "Ludicorp",
+"domain": "ludicorp.com.mx",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@yellowstonebearworld.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:00",
+"name": "Yellowstone Bear World",
+"domain": "yellowstonebearworld.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@yankeecandle.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:01",
+"name": "Yankee Candle Company",
+"domain": "yankeecandle.com",
+"co_source": "wikidata",
+"city": "South Deerfield, United States"
+},
+{
+"email": "careers@yesmail.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:06",
+"name": "Yesmail",
+"domain": "yesmail.com",
+"co_source": "wikidata",
+"city": "Portland, United States"
+},
+{
+"email": "careers@yashi.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:23",
+"name": "Yashi",
+"domain": "yashi.com",
+"co_source": "wikidata",
+"city": "Toms River, United States"
+},
+{
+"email": "careers@ycdmultimedia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:32",
+"name": "YCD Multimedia",
+"domain": "ycdmultimedia.com",
+"co_source": "wikidata",
+"city": "New York, United States"
+},
+{
+"email": "careers@yamli.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:35",
+"name": "Yamli",
+"domain": "yamli.com",
+"co_source": "wikidata",
+"city": "Cambridge, United States"
+},
+{
+"email": "careers@wisconsinovariancancer.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:35",
+"name": "Wisconsin Ovarian Cancer Alliance",
+"domain": "wisconsinovariancancer.com",
+"co_source": "wikidata",
+"city": "Milwaukee, United States"
+},
+{
+"email": "careers@choreolabs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:36",
+"name": "Choreo Labs",
+"domain": "choreolabs.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@tracfone.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:38",
+"name": "TracFone WirelessICR",
+"domain": "tracfone.com",
+"co_source": "wikidata",
+"city": "Miami, United States"
+},
+{
+"email": "careers@wisesnacks.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:40",
+"name": "Wise Foods",
+"domain": "wisesnacks.com",
+"co_source": "wikidata",
+"city": "Berwick, United States"
+},
+{
+"email": "careers@fishbowlinventory.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:40",
+"name": "Fishbowl Inventory",
+"domain": "fishbowlinventory.com",
+"co_source": "wikidata",
+"city": "Orem, United States"
+},
+{
+"email": "careers@formulaboats.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:41",
+"name": "Formula",
+"domain": "formulaboats.com",
+"co_source": "wikidata",
+"city": "Decatur, United States"
+},
+{
+"email": "careers@yellowpages.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:46",
+"name": "YP Holdings",
+"domain": "yellowpages.com",
+"co_source": "wikidata",
+"city": "Tucker, United States"
+},
+{
+"email": "careers@xseedgames.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:48",
+"name": "Xseed Games",
+"domain": "xseedgames.com",
+"co_source": "wikidata",
+"city": "Torrance, United States"
+},
+{
+"email": "doaa@mcneel.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:53",
+"name": "Robert McNeel & Associates",
+"domain": "mcneel.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "marika.almgren@mcneel.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:54:53",
+"name": "Robert McNeel & Associates",
+"domain": "mcneel.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@prestolite.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T09:55:00",
+"name": "Prestolite Electric",
+"domain": "prestolite.com",
+"co_source": "wikidata",
+"city": "Plymouth, United States"
+},
+{
+"email": "hr@precor.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T09:55:13",
+"name": "Precor USA",
+"domain": "precor.com",
+"co_source": "wikidata",
+"city": "Woodinville, United States"
+},
+{
+"email": "marketing@precor.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T09:55:13",
+"name": "Precor USA",
+"domain": "precor.com",
+"co_source": "wikidata",
+"city": "Woodinville, United States"
+},
+{
+"email": "careers@zmweapons.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:55:27",
+"name": "Z-M Weapons",
+"domain": "zmweapons.com",
+"co_source": "wikidata",
+"city": "Bernardston, United States"
+},
+{
+"email": "info@pdcorp.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T09:55:28",
+"name": "Precision Dynamics Corporation",
+"domain": "pdcorp.com",
+"co_source": "wikidata",
+"city": "Valencia, United States"
+},
+{
+"email": "intl@pdcorp.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:55:28",
+"name": "Precision Dynamics Corporation",
+"domain": "pdcorp.com",
+"co_source": "wikidata",
+"city": "Valencia, United States"
+},
+{
+"email": "careers@shopkitson.jp",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:55:35",
+"name": "Kitson",
+"domain": "shopkitson.jp",
+"co_source": "wikidata",
+"city": "Los Angeles, United States"
+},
+{
+"email": "careers@massageenvy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:55:37",
+"name": "Massage Envy",
+"domain": "massageenvy.com",
+"co_source": "wikidata",
+"city": "Scottsdale, United States"
+},
+{
+"email": "careers@sano.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:55:38",
+"name": "Sano",
+"domain": "sano.co",
+"co_source": "wikidata",
+"city": "Akita Prefecture, United States"
+},
+{
+"email": "careers@modelsheetsoft.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:55:44",
+"name": "ModelSheet",
+"domain": "modelsheetsoft.com",
+"co_source": "wikidata",
+"city": "Arlington, United States"
+},
+{
+"email": "jobs@sketchfab.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T09:55:46",
+"name": "Sketchfab",
+"domain": "sketchfab.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "jbischoff@gray.com?cc=contactus@gray.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:55:47",
+"name": "Gray Construction",
+"domain": "gray.com",
+"co_source": "wikidata",
+"city": "Lexington, United States"
+},
+{
+"email": "rgray@gray.com?cc=contactus@gray.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:55:47",
+"name": "Gray Construction",
+"domain": "gray.com",
+"co_source": "wikidata",
+"city": "Lexington, United States"
+},
+{
+"email": "careers@sios.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:56:09",
+"name": "Sios Technology",
+"domain": "sios.com",
+"co_source": "wikidata",
+"city": "Tokyo, United States"
+},
+{
+"email": "careers@modernbathroom.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:56:16",
+"name": "Modern Bathroom",
+"domain": "modernbathroom.com",
+"co_source": "wikidata",
+"city": "Los Angeles, United States"
+},
+{
+"email": "careers@scuttlepad.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:56:21",
+"name": "ScuttlePad",
+"domain": "scuttlepad.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@sanodx.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:56:21",
+"name": "Sano",
+"domain": "sanodx.com",
+"co_source": "wikidata",
+"city": "Akita Prefecture, United States"
+},
+{
+"email": "careers@preciousmoments.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:56:23",
+"name": "Precious Moments, Inc.",
+"domain": "preciousmoments.com",
+"co_source": "wikidata",
+"city": "Carthage, United States"
+},
+{
+"email": "careers@summit-energy.co.jp",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:56:32",
+"name": "Summit Energy",
+"domain": "summit-energy.co.jp",
+"co_source": "wikidata",
+"city": "Louisville, United States"
+},
+{
+"email": "careers@seaboardcorp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:56:32",
+"name": "Seaboard Corporation",
+"domain": "seaboardcorp.com",
+"co_source": "wikidata",
+"city": "Merriam, United States"
+},
+{
+"email": "careers@precise.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:56:36",
+"name": "Precise Software",
+"domain": "precise.com",
+"co_source": "wikidata",
+"city": "Houston, United States"
+},
+{
+"email": "scott@scottevest.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:56:40",
+"name": "Scottevest",
+"domain": "scottevest.com",
+"co_source": "wikidata",
+"city": "Ketchum, United States"
+},
+{
+"email": "careers@preferredhotels.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:56:42",
+"name": "Preferred Hotels & Resorts",
+"domain": "preferredhotels.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "careers@searchme.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:56:48",
+"name": "SearchMe",
+"domain": "searchme.com",
+"co_source": "wikidata",
+"city": "Mountain View, United States"
+},
+{
+"email": "careers@tedmed.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:56:50",
+"name": "TEDMED",
+"domain": "tedmed.com",
+"co_source": "wikidata",
+"city": "Stamford, United States"
+},
+{
+"email": "contactteoco@teoco.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T09:57:13",
+"name": "TEOCO",
+"domain": "teoco.com",
+"co_source": "wikidata",
+"city": "Fairfax, United States"
+},
+{
+"email": "hello@teoco.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:57:13",
+"name": "TEOCO",
+"domain": "teoco.com",
+"co_source": "wikidata",
+"city": "Fairfax, United States"
+},
+{
+"email": "careers@seaweb.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:57:17",
+"name": "SeaWeb",
+"domain": "seaweb.org",
+"co_source": "wikidata",
+"city": "Silver Spring, United States"
+},
+{
+"email": "careers@seamless.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:57:17",
+"name": "Seamless",
+"domain": "seamless.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "careers@seafoodcity.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:57:19",
+"name": "Seafood City",
+"domain": "seafoodcity.com",
+"co_source": "wikidata",
+"city": "Pomona, United States"
+},
+{
+"email": "inquiries@nib.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:57:33",
+"name": "Skilcraft",
+"domain": "nib.org",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "commercebranch@tegfcu.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T09:57:35",
+"name": "TEG Federal Credit Union",
+"domain": "tegfcu.com",
+"co_source": "wikidata",
+"city": "Poughkeepsie, United States"
+},
+{
+"email": "careers@thomabravo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:57:50",
+"name": "Thoma Bravo",
+"domain": "thomabravo.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "careers@demandinstitute.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:01",
+"name": "The Demand Institute",
+"domain": "demandinstitute.org",
+"co_source": "wikidata",
+"city": "New York, United States"
+},
+{
+"email": "service@thermwood.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:05",
+"name": "Thermwood Corporation",
+"domain": "thermwood.com",
+"co_source": "wikidata",
+"city": "Dale, United States"
+},
+{
+"email": "program@thermwood.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:05",
+"name": "Thermwood Corporation",
+"domain": "thermwood.com",
+"co_source": "wikidata",
+"city": "Dale, United States"
+},
+{
+"email": "communityrelations@thedoctors.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:14",
+"name": "The Doctors Company",
+"domain": "thedoctors.com",
+"co_source": "wikidata",
+"city": "Napa, United States"
+},
+{
+"email": "careers@tiaxllc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:15",
+"name": "TIAX",
+"domain": "tiaxllc.com",
+"co_source": "wikidata",
+"city": "Lexington, United States"
+},
+{
+"email": "careers@thomasville.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:18",
+"name": "Thomasville Furniture Industries",
+"domain": "thomasville.com",
+"co_source": "wikidata",
+"city": "Thomasville, United States"
+},
+{
+"email": "careers@thinkfun.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:18",
+"name": "ThinkFun",
+"domain": "thinkfun.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "clizaola@thinkbank.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:23",
+"name": "Think Mutual Bank",
+"domain": "thinkbank.com",
+"co_source": "wikidata",
+"city": "Rochester, United States"
+},
+{
+"email": "careers@tcb.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:30",
+"name": "Thoma Bravo",
+"domain": "tcb.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "careers@tcarms.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:35",
+"name": "Thompson Center Arms",
+"domain": "tcarms.com",
+"co_source": "wikidata",
+"city": "Springfield, United States"
+},
+{
+"email": "hr@tgen.org",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:38",
+"name": "Translational Genomics Research Institute",
+"domain": "tgen.org",
+"co_source": "wikidata",
+"city": "Phoenix, United States"
+},
+{
+"email": "humanresources@transmedics.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:41",
+"name": "Transmedics",
+"domain": "transmedics.com",
+"co_source": "wikidata",
+"city": "Andover, United States"
+},
+{
+"email": "askhr@transtarrail.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:52",
+"name": "Transtar, Inc.",
+"domain": "transtarrail.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "safety@transtarrail.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:52",
+"name": "Transtar, Inc.",
+"domain": "transtarrail.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "job_shadows@trihealth.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:54",
+"name": "TriHealth",
+"domain": "trihealth.com",
+"co_source": "wikidata",
+"city": "Cincinnati, United States"
+},
+{
+"email": "patientrelations@trihealth.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:58:54",
+"name": "TriHealth",
+"domain": "trihealth.com",
+"co_source": "wikidata",
+"city": "Cincinnati, United States"
+},
+{
+"email": "careers@tremec.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:59:21",
+"name": "Transmission Technologies Corporation",
+"domain": "tremec.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@seraphimdigital.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:59:22",
+"name": "Seraphim Digital",
+"domain": "seraphimdigital.com",
+"co_source": "wikidata",
+"city": "Houston, United States"
+},
+{
+"email": "careers@tredegar.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:59:29",
+"name": "Tredegar Iron Works",
+"domain": "tredegar.org",
+"co_source": "wikidata",
+"city": "Richmond, United States"
+},
+{
+"email": "business@chromatic.games",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T09:59:34",
+"name": "Chromatic Games",
+"domain": "chromatic.games",
+"co_source": "wikidata",
+"city": "Gainesville, United States"
+},
+{
+"email": "careers@trellix.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T09:59:52",
+"name": "Trellix",
+"domain": "trellix.com",
+"co_source": "wikidata",
+"city": "San Jose, United States"
+},
+{
+"email": "careers@trapezenetworks.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:00",
+"name": "Trapeze Networks",
+"domain": "trapezenetworks.com",
+"co_source": "wikidata",
+"city": "Pleasanton, United States"
+},
+{
+"email": "careers@trigeo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:02",
+"name": "TriGeo Network Security",
+"domain": "trigeo.com",
+"co_source": "wikidata",
+"city": "Post Falls, United States"
+},
+{
+"email": "careers@kaggle.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:04",
+"name": "Kaggle",
+"domain": "kaggle.com",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "careers@docomo-usa.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:04",
+"name": "NTT Docomo USA",
+"domain": "docomo-usa.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@probes.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:08",
+"name": "Molecular Probes",
+"domain": "probes.com",
+"co_source": "wikidata",
+"city": "Eugene, United States"
+},
+{
+"email": "humanresources@tridentseafoods.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:20",
+"name": "Trident Seafoods",
+"domain": "tridentseafoods.com",
+"co_source": "wikidata",
+"city": "Seattle, United States"
+},
+{
+"email": "consumeraffairs@tridentseafoods.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:20",
+"name": "Trident Seafoods",
+"domain": "tridentseafoods.com",
+"co_source": "wikidata",
+"city": "Seattle, United States"
+},
+{
+"email": "tstc@tstc.org",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:20",
+"name": "Tri-State Transportation Campaign",
+"domain": "tstc.org",
+"co_source": "wikidata",
+"city": "New York, United States"
+},
+{
+"email": "careers@trianglecu.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:30",
+"name": "Triangle Credit Union",
+"domain": "trianglecu.org",
+"co_source": "wikidata",
+"city": "Nashua, United States"
+},
+{
+"email": "careers@pie.us",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:42",
+"name": "Pacific Internet Exchange",
+"domain": "pie.us",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@trillium.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:48",
+"name": "Trillium digital systems",
+"domain": "trillium.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@trialpay.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:50",
+"name": "TrialPay",
+"domain": "trialpay.com",
+"co_source": "wikidata",
+"city": "Mountain View, United States"
+},
+{
+"email": "careers@simmons.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:50",
+"name": "Simmons Bedding Company",
+"domain": "simmons.com",
+"co_source": "wikidata",
+"city": "Atlanta, United States"
+},
+{
+"email": "careers@gumroad.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:50",
+"name": "Gumroad, Inc.",
+"domain": "gumroad.com",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "custsrv@lesportsac.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:00:58",
+"name": "LeSportsac",
+"domain": "lesportsac.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "supervisorycommittee@tdfcu.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:01:00",
+"name": "Treasury Department Federal Credit Union",
+"domain": "tdfcu.org",
+"co_source": "wikidata",
+"city": "Washington, D.C., United States"
+},
+{
+"email": "seniormanagement@tdfcu.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:01:00",
+"name": "Treasury Department Federal Credit Union",
+"domain": "tdfcu.org",
+"co_source": "wikidata",
+"city": "Washington, D.C., United States"
+},
+{
+"email": "careers@e-sampa.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:01:10",
+"name": "Sampa",
+"domain": "e-sampa.net",
+"co_source": "wikidata",
+"city": "Tokushima Prefecture, United States"
+},
+{
+"email": "careers@trilogy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:01:11",
+"name": "Trilogy",
+"domain": "trilogy.com",
+"co_source": "wikidata",
+"city": "Austin, United States"
+},
+{
+"email": "careers@usgamesinc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:01:24",
+"name": "U.S. Games Systems, Inc.",
+"domain": "usgamesinc.com",
+"co_source": "wikidata",
+"city": "Stamford, United States"
+},
+{
+"email": "careers@irhpress.co.jp",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:01:28",
+"name": "IRH Press",
+"domain": "irhpress.co.jp",
+"co_source": "wikidata",
+"city": "Nishiogi-Minami, United States"
+},
+{
+"email": "careers@trueex.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:01:36",
+"name": "Trueex Llc",
+"domain": "trueex.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "careers@trinityra.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:01:41",
+"name": "Trinity River Authority",
+"domain": "trinityra.org",
+"co_source": "wikidata",
+"city": "Arlington, United States"
+},
+{
+"email": "careers@augustcap.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:01:58",
+"name": "August Capital",
+"domain": "augustcap.com",
+"co_source": "wikidata",
+"city": "Menlo Park, United States"
+},
+{
+"email": "careers@inventure.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:01:59",
+"name": "Inventure",
+"domain": "inventure.com",
+"co_source": "wikidata",
+"city": "Santa Monica, United States"
+},
+{
+"email": "careers@tmfhc.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:02:00",
+"name": "Trinity Mother Frances Health System",
+"domain": "tmfhc.org",
+"co_source": "wikidata",
+"city": "Tyler, United States"
+},
+{
+"email": "careers@finlandiacheese.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:02:02",
+"name": "Finlandia Cheese",
+"domain": "finlandiacheese.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@foundrygroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:02:07",
+"name": "Foundry Group",
+"domain": "foundrygroup.com",
+"co_source": "wikidata",
+"city": "Boulder, United States"
+},
+{
+"email": "careers@usor.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:02:20",
+"name": "U.S. Oil and Refining",
+"domain": "usor.com",
+"co_source": "wikidata",
+"city": "Tacoma, United States"
+},
+{
+"email": "careers@trippnt.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:02:21",
+"name": "TrippNT",
+"domain": "trippnt.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@uqm.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:02:23",
+"name": "UQM Technologies",
+"domain": "uqm.com",
+"co_source": "wikidata",
+"city": "Longmont, United States"
+},
+{
+"email": "careers@unemed.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:02:25",
+"name": "UNeMed",
+"domain": "unemed.com",
+"co_source": "wikidata",
+"city": "Omaha, United States"
+},
+{
+"email": "careers@trophogen.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:02:26",
+"name": "Trophogen",
+"domain": "trophogen.com",
+"co_source": "wikidata",
+"city": "Rockville, United States"
+},
+{
+"email": "careers@troutmansanders.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:02:38",
+"name": "Troutman Sanders",
+"domain": "troutmansanders.com",
+"co_source": "wikidata",
+"city": "Bank of America Plaza, United States"
+},
+{
+"email": "auinfo@phenomenex.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:02:52",
+"name": "Phenomenex",
+"domain": "phenomenex.com",
+"co_source": "wikidata",
+"city": "Torrance, United States"
+},
+{
+"email": "anfrage@phenomenex.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:02:52",
+"name": "Phenomenex",
+"domain": "phenomenex.com",
+"co_source": "wikidata",
+"city": "Torrance, United States"
+},
+{
+"email": "rbarie@urc.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T10:02:53",
+"name": "United Refining Company",
+"domain": "urc.com",
+"co_source": "wikidata",
+"city": "Warren, United States"
+},
+{
+"email": "careers@truevalue.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:02:54",
+"name": "True Value",
+"domain": "truevalue.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "careers@urac.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:02:58",
+"name": "URAC",
+"domain": "urac.org",
+"co_source": "wikidata",
+"city": "Washington, D.C., United States"
+},
+{
+"email": "careers@ultradiamonds.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:03:05",
+"name": "ULTRA Diamonds",
+"domain": "ultradiamonds.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "careers@usbakery.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:03:17",
+"name": "United States Bakery",
+"domain": "usbakery.com",
+"co_source": "wikidata",
+"city": "Portland, United States"
+},
+{
+"email": "careers@ushealthworks.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:03:20",
+"name": "U.S. HealthWorks",
+"domain": "ushealthworks.com",
+"co_source": "wikidata",
+"city": "Valencia, United States"
+},
+{
+"email": "council@us-taiwan.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:03:21",
+"name": "US-Taiwan Business Council",
+"domain": "us-taiwan.org",
+"co_source": "wikidata",
+"city": "Arlington County, United States"
+},
+{
+"email": "careers@franzbakery.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:03:22",
+"name": "United States Bakery",
+"domain": "franzbakery.com",
+"co_source": "wikidata",
+"city": "Portland, United States"
+},
+{
+"email": "marketing@usord.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:03:23",
+"name": "U.S. Ordnance",
+"domain": "usord.com",
+"co_source": "wikidata",
+"city": "Reno, United States"
+},
+{
+"email": "training@usord.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:03:23",
+"name": "U.S. Ordnance",
+"domain": "usord.com",
+"co_source": "wikidata",
+"city": "Reno, United States"
+},
+{
+"email": "careers@redtag.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:03:27",
+"name": "uBid",
+"domain": "redtag.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "careers@ufointeractivegames.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:03:33",
+"name": "UFO Interactive Games",
+"domain": "ufointeractivegames.com",
+"co_source": "wikidata",
+"city": "City of Industry, United States"
+},
+{
+"email": "careers@unitedtalent.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:03:46",
+"name": "United Talent Agency",
+"domain": "unitedtalent.com",
+"co_source": "wikidata",
+"city": "Beverly Hills, United States"
+},
+{
+"email": "careers@unx.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:03:51",
+"name": "UNX",
+"domain": "unx.com",
+"co_source": "wikidata",
+"city": "Burbank, United States"
+},
+{
+"email": "info@usworker.coop",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:04:23",
+"name": "United States Federation of Worker Cooperatives",
+"domain": "usworker.coop",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "membership@usworker.coop",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:04:23",
+"name": "United States Federation of Worker Cooperatives",
+"domain": "usworker.coop",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "humanresources@watrust.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T10:04:48",
+"name": "Washington Trust Bank",
+"domain": "watrust.com",
+"co_source": "wikidata",
+"city": "Spokane, United States"
+},
+{
+"email": "help@shopwss.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T10:05:02",
+"name": "Warehouse shoe sale",
+"domain": "shopwss.com",
+"co_source": "wikidata",
+"city": "Los Angeles, United States"
+},
+{
+"email": "info@wtb.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T10:05:06",
+"name": "Wilderness Trail Bikes",
+"domain": "wtb.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@warmoth.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:05:06",
+"name": "Warmoth Guitars",
+"domain": "warmoth.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@wantedlist.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:05:23",
+"name": "WantedList",
+"domain": "wantedlist.com",
+"co_source": "wikidata",
+"city": "Los Angeles, United States"
+},
+{
+"email": "careers@wildfireapp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:05:23",
+"name": "Wildfire",
+"domain": "wildfireapp.com",
+"co_source": "wikidata",
+"city": "Steubenville, United States"
+},
+{
+"email": "careers@unitrends.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:05:30",
+"name": "Unitrends",
+"domain": "unitrends.com",
+"co_source": "wikidata",
+"city": "Burlington, United States"
+},
+{
+"email": "careers@walkerdigital.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:05:42",
+"name": "Walker Digital",
+"domain": "walkerdigital.com",
+"co_source": "wikidata",
+"city": "Stamford, United States"
+},
+{
+"email": "nvanriper@williamblair.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T10:05:46",
+"name": "William Blair & Company",
+"domain": "williamblair.com",
+"co_source": "wikidata",
+"city": "Chicago, United States"
+},
+{
+"email": "careers@warpdriveinc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:05:47",
+"name": "Warp Drive Inc",
+"domain": "warpdriveinc.com",
+"co_source": "wikidata",
+"city": "Ventura, United States"
+},
+{
+"email": "careers@wildseedfarms.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:05:50",
+"name": "Wildseed Farms",
+"domain": "wildseedfarms.com",
+"co_source": "wikidata",
+"city": "Fredericksburg, United States"
+},
+{
+"email": "jobs@wwt.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T10:05:56",
+"name": "World Wide Technology",
+"domain": "wwt.com",
+"co_source": "wikidata",
+"city": "St. Louis, United States"
+},
+{
+"email": "careers@wildlifeacoustics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:05:59",
+"name": "Wildlife Acoustics",
+"domain": "wildlifeacoustics.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@x1.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T10:06:05",
+"name": "X1 Technologies",
+"domain": "x1.com",
+"co_source": "wikidata",
+"city": "Pasadena, United States"
+},
+{
+"email": "info@x1.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:06:05",
+"name": "X1 Technologies",
+"domain": "x1.com",
+"co_source": "wikidata",
+"city": "Pasadena, United States"
+},
+{
+"email": "careers@wyan.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:06:12",
+"name": "Wyandotte Municipal Services",
+"domain": "wyan.org",
+"co_source": "wikidata",
+"city": "Wyandotte, United States"
+},
+{
+"email": "careers@unitedvanlines.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:06:21",
+"name": "United Van Lines",
+"domain": "unitedvanlines.com",
+"co_source": "wikidata",
+"city": "Fenton, United States"
+},
+{
+"email": "careers@unitusimpact.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:06:27",
+"name": "Unitus Impact",
+"domain": "unitusimpact.com",
+"co_source": "wikidata",
+"city": "San Francisco, United States"
+},
+{
+"email": "careers@wasserstrom.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:06:27",
+"name": "Wasserstrom Company",
+"domain": "wasserstrom.com",
+"co_source": "wikidata",
+"city": "Columbus, United States"
+},
+{
+"email": "careers@wipaire.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:06:29",
+"name": "Wipaire",
+"domain": "wipaire.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "winstead@winstead.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:06:36",
+"name": "Winstead PC",
+"domain": "winstead.com",
+"co_source": "wikidata",
+"city": "Dallas, United States"
+},
+{
+"email": "rfpopportunities@winstead.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:06:36",
+"name": "Winstead PC",
+"domain": "winstead.com",
+"co_source": "wikidata",
+"city": "Dallas, United States"
+},
+{
+"email": "careers@wilife.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:06:39",
+"name": "Wilife",
+"domain": "wilife.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "phishing@wsecu.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:06:42",
+"name": "Washington State Employees Credit Union",
+"domain": "wsecu.org",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@wildsidepress.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:06:43",
+"name": "Wildside Press",
+"domain": "wildsidepress.com",
+"co_source": "wikidata",
+"city": "Maryland, United States"
+},
+{
+"email": "careers@xmission.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:02",
+"name": "XMission",
+"domain": "xmission.com",
+"co_source": "wikidata",
+"city": "Salt Lake City, United States"
+},
+{
+"email": "careers@zales.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:02",
+"name": "Zale Corporation",
+"domain": "zales.com",
+"co_source": "wikidata",
+"city": "Irving, United States"
+},
+{
+"email": "careers@wingzone.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:04",
+"name": "Wing Zone",
+"domain": "wingzone.com",
+"co_source": "wikidata",
+"city": "Las Vegas, United States"
+},
+{
+"email": "tal.rotem@zadara.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:08",
+"name": "Zadara",
+"domain": "zadara.com",
+"co_source": "wikidata",
+"city": "Irvine, United States"
+},
+{
+"email": "nevine.girgis@zadara.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:08",
+"name": "Zadara",
+"domain": "zadara.com",
+"co_source": "wikidata",
+"city": "Irvine, United States"
+},
+{
+"email": "careers@write-bros.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:10",
+"name": "Write Brothers",
+"domain": "write-bros.com",
+"co_source": "wikidata",
+"city": "Burbank, United States"
+},
+{
+"email": "careers@worldcolor.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:12",
+"name": "Worldcolor",
+"domain": "worldcolor.com",
+"co_source": "wikidata",
+"city": "Montreal, United States"
+},
+{
+"email": "careers@xrscorp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:12",
+"name": "XRS Corporation",
+"domain": "xrscorp.com",
+"co_source": "wikidata",
+"city": "Eden Prairie, United States"
+},
+{
+"email": "careers@missionbooks.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:19",
+"name": "William Carey Library",
+"domain": "missionbooks.org",
+"co_source": "wikidata",
+"city": "Pasadena, United States"
+},
+{
+"email": "jessica.wright@zaner-bloser.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:21",
+"name": "Zaner-Bloser",
+"domain": "zaner-bloser.com",
+"co_source": "wikidata",
+"city": "Columbus, United States"
+},
+{
+"email": "abby.jerome@zaner-bloser.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:21",
+"name": "Zaner-Bloser",
+"domain": "zaner-bloser.com",
+"co_source": "wikidata",
+"city": "Columbus, United States"
+},
+{
+"email": "careers@zazzle.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:25",
+"name": "Zazzle",
+"domain": "zazzle.co.uk",
+"co_source": "wikidata",
+"city": "Redwood City, United States"
+},
+{
+"email": "careers@xkl.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:26",
+"name": "XKL",
+"domain": "xkl.com",
+"co_source": "wikidata",
+"city": "Kirkland, United States"
+},
+{
+"email": "careers@ypsifoodcoop.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:32",
+"name": "Ypsilanti Food Co-op",
+"domain": "ypsifoodcoop.org",
+"co_source": "wikidata",
+"city": "Ypsilanti, United States"
+},
+{
+"email": "careers@zeobit.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:35",
+"name": "Zeobit",
+"domain": "zeobit.com",
+"co_source": "wikidata",
+"city": "Sunnyvale, United States"
+},
+{
+"email": "careers@wyomingpastryshop.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T10:07:36",
+"name": "Wyoming Pastry Shop",
+"domain": "wyomingpastryshop.com",
 "co_source": "wikidata",
 "city": "United States"
 }
