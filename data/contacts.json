@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-15T20:30:20",
+"updated": "2026-12-15T20:45:33",
 "stats": {
 "companies": 29956,
-"waiting_to_search": 6100,
-"no_email": 2373,
-"with_email": 21353
+"waiting_to_search": 5925,
+"no_email": 2412,
+"with_email": 21489
 },
 "contacts": [
 {
@@ -241704,6 +241704,1516 @@
 "created_at": "2026-12-15T20:30:17",
 "name": "PocketLab (United States)",
 "domain": "thepocketlab.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@c4therapeutics.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:31:20",
+"name": "C4 Therapeutics (United States)",
+"domain": "c4therapeutics.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@mptech.biz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:31:28",
+"name": "MP Technologies (United States)",
+"domain": "mptech.biz",
+"co_source": "wikidata",
+"city": "Minnesota, United States"
+},
+{
+"email": "careers@naluscientific.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:31:32",
+"name": "Nalu Scientific (United States)",
+"domain": "naluscientific.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@mitekan.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:31:33",
+"name": "Mitek Analytics (United States)",
+"domain": "mitekan.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@mi-tech.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:31:33",
+"name": "Mi-Tech (United States)",
+"domain": "mi-tech.net",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@n5sensors.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:32:02",
+"name": "N5 Sensors (United States)",
+"domain": "n5sensors.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@medsleuth.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:32:02",
+"name": "Medsleuth (United States)",
+"domain": "medsleuth.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@mtheranostics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:32:02",
+"name": "Molecular Theranostics (United States)",
+"domain": "mtheranostics.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@najittech.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:32:03",
+"name": "Naj\u00edt Technologies (United States)",
+"domain": "najittech.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@moller.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:32:05",
+"name": "Moller International (United States)",
+"domain": "moller.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@moleculeworks.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:32:08",
+"name": "Molecule Works (United States)",
+"domain": "moleculeworks.com",
+"co_source": "wikidata",
+"city": "Washington, United States"
+},
+{
+"email": "info@moxtek.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:32:11",
+"name": "Moxtek (United States)",
+"domain": "moxtek.com",
+"co_source": "wikidata",
+"city": "Utah, United States"
+},
+{
+"email": "info@humann.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:32:13",
+"name": "HumanN (United States)",
+"domain": "humann.com",
+"co_source": "wikidata",
+"city": "Texas, United States"
+},
+{
+"email": "retail@humann.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:32:13",
+"name": "HumanN (United States)",
+"domain": "humann.com",
+"co_source": "wikidata",
+"city": "Texas, United States"
+},
+{
+"email": "careers@mosquitomate.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:32:31",
+"name": "MosquitoMate (United States)",
+"domain": "mosquitomate.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@nanomag.us",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:32:33",
+"name": "nanoMAG (United States)",
+"domain": "nanomag.us",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@meeproductions.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:32:36",
+"name": "Motivational Educational Entertainment Productions (United States)",
+"domain": "meeproductions.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@miyazakienterprises.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:32:43",
+"name": "Miyazaki Enterprises (United States)",
+"domain": "miyazakienterprises.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@ndetechnologies.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:32:55",
+"name": "NDE Technologies (United States)",
+"domain": "ndetechnologies.com",
+"co_source": "wikidata",
+"city": "Virginia, United States"
+},
+{
+"email": "careers@bitplus.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:02",
+"name": "BitPlus (United States)",
+"domain": "bitplus.org",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@mmr-tech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:05",
+"name": "MMR Technologies (United States)",
+"domain": "mmr-tech.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@neuralanalytics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:07",
+"name": "NeuraSignal",
+"domain": "neuralanalytics.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@neurasignal.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:09",
+"name": "NeuraSignal",
+"domain": "neurasignal.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@mobilefoundations.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:09",
+"name": "Mobile Foundations (United States)",
+"domain": "mobilefoundations.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "hr@mplnet.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:14",
+"name": "Molecular Pathology Laboratory Network (United States)",
+"domain": "mplnet.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@www.mplnet.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:14",
+"name": "Molecular Pathology Laboratory Network (United States)",
+"domain": "mplnet.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@novasignal.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:15",
+"name": "NeuraSignal",
+"domain": "novasignal.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@mixzon.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:15",
+"name": "MixZon (United States)",
+"domain": "mixzon.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@icmrl.net",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:16",
+"name": "Materials Resources (United States)",
+"domain": "icmrl.net",
+"co_source": "wikidata",
+"city": "Ohio, United States"
+},
+{
+"email": "careers@muse-technologies.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:20",
+"name": "Muse Technologies (United States)",
+"domain": "muse-technologies.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@muse-technologies.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:20",
+"name": "Muse Technologies (United States)",
+"domain": "muse-technologies.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "jobs@nou-systems.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:33",
+"name": "Nou Systems (United States)",
+"domain": "nou-systems.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "joshua.olive@nou-systems.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:33",
+"name": "Nou Systems (United States)",
+"domain": "nou-systems.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "peter.messing@modumetal.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:36",
+"name": "Modumetal (United States)",
+"domain": "modumetal.com",
+"co_source": "wikidata",
+"city": "Washington, United States"
+},
+{
+"email": "answers@tsi.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:41",
+"name": "TSI (United States)",
+"domain": "tsi.com",
+"co_source": "wikidata",
+"city": "Shoreview, United States"
+},
+{
+"email": "tsifrance@tsi.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:41",
+"name": "TSI (United States)",
+"domain": "tsi.com",
+"co_source": "wikidata",
+"city": "Shoreview, United States"
+},
+{
+"email": "adm@nexgeniacorp.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:52",
+"name": "Nexgenia (United States)",
+"domain": "nexgeniacorp.com",
+"co_source": "wikidata",
+"city": "Washington, United States"
+},
+{
+"email": "orders@paincarelabs.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:56",
+"name": "Pain Care Labs (United States)",
+"domain": "paincarelabs.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@nanoshellcompany.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:33:56",
+"name": "Nanoshell Company (United States)",
+"domain": "nanoshellcompany.com",
+"co_source": "wikidata",
+"city": "Utah, United States"
+},
+{
+"email": "info@mod9.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:34:09",
+"name": "Mod9 Technologies (United States)",
+"domain": "mod9.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@nevadanano.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:34:09",
+"name": "NevadaNano (United States)",
+"domain": "nevadanano.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "incidents@nevadanano.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:34:09",
+"name": "NevadaNano (United States)",
+"domain": "nevadanano.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@modulargenetics.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:34:12",
+"name": "Modular Genetics (United States)",
+"domain": "modulargenetics.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "jobs@nimbisservices.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T20:34:16",
+"name": "Nimbis Services (United States)",
+"domain": "nimbisservices.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "customerservice@novilytic.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:34:18",
+"name": "Novilytic (United States)",
+"domain": "novilytic.com",
+"co_source": "wikidata",
+"city": "Indiana, United States"
+},
+{
+"email": "orders@novilytic.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:34:18",
+"name": "Novilytic (United States)",
+"domain": "novilytic.com",
+"co_source": "wikidata",
+"city": "Indiana, United States"
+},
+{
+"email": "careers@neurotargeting.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:34:18",
+"name": "Neurotargeting (United States)",
+"domain": "neurotargeting.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@modularbionics.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:34:21",
+"name": "Modular Bionics (United States)",
+"domain": "modularbionics.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@verascience.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:34:23",
+"name": "Verasci (United States)",
+"domain": "verascience.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@nhanced-semi.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T20:34:26",
+"name": "NHanced Semiconductors (United States)",
+"domain": "nhanced-semi.com",
+"co_source": "wikidata",
+"city": "Batavia, United States"
+},
+{
+"email": "careers@nevadacomposites.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:34:50",
+"name": "Nevada Composites (United States)",
+"domain": "nevadacomposites.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@nexgencomposites.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:34:58",
+"name": "NexGen Composites (United States)",
+"domain": "nexgencomposites.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@natech-inc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:34:59",
+"name": "Native American Technologies (United States)",
+"domain": "natech-inc.com",
+"co_source": "wikidata",
+"city": "Colorado, United States"
+},
+{
+"email": "careers@ndrc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:35:04",
+"name": "New Dimensions Research (United States)",
+"domain": "ndrc.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@navitassys.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:35:10",
+"name": "Navitas Systems (United States)",
+"domain": "navitassys.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@nexogentech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:35:13",
+"name": "Nexogen (United States)",
+"domain": "nexogentech.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@npoint.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:35:20",
+"name": "nPoint (United States)",
+"domain": "npoint.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@mycomedtechnologies.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:35:32",
+"name": "Mycomed (United States)",
+"domain": "mycomedtechnologies.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "service@noveratech.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:35:39",
+"name": "Noveratech (United States)",
+"domain": "noveratech.org",
+"co_source": "wikidata",
+"city": "Kentucky, United States"
+},
+{
+"email": "duncan@usnightvision.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:35:54",
+"name": "US Night Vision (United States)",
+"domain": "usnightvision.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "lromo@nrgtekusa.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:35:57",
+"name": "Nrgtek (United States)",
+"domain": "nrgtekusa.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@newportsensors.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:35:59",
+"name": "Newport Sensors (United States)",
+"domain": "newportsensors.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@nimbicsystems.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:36:00",
+"name": "Nimbic Systems (United States)",
+"domain": "nimbicsystems.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "customerservice@newpathlearning.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:36:07",
+"name": "NewPath Learning (United States)",
+"domain": "newpathlearning.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@odonnellconsulting.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:36:40",
+"name": "O'Donnell Consulting Engineers (United States)",
+"domain": "odonnellconsulting.com",
+"co_source": "wikidata",
+"city": "Bethel Park, United States"
+},
+{
+"email": "jobs@onecyclecontrol.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T20:36:48",
+"name": "One-Cycle Control (United States)",
+"domain": "onecyclecontrol.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@oasis-ae.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T20:36:53",
+"name": "Oasis Advanced Engineering (United States)",
+"domain": "oasis-ae.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@oasis-ae.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:36:53",
+"name": "Oasis Advanced Engineering (United States)",
+"domain": "oasis-ae.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@optximaging.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:37:17",
+"name": "optX Imaging Systems (United States)",
+"domain": "optximaging.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "accommodations-help@noom.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:37:23",
+"name": "Noom (United States)",
+"domain": "noom.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "careers@gosculptor.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:37:43",
+"name": "Optimal Solutions Software (United States)",
+"domain": "gosculptor.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@mrjinc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:08",
+"name": "MRJ Consulting (United States)",
+"domain": "mrjinc.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@osiopt.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:16",
+"name": "Optimal Solutions (United States)",
+"domain": "osiopt.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "rpd@optinav.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:17",
+"name": "Optinav (United States)",
+"domain": "optinav.com",
+"co_source": "wikidata",
+"city": "Washington, United States"
+},
+{
+"email": "swampler@optinav.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:17",
+"name": "Optinav (United States)",
+"domain": "optinav.com",
+"co_source": "wikidata",
+"city": "Washington, United States"
+},
+{
+"email": "careers@noninvasivetech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:19",
+"name": "NonInvasive Technologies (United States)",
+"domain": "noninvasivetech.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@onai.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:20",
+"name": "Onai (United States)",
+"domain": "onai.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@optodot.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:20",
+"name": "Optodot (United States)",
+"domain": "optodot.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@nlcstr.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:20",
+"name": "Nonlinear Control Strategies (United States)",
+"domain": "nlcstr.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@omnitech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:21",
+"name": "Omnitech Robotics (United States)",
+"domain": "omnitech.com",
+"co_source": "wikidata",
+"city": "Colorado, United States"
+},
+{
+"email": "careers@jamboxx.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:22",
+"name": "Jamboxx (United States)",
+"domain": "jamboxx.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "hello@objectcomputing.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:27",
+"name": "Object Computing (United States)",
+"domain": "objectcomputing.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@onltherapeutics.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:28",
+"name": "ONL Therapeutic (United States)",
+"domain": "onltherapeutics.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "resume@oads.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:31",
+"name": "Optical Air Data Systems (United States)",
+"domain": "oads.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@oads.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:31",
+"name": "Optical Air Data Systems (United States)",
+"domain": "oads.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@nsshawaii.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:33",
+"name": "North Star Scientific (United States)",
+"domain": "nsshawaii.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@nocturnalpd.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:34",
+"name": "Nocturnal Product Development (United States)",
+"domain": "nocturnalpd.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@openbeds.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:38:52",
+"name": "Openbeds (United States)",
+"domain": "openbeds.net",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@nmicrodesign.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:39:04",
+"name": "Northern Microdesign (United States)",
+"domain": "nmicrodesign.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@operativeexperience.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:39:23",
+"name": "Operative Experience (United States)",
+"domain": "operativeexperience.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@opus-12.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:39:24",
+"name": "Opus 12 (United States)",
+"domain": "opus-12.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@ophidionbio.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:39:26",
+"name": "Ophidion (United States)",
+"domain": "ophidionbio.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@oscillapower.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:39:53",
+"name": "Oscilla Power (United States)",
+"domain": "oscillapower.com",
+"co_source": "wikidata",
+"city": "Washington, United States"
+},
+{
+"email": "employment@oscillapower.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:39:53",
+"name": "Oscilla Power (United States)",
+"domain": "oscillapower.com",
+"co_source": "wikidata",
+"city": "Washington, United States"
+},
+{
+"email": "info@oralhs.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:39:57",
+"name": "Oral Health Solutions (United States)",
+"domain": "oralhs.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@opdefense.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:39:58",
+"name": "Omniphase Defense Systems (United States)",
+"domain": "opdefense.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "jennifer.graziani@oceanbayllc.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:39:59",
+"name": "Ocean Bay (United States)",
+"domain": "oceanbayllc.com",
+"co_source": "wikidata",
+"city": "Alaska, United States"
+},
+{
+"email": "careers@orbitslightwave.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:40:00",
+"name": "Orbits Lightwave (United States)",
+"domain": "orbitslightwave.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "jobs@parabilis-space.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T20:40:03",
+"name": "Parabilis Space Technologies (United States)",
+"domain": "parabilis-space.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@parabilis-space.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:40:03",
+"name": "Parabilis Space Technologies (United States)",
+"domain": "parabilis-space.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "omnigeneral@omnisciinc.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:40:03",
+"name": "Omni Sciences (United States)",
+"domain": "omnisciinc.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@ozarkic.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:40:09",
+"name": "Ozark Integrated Circuits (United States)",
+"domain": "ozarkic.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "groppi@oricularx.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:40:13",
+"name": "Oricula Therapeutics (United States)",
+"domain": "oricularx.com",
+"co_source": "wikidata",
+"city": "Washington, United States"
+},
+{
+"email": "careers@oryntherapeutics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:40:14",
+"name": "Oryn Therapeutics (United States)",
+"domain": "oryntherapeutics.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@pacificresearchgroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:40:17",
+"name": "Pacific Research Group (United States)",
+"domain": "pacificresearchgroup.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@opencelltech.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:40:25",
+"name": "OpenCell Technologies (United States)",
+"domain": "opencelltech.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@opticalcoatingsolutions.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:40:27",
+"name": "Optical Coating Solutions (United States)",
+"domain": "opticalcoatingsolutions.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@oceanasensor.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:40:36",
+"name": "Oceana Sensor (United States)",
+"domain": "oceanasensor.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "applicationhelp@peopletec.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:40:40",
+"name": "PeopleTec (United States)",
+"domain": "peopletec.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@particleflux.net",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:40:42",
+"name": "Particle Flux Analytics (United States)",
+"domain": "particleflux.net",
+"co_source": "wikidata",
+"city": "Utah, United States"
+},
+{
+"email": "careers@osmicenterprises.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:40:56",
+"name": "Osmic Enterprises (United States)",
+"domain": "osmicenterprises.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@perceptive-innovations.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:41:03",
+"name": "Perceptive Innovations (United States)",
+"domain": "perceptive-innovations.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@partek.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:41:05",
+"name": "Partek (United States)",
+"domain": "partek.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@opticyte.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:41:08",
+"name": "Opticyte (United States)",
+"domain": "opticyte.com",
+"co_source": "wikidata",
+"city": "Washington, United States"
+},
+{
+"email": "careers@osemi.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:41:10",
+"name": "Osemi (United States)",
+"domain": "osemi.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@pathbioanalytics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:41:16",
+"name": "Path BioAnalytics (United States)",
+"domain": "pathbioanalytics.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@pasantennas.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:41:26",
+"name": "Pacific Antenna Systems (United States)",
+"domain": "pasantennas.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@parasim.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:41:37",
+"name": "Parasim",
+"domain": "parasim.com",
+"co_source": "wikidata",
+"city": "Hawthorne, United States"
+},
+{
+"email": "careers@phoenixwi.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:41:46",
+"name": "Phoenix (United States)",
+"domain": "phoenixwi.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@perceptimed.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:41:48",
+"name": "PerceptiMed (United States)",
+"domain": "perceptimed.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "jwood@phoenixnestbiotech.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:41:58",
+"name": "Phoenix Nest (United States)",
+"domain": "phoenixnestbiotech.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@eternelleskincare.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:42:04",
+"name": "\u00c9ternelle (United States)",
+"domain": "eternelleskincare.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@pixel-velocity.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:42:18",
+"name": "Pixel Velocity (United States)",
+"domain": "pixel-velocity.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@forteresearch.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:42:30",
+"name": "Forte (United States)",
+"domain": "forteresearch.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@pendar.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T20:42:36",
+"name": "Pendar Technologies (United States)",
+"domain": "pendar.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@pendar.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:42:36",
+"name": "Pendar Technologies (United States)",
+"domain": "pendar.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "jobs@persyst.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-15T20:42:56",
+"name": "Persyst (United States)",
+"domain": "persyst.com",
+"co_source": "wikidata",
+"city": "Arizona, United States"
+},
+{
+"email": "training@persyst.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:42:56",
+"name": "Persyst (United States)",
+"domain": "persyst.com",
+"co_source": "wikidata",
+"city": "Arizona, United States"
+},
+{
+"email": "admin@patzmandt.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-15T20:43:06",
+"name": "Patz Materials and Technologies (United States)",
+"domain": "patzmandt.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "development@patzmandt.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:43:06",
+"name": "Patz Materials and Technologies (United States)",
+"domain": "patzmandt.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@plateletbiogenesis.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:43:30",
+"name": "Platelet BioGenesis (United States)",
+"domain": "plateletbiogenesis.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@eloquencecommunications.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:43:30",
+"name": "Eloquence Communications (United States)",
+"domain": "eloquencecommunications.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@plureon.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:43:35",
+"name": "Plureon (United States)",
+"domain": "plureon.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@photonicslabs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:43:36",
+"name": "Photonics (United States)",
+"domain": "photonicslabs.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@phyre.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:43:37",
+"name": "Phyre Technologies (United States)",
+"domain": "phyre.net",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@photonicassociates.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:44:02",
+"name": "Photonic Associates (United States)",
+"domain": "photonicassociates.com",
+"co_source": "wikidata",
+"city": "New Mexico, United States"
+},
+{
+"email": "careers@platinumgroupcoatings.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:44:03",
+"name": "Platinum Group Coatings (United States)",
+"domain": "platinumgroupcoatings.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@perlegen.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:44:07",
+"name": "Perlegen (United States)",
+"domain": "perlegen.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@perpetuapower.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:44:09",
+"name": "Perpetua",
+"domain": "perpetuapower.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "info@plasmacontrols.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:44:12",
+"name": "Plasma Controls (United States)",
+"domain": "plasmacontrols.com",
+"co_source": "wikidata",
+"city": "Colorado, United States"
+},
+{
+"email": "info@plcconnections.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:44:16",
+"name": "PLC Connections (United States)",
+"domain": "plcconnections.com",
+"co_source": "wikidata",
+"city": "Ohio, United States"
+},
+{
+"email": "info@photoni.care",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:44:16",
+"name": "PhotoniCare (United States)",
+"domain": "photoni.care",
+"co_source": "wikidata",
+"city": "Illinois, United States"
+},
+{
+"email": "careers@powerandenergy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:44:28",
+"name": "Power+Energy (United States)",
+"domain": "powerandenergy.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@plusdesignsinc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:44:28",
+"name": "Plus Designs (United States)",
+"domain": "plusdesignsinc.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@potreromed.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:44:38",
+"name": "Potrero Medical (United States)",
+"domain": "potreromed.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@pointwise.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:44:40",
+"name": "Pointwise (United States)",
+"domain": "pointwise.com",
+"co_source": "wikidata",
+"city": "Texas, United States"
+},
+{
+"email": "info@polarixcorp.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-15T20:44:42",
+"name": "Polarix (United States)",
+"domain": "polarixcorp.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@polyhedronlearning.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:45:06",
+"name": "Polyhedron Learning Media (United States)",
+"domain": "polyhedronlearning.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@pharmabridgegroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:45:06",
+"name": "Pharmabridge (United States)",
+"domain": "pharmabridgegroup.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@pollere.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:45:11",
+"name": "Pollere (United States)",
+"domain": "pollere.net",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@phyto-tech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-15T20:45:12",
+"name": "Phyto-Technologies (United States)",
+"domain": "phyto-tech.com",
 "co_source": "wikidata",
 "city": "United States"
 }
