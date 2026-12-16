@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-16T22:41:25",
+"updated": "2026-12-16T22:55:52",
 "stats": {
 "companies": 30499,
-"waiting_to_search": 22,
-"no_email": 2847,
-"with_email": 27498
+"waiting_to_search": 0,
+"no_email": 2848,
+"with_email": 27519
 },
 "contacts": [
 {
@@ -312244,6 +312244,236 @@
 "created_at": "2026-12-16T22:41:22",
 "name": "Vantage Branding",
 "domain": "vantagebranding.com.sg",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "hr@dentaldesigns.com.sg",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-16T22:41:36",
+"name": "Dental Designs Clinic",
+"domain": "dentaldesigns.com.sg",
+"co_source": "wikidata",
+"city": "Downtown Core, Singapore"
+},
+{
+"email": "contact@dentaldesigns.com.sg",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T22:41:36",
+"name": "Dental Designs Clinic",
+"domain": "dentaldesigns.com.sg",
+"co_source": "wikidata",
+"city": "Downtown Core, Singapore"
+},
+{
+"email": "info@typea.sg",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-16T22:42:16",
+"name": "Type A",
+"domain": "typea.sg",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "careers@innerworldtraining.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:05",
+"name": "Inner World Training",
+"domain": "innerworldtraining.com",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "careers@investax.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:06",
+"name": "InvestaX",
+"domain": "investax.io",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "contact@transynq.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:07",
+"name": "Transynq",
+"domain": "transynq.io",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "hello@redthreadsg.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:08",
+"name": "Red Thread International Matchmaking",
+"domain": "redthreadsg.com",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "careers@pvxpartners.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:11",
+"name": "PvX Partners",
+"domain": "pvxpartners.com",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "careers@sirayatech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:12",
+"name": "SIRAYA Technologies",
+"domain": "sirayatech.com",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "info@spheron.network",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:12",
+"name": "Spheron",
+"domain": "spheron.network",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "haojun@ontheground.agency",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:12",
+"name": "On The Ground",
+"domain": "ontheground.agency",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "contact@chrono-ai.fun",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:15",
+"name": "ChronoAI",
+"domain": "chrono-ai.fun",
+"co_source": "wikidata",
+"city": "Marina Bay, Singapore"
+},
+{
+"email": "careers@acad-pub.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:15",
+"name": "Academic Publishing Pte. Ltd. (Singapore)",
+"domain": "acad-pub.com",
+"co_source": "wikidata",
+"city": "Singapore"
+},
+{
+"email": "hello@gush.earth",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:15",
+"name": "Gush",
+"domain": "gush.earth",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "info@whiskycaskclub.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:25",
+"name": "Whisky Cask Club",
+"domain": "whiskycaskclub.com",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "careers@mqitechnology.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:25",
+"name": "Magnequench Technology Center (Singapore)",
+"domain": "mqitechnology.com",
+"co_source": "wikidata",
+"city": "Singapore"
+},
+{
+"email": "careers@csagroup.com.sg",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:25",
+"name": "CSA Group Pte. Ltd.",
+"domain": "csagroup.com.sg",
+"co_source": "wikidata",
+"city": "Singapore"
+},
+{
+"email": "enquiry@spaceatelier.com.sg",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:36",
+"name": "Space Atelier",
+"domain": "spaceatelier.com.sg",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "info@seppure.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:45",
+"name": "SepPure",
+"domain": "seppure.com",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "careers@augurithm.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-16T22:43:49",
+"name": "Augurithm",
+"domain": "augurithm.ai",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "info@motionwell.com.sg",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T22:44:49",
+"name": "Motionwell Automation",
+"domain": "motionwell.com.sg",
+"co_source": "wikidata",
+"city": "Woodlands, Singapore"
+},
+{
+"email": "jeff.zhao@motionwell.com.sg",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T22:44:49",
+"name": "Motionwell Automation",
+"domain": "motionwell.com.sg",
+"co_source": "wikidata",
+"city": "Woodlands, Singapore"
+},
+{
+"email": "hello@2birds.asia",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T22:44:52",
+"name": "2BIRDS",
+"domain": "2birds.asia",
 "co_source": "wikidata",
 "city": "Singapore, Singapore"
 }
