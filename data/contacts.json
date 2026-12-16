@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-16T21:40:37",
+"updated": "2026-12-16T21:55:50",
 "stats": {
-"companies": 30027,
-"waiting_to_search": 0,
-"no_email": 2806,
-"with_email": 27091
+"companies": 30499,
+"waiting_to_search": 460,
+"no_email": 2808,
+"with_email": 27101
 },
 "contacts": [
 {
@@ -307396,6 +307396,126 @@
 "domain": "novasina.ch",
 "co_source": "arbeitnow",
 "city": "Lachen"
+},
+{
+"email": "tarntt@sph.com.sg",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-16T21:54:13",
+"name": "Singapore Press Holdings",
+"domain": "sph.com.sg",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "tancb@sph.com.sg",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-16T21:54:13",
+"name": "Singapore Press Holdings",
+"domain": "sph.com.sg",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "careers@apl.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-16T21:55:01",
+"name": "American President Lines",
+"domain": "apl.com",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "talent.hunt@breadtalk.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-16T21:55:02",
+"name": "BreadTalk",
+"domain": "breadtalk.com",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "careers_bt.sg@breadtalk.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-16T21:55:02",
+"name": "BreadTalk",
+"domain": "breadtalk.com",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "careers@creative.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-16T21:55:07",
+"name": "Creative Technology",
+"domain": "creative.com",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "questions@dyson.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T21:55:36",
+"name": "Dyson",
+"domain": "dyson.com",
+"co_source": "wikidata",
+"city": "St James Power Station, Singapore"
+},
+{
+"email": "enquiries@trafigura.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T21:55:40",
+"name": "Trafigura",
+"domain": "trafigura.com",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "pr@acronis.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T21:55:43",
+"name": "Acronis",
+"domain": "acronis.com",
+"co_source": "wikidata",
+"city": "Schaffhausen, Singapore"
+},
+{
+"email": "anji@banyantree.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T21:55:43",
+"name": "Banyan Tree Holdings",
+"domain": "banyantree.com",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "hangzhou@banyantree.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T21:55:43",
+"name": "Banyan Tree Holdings",
+"domain": "banyantree.com",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
+},
+{
+"email": "asksgx@sgx.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-16T21:55:45",
+"name": "Singapore Stock Exchange",
+"domain": "sgx.com",
+"co_source": "wikidata",
+"city": "Singapore, Singapore"
 }
 ]
 }
