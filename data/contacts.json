@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-17T01:48:06",
+"updated": "2026-12-17T02:03:15",
 "stats": {
-"companies": 30499,
-"waiting_to_search": 0,
-"no_email": 2848,
-"with_email": 27519
+"companies": 31005,
+"waiting_to_search": 407,
+"no_email": 2859,
+"with_email": 27607
 },
 "contacts": [
 {
@@ -312476,6 +312476,1066 @@
 "domain": "2birds.asia",
 "co_source": "wikidata",
 "city": "Singapore, Singapore"
+},
+{
+"email": "careers@ecolog-international.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T01:54:01",
+"name": "Ecolog International",
+"domain": "ecolog-international.com",
+"co_source": "wikidata",
+"city": "D\u00fcsseldorf, United Arab Emirates"
+},
+{
+"email": "dubai@ecolog-international.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:54:01",
+"name": "Ecolog International",
+"domain": "ecolog-international.com",
+"co_source": "wikidata",
+"city": "D\u00fcsseldorf, United Arab Emirates"
+},
+{
+"email": "careers@dhcc.ae",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T01:54:10",
+"name": "Dubai Healthcare City",
+"domain": "dhcc.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "enquiries@emaar.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T01:54:43",
+"name": "Emaar Properties",
+"domain": "emaar.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "contact@mubadala.ae",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T01:54:49",
+"name": "Mamoura Diversified Global Holding",
+"domain": "mubadala.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "compliance@mubadala.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:54:49",
+"name": "Mamoura Diversified Global Holding",
+"domain": "mubadala.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@thuraya.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:54:54",
+"name": "Thuraya",
+"domain": "thuraya.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@benthamscience.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:54:58",
+"name": "Bentham Science Publishers",
+"domain": "benthamscience.com",
+"co_source": "wikidata",
+"city": "Emirate of Sharjah, United Arab Emirates"
+},
+{
+"email": "careers@abudhabimar.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:54:58",
+"name": "Abu Dhabi MAR",
+"domain": "abudhabimar.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@rakftz.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:54:59",
+"name": "Ras Al Khaimah Free Trade Zone",
+"domain": "rakftz.com",
+"co_source": "wikidata",
+"city": "Ras Al Khaimah, United Arab Emirates"
+},
+{
+"email": "careers@bilfinger.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:55:05",
+"name": "Deutsche Babcock Middle East",
+"domain": "bilfinger.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@enoc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:55:09",
+"name": "ENOC",
+"domain": "enoc.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@dubaiholding.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:55:37",
+"name": "Dubai Holding",
+"domain": "dubaiholding.com",
+"co_source": "wikidata",
+"city": "Emirates Towers, United Arab Emirates"
+},
+{
+"email": "careers@majidalfuttaim.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:55:38",
+"name": "Majid Al Futtaim Group",
+"domain": "majidalfuttaim.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@dubaiemaar.cn",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:55:38",
+"name": "Emaar Properties",
+"domain": "dubaiemaar.cn",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@icd.gov.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:55:44",
+"name": "Investment Corporation of Dubai",
+"domain": "icd.gov.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@jumeirah.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:55:45",
+"name": "Jumeirah",
+"domain": "jumeirah.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "collections@nakheel.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:55:48",
+"name": "Nakheel Properties",
+"domain": "nakheel.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "wecare@nakheel.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:55:48",
+"name": "Nakheel Properties",
+"domain": "nakheel.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@adia.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:55:52",
+"name": "Abu Dhabi Investment Authority",
+"domain": "adia.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@eand.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:56:03",
+"name": "etisalat",
+"domain": "eand.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@alhilalbank.kz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:56:07",
+"name": "Al Hilal Bank",
+"domain": "alhilalbank.kz",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@adcb.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:56:12",
+"name": "Abu Dhabi Commercial Bank",
+"domain": "adcb.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@dpworld.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:56:19",
+"name": "DP World",
+"domain": "dpworld.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@difsuae.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:56:29",
+"name": "Investment Corporation of Dubai",
+"domain": "difsuae.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@du.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:56:39",
+"name": "du",
+"domain": "du.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "customerservice@adib.ae",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T01:56:43",
+"name": "Abu Dhabi Islamic Bank",
+"domain": "adib.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "adibusiness@adib.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:56:43",
+"name": "Abu Dhabi Islamic Bank",
+"domain": "adib.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@admn.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:56:48",
+"name": "Abu Dhabi Media",
+"domain": "admn.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@alhilalbank.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:56:48",
+"name": "Al Hilal Bank",
+"domain": "alhilalbank.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "info@borouge.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T01:56:58",
+"name": "Borouge",
+"domain": "borouge.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@gasco.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:56:59",
+"name": "Abu Dhabi Gas Industries Limited",
+"domain": "gasco.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@dmcc.ae",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T01:57:13",
+"name": "Dubai Multi Commodities Centre",
+"domain": "dmcc.ae",
+"co_source": "wikidata",
+"city": "Almas Tower, United Arab Emirates"
+},
+{
+"email": "setup@dmcc.ae",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T01:57:13",
+"name": "Dubai Multi Commodities Centre",
+"domain": "dmcc.ae",
+"co_source": "wikidata",
+"city": "Almas Tower, United Arab Emirates"
+},
+{
+"email": "careers@ega.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:57:13",
+"name": "Emirates Global Aluminium",
+"domain": "ega.ae",
+"co_source": "wikidata",
+"city": "Emirate of Dubai, United Arab Emirates"
+},
+{
+"email": "careers@wmotors.ae",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T01:57:19",
+"name": "W Motors",
+"domain": "wmotors.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@wmotors.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:57:19",
+"name": "W Motors",
+"domain": "wmotors.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@adcouncil.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:57:24",
+"name": "Abu Dhabi Investment Council",
+"domain": "adcouncil.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "contact@al-ghurair.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:57:30",
+"name": "Al Ghurair Investment LLC",
+"domain": "al-ghurair.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@altayer.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:57:32",
+"name": "Al Tayer Group",
+"domain": "altayer.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@alfuttaim.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:57:34",
+"name": "Al-Futtaim Group",
+"domain": "alfuttaim.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@arabtecuae.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:57:37",
+"name": "Arabtec",
+"domain": "arabtecuae.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "customer.services@adnec.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:57:46",
+"name": "Abu Dhabi National Exhibitions Company",
+"domain": "adnec.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "info.adnecservices@adnec.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:57:46",
+"name": "Abu Dhabi National Exhibitions Company",
+"domain": "adnec.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@esoleducation.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:57:56",
+"name": "Educational Services Overseas Limited",
+"domain": "esoleducation.com",
+"co_source": "wikidata",
+"city": "Emirate of Dubai, United Arab Emirates"
+},
+{
+"email": "careers@dnatatravel.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:58:02",
+"name": "dnata Travel Services",
+"domain": "dnatatravel.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@dnata.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:58:17",
+"name": "dnata",
+"domain": "dnata.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@fxpro.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:58:18",
+"name": "FxPro",
+"domain": "fxpro.com",
+"co_source": "wikidata",
+"city": "London, United Arab Emirates"
+},
+{
+"email": "customerinfo@damanhealth.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:58:21",
+"name": "Daman, National Health Insurance Company",
+"domain": "damanhealth.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "dubaibasic@damanhealth.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:58:21",
+"name": "Daman, National Health Insurance Company",
+"domain": "damanhealth.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@dolphinenergy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:58:22",
+"name": "Dolphin Energy",
+"domain": "dolphinenergy.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "dxb@dubaiaerospace.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:58:26",
+"name": "Dubai Aerospace Enterprise",
+"domain": "dubaiaerospace.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "dub@dubaiaerospace.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:58:26",
+"name": "Dubai Aerospace Enterprise",
+"domain": "dubaiaerospace.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "enquiry@edutech.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:58:42",
+"name": "Edutech",
+"domain": "edutech.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@taqa.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:58:57",
+"name": "Abu Dhabi National Energy Company",
+"domain": "taqa.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "info@hfza.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:58:57",
+"name": "Hamriyah Free Zone",
+"domain": "hfza.ae",
+"co_source": "wikidata",
+"city": "Sharjah, United Arab Emirates"
+},
+{
+"email": "careers@luluhypermarket.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:59:04",
+"name": "LuLu Group International",
+"domain": "luluhypermarket.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@landmarkgroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:59:10",
+"name": "Landmark Group",
+"domain": "landmarkgroup.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "medical.affairs@julphar.net",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:59:17",
+"name": "Julphar",
+"domain": "julphar.net",
+"co_source": "wikidata",
+"city": "Ras Al Khaimah, United Arab Emirates"
+},
+{
+"email": "customerservice@meed.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:59:23",
+"name": "MEED",
+"domain": "meed.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "colin.foreman@meed.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:59:23",
+"name": "MEED",
+"domain": "meed.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "reservations@lemontreehotels.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T01:59:24",
+"name": "Lemon Tree Hotels",
+"domain": "lemontreehotels.com",
+"co_source": "wikidata",
+"city": "New Delhi, United Arab Emirates"
+},
+{
+"email": "careers@yahoo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T01:59:32",
+"name": "Maktoob",
+"domain": "yahoo.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "xxxxx@nmc.ae",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:00:22",
+"name": "NMC Health",
+"domain": "nmc.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "info@nmc.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:00:22",
+"name": "NMC Health",
+"domain": "nmc.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@spaceimagingme.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:00:37",
+"name": "Space Imaging Middle East",
+"domain": "spaceimagingme.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@kizad.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:00:45",
+"name": "Khalifa Industrial Zone",
+"domain": "kizad.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "careers@redingtongulf.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:01",
+"name": "Redington (India) Limited",
+"domain": "redingtongulf.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@nmchealth.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:05",
+"name": "NMC Health",
+"domain": "nmchealth.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@globalhotelalliance.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:08",
+"name": "Global Hotel Alliance",
+"domain": "globalhotelalliance.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@propertyfinder.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:13",
+"name": "Property Finder",
+"domain": "propertyfinder.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@adportsgroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:20",
+"name": "Abu Dhabi Ports Company",
+"domain": "adportsgroup.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@theemiratesgroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:21",
+"name": "The Emirates Group",
+"domain": "theemiratesgroup.com",
+"co_source": "wikidata",
+"city": "Dubai International Airport, United Arab Emirates"
+},
+{
+"email": "reportphishing@rakbank.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:21",
+"name": "RAKBANK",
+"domain": "rakbank.ae",
+"co_source": "wikidata",
+"city": "Ras al-Khaimah, United Arab Emirates"
+},
+{
+"email": "info@mara.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:21",
+"name": "Mara Group",
+"domain": "mara.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@dgcx.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:21",
+"name": "Dubai Gold & Commodities Exchange Dmcc",
+"domain": "dgcx.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@xpansecgi.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:27",
+"name": "Xpanse CGI",
+"domain": "xpansecgi.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "careers@habtoormotors.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:28",
+"name": "Al Habtoor Motors LLC",
+"domain": "habtoormotors.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@rotana.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:38",
+"name": "Rotana Hotels",
+"domain": "rotana.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "customerservice@mawarid.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:40",
+"name": "Mawarid Finance",
+"domain": "mawarid.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "business@nasdaqdubai.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:46",
+"name": "NASDAQ Dubai",
+"domain": "nasdaqdubai.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "corpcomm@nasdaqdubai.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:46",
+"name": "NASDAQ Dubai",
+"domain": "nasdaqdubai.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "recruitment@adnic.ae",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:46",
+"name": "Abu Dhabi National Insurance Company",
+"domain": "adnic.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "info@adnic.ae",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:46",
+"name": "Abu Dhabi National Insurance Company",
+"domain": "adnic.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "customercare@awnic.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:56",
+"name": "Al Wathba National Insurance Co",
+"domain": "awnic.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "motorclaims@awnic.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:01:56",
+"name": "Al Wathba National Insurance Co",
+"domain": "awnic.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@tdra.gov.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:03",
+"name": "Telecommunications and Digital Government Regulatory Authority",
+"domain": "tdra.gov.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "careers@hmg.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:03",
+"name": "Dr. Sulaiman Al Habib Medical Services Group",
+"domain": "hmg.com",
+"co_source": "wikidata",
+"city": "Riyadh, United Arab Emirates"
+},
+{
+"email": "hr@danagroups.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:16",
+"name": "Dana Group",
+"domain": "danagroups.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@danagroups.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:16",
+"name": "Dana Group",
+"domain": "danagroups.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@jmhfzco.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:16",
+"name": "JMH Group",
+"domain": "jmhfzco.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@amanabuildings.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:18",
+"name": "Amana Contracting and Steel Buildings",
+"domain": "amanabuildings.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@cbd.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:21",
+"name": "Commercial Bank of Dubai",
+"domain": "cbd.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@watania.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:34",
+"name": "Watania",
+"domain": "watania.ae",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "recruitment@salama.ae",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:39",
+"name": "Salama",
+"domain": "salama.ae",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "info@salama.ae",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:39",
+"name": "Salama",
+"domain": "salama.ae",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "customer.service@takaful.ae",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:42",
+"name": "Abu Dhabi National Takaful Company",
+"domain": "takaful.ae",
+"co_source": "wikidata",
+"city": "United Arab Emirates, United Arab Emirates"
+},
+{
+"email": "careers@unb.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:43",
+"name": "Union National Bank",
+"domain": "unb.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "info@atlasmara.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:46",
+"name": "Atlas Mara Limited",
+"domain": "atlasmara.com",
+"co_source": "wikidata",
+"city": "Tortola, United Arab Emirates"
+},
+{
+"email": "ir@atlasmara.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:46",
+"name": "Atlas Mara Limited",
+"domain": "atlasmara.com",
+"co_source": "wikidata",
+"city": "Tortola, United Arab Emirates"
+},
+{
+"email": "direct@sukoon.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:48",
+"name": "Oman Insurance Company (Sukoon)",
+"domain": "sukoon.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "service@sukoon.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:48",
+"name": "Oman Insurance Company (Sukoon)",
+"domain": "sukoon.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@dubaidesigndistrict.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:58",
+"name": "Dubai Design District",
+"domain": "dubaidesigndistrict.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@thumbay.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:02:59",
+"name": "Thumbay Group",
+"domain": "thumbay.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates, United Arab Emirates"
+},
+{
+"email": "info@maidubaiwater.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:03:07",
+"name": "Mai Dubai",
+"domain": "maidubaiwater.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "careers@souq.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:03:09",
+"name": "Souq.com",
+"domain": "souq.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
 }
 ]
 }
