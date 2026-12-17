@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-17T05:55:01",
+"updated": "2026-12-17T06:09:23",
 "stats": {
-"companies": 31013,
-"waiting_to_search": 8,
+"companies": 31039,
+"waiting_to_search": 0,
 "no_email": 2885,
-"with_email": 27985
+"with_email": 28019
 },
 "contacts": [
 {
@@ -317856,6 +317856,396 @@
 "domain": "ankeintl.com",
 "co_source": "wikidata",
 "city": "Ajman, United Arab Emirates"
+},
+{
+"email": "info@workiva.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T05:55:45",
+"name": "Workiva",
+"domain": "workiva.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "infosec@workiva.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T05:55:45",
+"name": "Workiva",
+"domain": "workiva.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "pr@saviynt.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T05:55:51",
+"name": "Saviynt",
+"domain": "saviynt.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "orlando.debruce@saviynt.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T05:55:51",
+"name": "Saviynt",
+"domain": "saviynt.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "careers@magnals.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:56:09",
+"name": "Magnals",
+"domain": "magnals.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "careers@m3usa.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:56:44",
+"name": "M3USA",
+"domain": "m3usa.com",
+"co_source": "remoteok",
+"city": "UK Only"
+},
+{
+"email": "careers@tricentis.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:56:45",
+"name": "Tricentis",
+"domain": "tricentis.com",
+"co_source": "remoteok",
+"city": "Europe"
+},
+{
+"email": "madeline.wilson@darktrace.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T05:56:49",
+"name": "Darktrace",
+"domain": "darktrace.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "paul.crouch@darktrace.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T05:56:49",
+"name": "Darktrace",
+"domain": "darktrace.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "careers@foodsmart.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:56:50",
+"name": "Foodsmart",
+"domain": "foodsmart.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "contact@vetsez.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T05:56:54",
+"name": "VetsEZ",
+"domain": "vetsez.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "info@impossiblecloud.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T05:57:30",
+"name": "Impossiblecloud",
+"domain": "impossiblecloud.com",
+"co_source": "arbeitnow",
+"city": "Hamburg"
+},
+{
+"email": "info@banyansoftware.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T05:57:31",
+"name": "Banyansoftware",
+"domain": "banyansoftware.com",
+"co_source": "arbeitnow",
+"city": ""
+},
+{
+"email": "accounting@banyansoftware.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T05:57:31",
+"name": "Banyansoftware",
+"domain": "banyansoftware.com",
+"co_source": "arbeitnow",
+"city": ""
+},
+{
+"email": "careers@ndi.video",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T05:57:45",
+"name": "NDI - Neue Deutsche Infrastruktur GmbH",
+"domain": "ndi.video",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "careers@microagi.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:26",
+"name": "Microagi",
+"domain": "microagi.io",
+"co_source": "arbeitnow",
+"city": "Munich"
+},
+{
+"email": "careers@dryft.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:28",
+"name": "Dryft",
+"domain": "dryft.io",
+"co_source": "arbeitnow",
+"city": "Munich"
+},
+{
+"email": "ontact@parity.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:32",
+"name": "Parity",
+"domain": "parity.com",
+"co_source": "arbeitnow",
+"city": "Germany"
+},
+{
+"email": "careers@almetra.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:33",
+"name": "Almetra",
+"domain": "almetra.com",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "team@codesphere.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:35",
+"name": "Codesphere",
+"domain": "codesphere.com",
+"co_source": "arbeitnow",
+"city": "Karlsruhe"
+},
+{
+"email": "kontakt@xentral.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:35",
+"name": "Xentral",
+"domain": "xentral.com",
+"co_source": "arbeitnow",
+"city": "Germany (Remote)"
+},
+{
+"email": "careers@cosuno.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:37",
+"name": "Cosuno",
+"domain": "cosuno.com",
+"co_source": "arbeitnow",
+"city": "Berlin/Remote"
+},
+{
+"email": "info@distribusion.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:38",
+"name": "Distribusion Technologies",
+"domain": "distribusion.com",
+"co_source": "arbeitnow",
+"city": "Remote job"
+},
+{
+"email": "careers@salonkee.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:39",
+"name": "Salonkee",
+"domain": "salonkee.com",
+"co_source": "arbeitnow",
+"city": "Deutschland | Oldenburg"
+},
+{
+"email": "careers@a2mac1.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:40",
+"name": "A2Mac1",
+"domain": "a2mac1.com",
+"co_source": "arbeitnow",
+"city": "Munich, Germany"
+},
+{
+"email": "careers@orbem.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:40",
+"name": "Orbem",
+"domain": "orbem.com",
+"co_source": "arbeitnow",
+"city": "Munich"
+},
+{
+"email": "careers@efficioconsulting.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:40",
+"name": "Efficioconsulting",
+"domain": "efficioconsulting.com",
+"co_source": "arbeitnow",
+"city": "Dusseldorf"
+},
+{
+"email": "careers@yoummday.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:47",
+"name": "Yoummday",
+"domain": "yoummday.com",
+"co_source": "arbeitnow",
+"city": "Munich"
+},
+{
+"email": "careers@cognite.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:47",
+"name": "Cognite",
+"domain": "cognite.com",
+"co_source": "arbeitnow",
+"city": ""
+},
+{
+"email": "careers@trading212.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:58:47",
+"name": "Trading212",
+"domain": "trading212.com",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "contact@watershed.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T05:59:06",
+"name": "Watershed",
+"domain": "watershed.com",
+"co_source": "arbeitnow",
+"city": "London OR Berlin"
+},
+{
+"email": "helpdesk@digistore24.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T05:59:14",
+"name": "Digistore24",
+"domain": "digistore24.com",
+"co_source": "arbeitnow",
+"city": "Hanover"
+},
+{
+"email": "careers@sosafe.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T05:59:33",
+"name": "SoSafe",
+"domain": "sosafe.com",
+"co_source": "arbeitnow",
+"city": "Cologne"
+},
+{
+"email": "s.fischer@hhl.de",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T05:59:45",
+"name": "HHL Leipzig Graduate School of Management",
+"domain": "hhl.de",
+"co_source": "arbeitnow",
+"city": "Leipzig"
+},
+{
+"email": "d.worms@hhl.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T05:59:45",
+"name": "HHL Leipzig Graduate School of Management",
+"domain": "hhl.de",
+"co_source": "arbeitnow",
+"city": "Leipzig"
+},
+{
+"email": "careers@aviano.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T06:00:11",
+"name": "Aviano",
+"domain": "aviano.io",
+"co_source": "arbeitnow",
+"city": "Ismaning"
+},
+{
+"email": "careers@abalongroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T06:00:13",
+"name": "ABALON Group",
+"domain": "abalongroup.com",
+"co_source": "arbeitnow",
+"city": "Munich"
+},
+{
+"email": "careers@everquote.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T06:00:16",
+"name": "Everquote",
+"domain": "everquote.com",
+"co_source": "arbeitnow",
+"city": "Belfast, Northern Ireland"
+},
+{
+"email": "careers@ilias.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T06:00:23",
+"name": "Ilias Vassiliou & Team / headhunter.digital / Recruiting f\u00fcr Digital, Sales, IT,",
+"domain": "ilias.de",
+"co_source": "arbeitnow",
+"city": "Berlin"
 }
 ]
 }
