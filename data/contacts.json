@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-17T06:09:23",
+"updated": "2026-12-17T06:23:44",
 "stats": {
 "companies": 31039,
 "waiting_to_search": 0,
 "no_email": 2885,
-"with_email": 28019
+"with_email": 28018
 },
 "contacts": [
 {
@@ -318186,26 +318186,6 @@
 "domain": "sosafe.com",
 "co_source": "arbeitnow",
 "city": "Cologne"
-},
-{
-"email": "s.fischer@hhl.de",
-"confidence": 75,
-"source": "crawl",
-"created_at": "2026-12-17T05:59:45",
-"name": "HHL Leipzig Graduate School of Management",
-"domain": "hhl.de",
-"co_source": "arbeitnow",
-"city": "Leipzig"
-},
-{
-"email": "d.worms@hhl.de",
-"confidence": 50,
-"source": "crawl",
-"created_at": "2026-12-17T05:59:45",
-"name": "HHL Leipzig Graduate School of Management",
-"domain": "hhl.de",
-"co_source": "arbeitnow",
-"city": "Leipzig"
 },
 {
 "email": "careers@aviano.io",
