@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-17T21:45:47",
+"updated": "2026-12-17T22:00:09",
 "stats": {
-"companies": 31536,
-"waiting_to_search": 0,
-"no_email": 2941,
-"with_email": 28459
+"companies": 33302,
+"waiting_to_search": 1713,
+"no_email": 2943,
+"with_email": 28510
 },
 "contacts": [
 {
@@ -323256,6 +323256,586 @@
 "domain": "salesjack.com",
 "co_source": "hn-hiring",
 "city": null
+},
+{
+"email": "autoneum.recruiting@autoneum.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T21:54:35",
+"name": "Autoneum",
+"domain": "autoneum.com",
+"co_source": "wikidata",
+"city": "Winterthur, Switzerland"
+},
+{
+"email": "hr.asia@autoneum.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T21:54:35",
+"name": "Autoneum",
+"domain": "autoneum.com",
+"co_source": "wikidata",
+"city": "Winterthur, Switzerland"
+},
+{
+"email": "careers@nestle.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:55:09",
+"name": "Nestl\u00e9",
+"domain": "nestle.com",
+"co_source": "wikidata",
+"city": "Vevey, Switzerland"
+},
+{
+"email": "careers@baume-et-mercier.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:55:10",
+"name": "Baume et Mercier",
+"domain": "baume-et-mercier.com",
+"co_source": "wikidata",
+"city": "Bellevue, Switzerland"
+},
+{
+"email": "careers@alpina-watches.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:55:10",
+"name": "Alpina Watches",
+"domain": "alpina-watches.com",
+"co_source": "wikidata",
+"city": "Biel/Bienne, Switzerland"
+},
+{
+"email": "careers@zenith-watches.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:55:11",
+"name": "Zenith",
+"domain": "zenith-watches.com",
+"co_source": "wikidata",
+"city": "Le Locle, Switzerland"
+},
+{
+"email": "careers@ubs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:55:11",
+"name": "UBS",
+"domain": "ubs.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "info@zeno-watch.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T21:55:43",
+"name": "Zeno-Watch Basel",
+"domain": "zeno-watch.ch",
+"co_source": "wikidata",
+"city": "Basel, Switzerland"
+},
+{
+"email": "careers@mauricelacroix.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:55:46",
+"name": "Maurice Lacroix",
+"domain": "mauricelacroix.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@glencore.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:55:50",
+"name": "Glencore",
+"domain": "glencore.com",
+"co_source": "wikidata",
+"city": "Baar, Switzerland"
+},
+{
+"email": "careers@zek.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:55:51",
+"name": "Zentralstelle f\u00fcr Kreditinformation",
+"domain": "zek.ch",
+"co_source": "wikidata",
+"city": "Switzerland"
+},
+{
+"email": "info@metallzug.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T21:55:54",
+"name": "Metall Zug",
+"domain": "metallzug.ch",
+"co_source": "wikidata",
+"city": "Zug, Switzerland"
+},
+{
+"email": "info@zehndergroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T21:55:56",
+"name": "Zehnder Group",
+"domain": "zehndergroup.com",
+"co_source": "wikidata",
+"city": "Gr\u00e4nichen, Switzerland"
+},
+{
+"email": "careers@edox.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:56:00",
+"name": "Edox",
+"domain": "edox.ch",
+"co_source": "wikidata",
+"city": "Les Genevez, Switzerland"
+},
+{
+"email": "careers@pelikan.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:56:05",
+"name": "Pelikan Holding AG",
+"domain": "pelikan.com",
+"co_source": "wikidata",
+"city": "Feusisberg, Switzerland"
+},
+{
+"email": "careers@rado.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:56:08",
+"name": "Rado",
+"domain": "rado.com",
+"co_source": "wikidata",
+"city": "Lengnau, Switzerland"
+},
+{
+"email": "careers@jura.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:56:11",
+"name": "Jura Elektroapparate",
+"domain": "jura.com",
+"co_source": "wikidata",
+"city": "Niederbuchsiten, Switzerland"
+},
+{
+"email": "info@rsi.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T21:56:16",
+"name": "Radiotelevisione svizzera di lingua italiana",
+"domain": "rsi.ch",
+"co_source": "wikidata",
+"city": "Lugano, Switzerland"
+},
+{
+"email": "careers@velcro.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:56:52",
+"name": "Velcro",
+"domain": "velcro.com",
+"co_source": "wikidata",
+"city": "Manchester, Switzerland"
+},
+{
+"email": "careers@zimmerli.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:56:52",
+"name": "Zimmerli",
+"domain": "zimmerli.com",
+"co_source": "wikidata",
+"city": "Aarburg, Switzerland"
+},
+{
+"email": "careers@alpa.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:56:53",
+"name": "Alpa",
+"domain": "alpa.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@3acomposites.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:57:03",
+"name": "3A Composites",
+"domain": "3acomposites.com",
+"co_source": "wikidata",
+"city": "Sins, Switzerland"
+},
+{
+"email": "ausbildung@zugerkb.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T21:57:07",
+"name": "Zuger Kantonalbank",
+"domain": "zugerkb.ch",
+"co_source": "wikidata",
+"city": "Zug, Switzerland"
+},
+{
+"email": "careers@appenzellerbahnen.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:57:16",
+"name": "Appenzeller Bahnen",
+"domain": "appenzellerbahnen.ch",
+"co_source": "wikidata",
+"city": "Herisau, Switzerland"
+},
+{
+"email": "careers@zurich.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:57:20",
+"name": "Zurich Insurance Group",
+"domain": "zurich.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@docmorris.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:57:27",
+"name": "DocMorris AG",
+"domain": "docmorris.com",
+"co_source": "wikidata",
+"city": "Frauenfeld, Switzerland"
+},
+{
+"email": "careers@zweifel.swiss",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:57:37",
+"name": "Zweifel",
+"domain": "zweifel.swiss",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "info@zueblin.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T21:57:46",
+"name": "Z\u00fcblin Immobilien Holding",
+"domain": "zueblin.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "investor.relations@zueblin.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T21:57:46",
+"name": "Z\u00fcblin Immobilien Holding",
+"domain": "zueblin.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@zkb.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:57:46",
+"name": "Zurich Cantonal Bank",
+"domain": "zkb.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@zsg.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:57:48",
+"name": "Z\u00fcrichsee-Schiffahrtsgesellschaft",
+"domain": "zsg.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "zmtubes@zwahlen.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T21:57:50",
+"name": "Zwahlen et Mayr",
+"domain": "zwahlen.ch",
+"co_source": "wikidata",
+"city": "Aigle, Switzerland"
+},
+{
+"email": "info@zwahlen.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T21:57:50",
+"name": "Zwahlen et Mayr",
+"domain": "zwahlen.ch",
+"co_source": "wikidata",
+"city": "Aigle, Switzerland"
+},
+{
+"email": "careers@acelimited.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:57:52",
+"name": "ACE Limited",
+"domain": "acelimited.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@faehre.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:57:56",
+"name": "Z\u00fcrichsee-F\u00e4hre Horgen\u2013Meilen",
+"domain": "faehre.ch",
+"co_source": "wikidata",
+"city": "Meilen, Switzerland"
+},
+{
+"email": "careers@afg.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:58:01",
+"name": "Arbonia AG",
+"domain": "afg.ch",
+"co_source": "wikidata",
+"city": "Arbon, Switzerland"
+},
+{
+"email": "careers@century.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:58:03",
+"name": "Century Time Gems Ltd",
+"domain": "century.com",
+"co_source": "wikidata",
+"city": "Nidau, Switzerland"
+},
+{
+"email": "careers@rinspeed.eu",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:58:04",
+"name": "Rinspeed",
+"domain": "rinspeed.eu",
+"co_source": "wikidata",
+"city": "Zumikon, Switzerland"
+},
+{
+"email": "luzern@chronoswiss.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T21:58:13",
+"name": "Chronoswiss",
+"domain": "chronoswiss.com",
+"co_source": "wikidata",
+"city": "Lucerne, Switzerland"
+},
+{
+"email": "beat.weinmann@chronoswiss.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T21:58:13",
+"name": "Chronoswiss",
+"domain": "chronoswiss.com",
+"co_source": "wikidata",
+"city": "Lucerne, Switzerland"
+},
+{
+"email": "careers@elna.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:58:28",
+"name": "Elna",
+"domain": "elna.com",
+"co_source": "wikidata",
+"city": "Meyrin, Switzerland"
+},
+{
+"email": "careers@avia-international.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:58:38",
+"name": "AVIA International",
+"domain": "avia-international.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "hr-recruitment@addexpharma.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T21:58:40",
+"name": "Addex Therapeutics",
+"domain": "addexpharma.com",
+"co_source": "wikidata",
+"city": "Plan-les-Ouates, Switzerland"
+},
+{
+"email": "bd@addexpharma.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T21:58:40",
+"name": "Addex Therapeutics",
+"domain": "addexpharma.com",
+"co_source": "wikidata",
+"city": "Plan-les-Ouates, Switzerland"
+},
+{
+"email": "work@skyguide.ch",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T21:58:41",
+"name": "Skyguide",
+"domain": "skyguide.ch",
+"co_source": "wikidata",
+"city": "Meyrin, Switzerland"
+},
+{
+"email": "info@skyguide.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T21:58:41",
+"name": "Skyguide",
+"domain": "skyguide.ch",
+"co_source": "wikidata",
+"city": "Meyrin, Switzerland"
+},
+{
+"email": "careers@rolex.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:58:48",
+"name": "Rolex",
+"domain": "rolex.com",
+"co_source": "wikidata",
+"city": "Geneva, Switzerland"
+},
+{
+"email": "careers@vacheron-constantin.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:58:49",
+"name": "Vacheron Constantin",
+"domain": "vacheron-constantin.com",
+"co_source": "wikidata",
+"city": "Plan-les-Ouates, Switzerland"
+},
+{
+"email": "careers@gsmn.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:58:58",
+"name": "AGEN Holding",
+"domain": "gsmn.ch",
+"co_source": "wikidata",
+"city": "Lausanne, Switzerland"
+},
+{
+"email": "careers@amag.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:59:01",
+"name": "AMAG",
+"domain": "amag.ch",
+"co_source": "wikidata",
+"city": "Buchs, Switzerland"
+},
+{
+"email": "careers@nespresso.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:59:06",
+"name": "Nespresso",
+"domain": "nespresso.com",
+"co_source": "wikidata",
+"city": "Vevey, Switzerland"
+},
+{
+"email": "careers@credit-suisse.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:59:07",
+"name": "Credit Suisse",
+"domain": "credit-suisse.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "info@ahci.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T21:59:23",
+"name": "Acad\u00e9mie Horlog\u00e8re des Cr\u00e9ateurs Ind\u00e9pendants",
+"domain": "ahci.ch",
+"co_source": "wikidata",
+"city": "Bern, Switzerland"
+},
+{
+"email": "sponsoring@ahci.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T21:59:23",
+"name": "Acad\u00e9mie Horlog\u00e8re des Cr\u00e9ateurs Ind\u00e9pendants",
+"domain": "ahci.ch",
+"co_source": "wikidata",
+"city": "Bern, Switzerland"
+},
+{
+"email": "careers@actelion.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:59:27",
+"name": "Actelion",
+"domain": "actelion.com",
+"co_source": "wikidata",
+"city": "Allschwil, Switzerland"
+},
+{
+"email": "careers@vb-tpb.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:59:27",
+"name": "Verkehrsbetriebe Biel/Transports publics biennois",
+"domain": "vb-tpb.ch",
+"co_source": "wikidata",
+"city": "Biel/Bienne, Switzerland"
+},
+{
+"email": "careers@thorens.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T21:59:36",
+"name": "Thorens",
+"domain": "thorens.com",
+"co_source": "wikidata",
+"city": "Basel, Switzerland"
+},
+{
+"email": "careers@adeccogroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T22:00:09",
+"name": "The Adecco Group",
+"domain": "adeccogroup.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
 }
 ]
 }
