@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-17T23:16:06",
+"updated": "2026-12-17T23:31:17",
 "stats": {
 "companies": 33302,
-"waiting_to_search": 1057,
-"no_email": 2981,
-"with_email": 29127
+"waiting_to_search": 916,
+"no_email": 2993,
+"with_email": 29256
 },
 "contacts": [
 {
@@ -330826,6 +330826,1516 @@
 "domain": "baxter.ch",
 "co_source": "wikidata",
 "city": "Volketswil, Switzerland"
+},
+{
+"email": "careers@noorik.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:17:12",
+"name": "Noorik Biopharmaceuticals (Switzerland)",
+"domain": "noorik.com",
+"co_source": "wikidata",
+"city": "Basel, Switzerland"
+},
+{
+"email": "careers@lilly.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:17:12",
+"name": "Eli Lilly (Switzerland)",
+"domain": "lilly.ch",
+"co_source": "wikidata",
+"city": "Vernier, Switzerland"
+},
+{
+"email": "careers@shieldtherapeutics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:17:15",
+"name": "Shield Therapeutics (Switzerland)",
+"domain": "shieldtherapeutics.com",
+"co_source": "wikidata",
+"city": "Wollerau, Switzerland"
+},
+{
+"email": "careers@preglem.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:17:18",
+"name": "PregLem (Switzerland)",
+"domain": "preglem.com",
+"co_source": "wikidata",
+"city": "Geneva, Switzerland"
+},
+{
+"email": "careers@mylan.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:17:33",
+"name": "Mylan (Switzerland)",
+"domain": "mylan.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@cardiorentis.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:17:36",
+"name": "Cardiorentis (Switzerland)",
+"domain": "cardiorentis.com",
+"co_source": "wikidata",
+"city": "Zug, Switzerland"
+},
+{
+"email": "careers@anergis.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:17:36",
+"name": "Anergis (Switzerland)",
+"domain": "anergis.ch",
+"co_source": "wikidata",
+"city": "Lausanne, Switzerland"
+},
+{
+"email": "careers@adienne.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:17:48",
+"name": "Adienne (Switzerland)",
+"domain": "adienne.com",
+"co_source": "wikidata",
+"city": "Lugano, Switzerland"
+},
+{
+"email": "careers@polichem.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:17:52",
+"name": "Polichem (Switzerland)",
+"domain": "polichem.com",
+"co_source": "wikidata",
+"city": "Lugano, Switzerland"
+},
+{
+"email": "careers@shireswitzerland.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:17:53",
+"name": "Shire (Switzerland)",
+"domain": "shireswitzerland.ch",
+"co_source": "wikidata",
+"city": "Zug, Switzerland"
+},
+{
+"email": "careers@piqur.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:17:54",
+"name": "PIQUR Therapeutics (Switzerland)",
+"domain": "piqur.com",
+"co_source": "wikidata",
+"city": "Basel, Switzerland"
+},
+{
+"email": "careers@amgen.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:17:58",
+"name": "Amgen (Switzerland)",
+"domain": "amgen.ch",
+"co_source": "wikidata",
+"city": "Zug, Switzerland"
+},
+{
+"email": "safety@clinuvel.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:18:00",
+"name": "Clinuvel Pharmaceuticals (Switzerland)",
+"domain": "clinuvel.com",
+"co_source": "wikidata",
+"city": "Zug, Switzerland"
+},
+{
+"email": "mail@clinuvel.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:18:00",
+"name": "Clinuvel Pharmaceuticals (Switzerland)",
+"domain": "clinuvel.com",
+"co_source": "wikidata",
+"city": "Zug, Switzerland"
+},
+{
+"email": "careers@karlstorz.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:18:02",
+"name": "Karl Storz (Switzerland)",
+"domain": "karlstorz.com",
+"co_source": "wikidata",
+"city": "St. Gallen, Switzerland"
+},
+{
+"email": "careers@ibsa-international.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:18:12",
+"name": "IBSA Institut Biochimique (Switzerland)",
+"domain": "ibsa-international.com",
+"co_source": "wikidata",
+"city": "Lugano, Switzerland"
+},
+{
+"email": "careers@sucampo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:18:15",
+"name": "Sucampo (Switzerland)",
+"domain": "sucampo.com",
+"co_source": "wikidata",
+"city": "Zug, Switzerland"
+},
+{
+"email": "careers@swisscardiotech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:18:20",
+"name": "Swiss Cardio Technologies (Switzerland)",
+"domain": "swisscardiotech.com",
+"co_source": "wikidata",
+"city": "Stansstad, Switzerland"
+},
+{
+"email": "careers@strekin.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:18:48",
+"name": "Strekin (Switzerland)",
+"domain": "strekin.com",
+"co_source": "wikidata",
+"city": "Basel, Switzerland"
+},
+{
+"email": "careers@sintetica.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:18:55",
+"name": "Sintetica (Switzerland)",
+"domain": "sintetica.ch",
+"co_source": "wikidata",
+"city": "Mendrisio, Switzerland"
+},
+{
+"email": "info@develco.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:18:56",
+"name": "Develco Pharma (Switzerland)",
+"domain": "develco.ch",
+"co_source": "wikidata",
+"city": "Binningen, Switzerland"
+},
+{
+"email": "qa@develco.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:18:56",
+"name": "Develco Pharma (Switzerland)",
+"domain": "develco.ch",
+"co_source": "wikidata",
+"city": "Binningen, Switzerland"
+},
+{
+"email": "careers@ems-dental.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:18:57",
+"name": "Electro Medical Systems (Switzerland)",
+"domain": "ems-dental.com",
+"co_source": "wikidata",
+"city": "Noviodunum, Switzerland"
+},
+{
+"email": "mail.hr@sobi.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T23:19:11",
+"name": "Swedish Orphan Biovitrum (Switzerland)",
+"domain": "sobi.com",
+"co_source": "wikidata",
+"city": "Zug, Switzerland"
+},
+{
+"email": "info@sobi.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:19:11",
+"name": "Swedish Orphan Biovitrum (Switzerland)",
+"domain": "sobi.com",
+"co_source": "wikidata",
+"city": "Zug, Switzerland"
+},
+{
+"email": "careers@oncocare.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:19:18",
+"name": "Oncocare (Switzerland)",
+"domain": "oncocare.ch",
+"co_source": "wikidata",
+"city": "Bern, Switzerland"
+},
+{
+"email": "mail@cofraholding.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:19:24",
+"name": "COFRA (Switzerland)",
+"domain": "cofraholding.com",
+"co_source": "wikidata",
+"city": "Zug, Switzerland"
+},
+{
+"email": "marketing.rom@rommelag.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:19:29",
+"name": "Rommelag",
+"domain": "rommelag.com",
+"co_source": "wikidata",
+"city": "Zell, Switzerland"
+},
+{
+"email": "info@toyota.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:19:37",
+"name": "Toyota",
+"domain": "toyota.ch",
+"co_source": "wikidata",
+"city": "Safenwil, Switzerland"
+},
+{
+"email": "careers@kochind.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:19:37",
+"name": "Koch (Switzerland)",
+"domain": "kochind.com",
+"co_source": "wikidata",
+"city": "Vernier, Switzerland"
+},
+{
+"email": "careers@argomedical.online",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:19:40",
+"name": "Argomedical (Switzerland)",
+"domain": "argomedical.online",
+"co_source": "wikidata",
+"city": "Zug, Switzerland"
+},
+{
+"email": "careers@asiag.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:19:40",
+"name": "Artificial Sensing Instruments (Switzerland)",
+"domain": "asiag.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@atheris.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:19:47",
+"name": "Atheris Laboratories (Switzerland)",
+"domain": "atheris.com",
+"co_source": "wikidata",
+"city": "Geneva, Switzerland"
+},
+{
+"email": "careers@kone.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:19:51",
+"name": "Kone (Switzerland)",
+"domain": "kone.ch",
+"co_source": "wikidata",
+"city": "Br\u00fcttisellen, Switzerland"
+},
+{
+"email": "recruitingna@elekta.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T23:19:53",
+"name": "Elekta (Switzerland)",
+"domain": "elekta.com",
+"co_source": "wikidata",
+"city": "Baden, Switzerland"
+},
+{
+"email": "michel.guerchaft@elekta.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T23:19:53",
+"name": "Elekta (Switzerland)",
+"domain": "elekta.com",
+"co_source": "wikidata",
+"city": "Baden, Switzerland"
+},
+{
+"email": "contact@pinohk.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:20:00",
+"name": "Laboratoire Pino Aliprandini (Switzerland)",
+"domain": "pinohk.com",
+"co_source": "wikidata",
+"city": "Ani\u00e8res, Switzerland"
+},
+{
+"email": "hr@sis-medical.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T23:20:02",
+"name": "SIS Medical (Switzerland)",
+"domain": "sis-medical.com",
+"co_source": "wikidata",
+"city": "Winterthur, Switzerland"
+},
+{
+"email": "mail@schaefer-ag.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:20:03",
+"name": "Schaeffer (Switzerland)",
+"domain": "schaefer-ag.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "complianceofficer@glenmarkpharma.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:20:03",
+"name": "Glenmark Pharmaceuticals (Switzerland)",
+"domain": "glenmarkpharma.com",
+"co_source": "wikidata",
+"city": "La Chaux-de-Fonds, Switzerland"
+},
+{
+"email": "grievance.officer@glenmarkpharma.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:20:03",
+"name": "Glenmark Pharmaceuticals (Switzerland)",
+"domain": "glenmarkpharma.com",
+"co_source": "wikidata",
+"city": "La Chaux-de-Fonds, Switzerland"
+},
+{
+"email": "careers@elopak.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:20:35",
+"name": "Elopak (Switzerland)",
+"domain": "elopak.com",
+"co_source": "wikidata",
+"city": "Wallisellen, Switzerland"
+},
+{
+"email": "careers@basf.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:20:36",
+"name": "BASF (Switzerland)",
+"domain": "basf.com",
+"co_source": "wikidata",
+"city": "Basel, Switzerland"
+},
+{
+"email": "richard.longden@ineos.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:20:41",
+"name": "INEOS Europe",
+"domain": "ineos.com",
+"co_source": "wikidata",
+"city": "Rolle, Switzerland"
+},
+{
+"email": "charles.saunders@ineos.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:20:41",
+"name": "INEOS Europe",
+"domain": "ineos.com",
+"co_source": "wikidata",
+"city": "Rolle, Switzerland"
+},
+{
+"email": "careers@novonordisk.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:20:58",
+"name": "Novo Nordisk (Switzerland)",
+"domain": "novonordisk.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@irdam.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:21:03",
+"name": "IRDAM (Switzerland)",
+"domain": "irdam.ch",
+"co_source": "wikidata",
+"city": "Yverdon-les-Bains, Switzerland"
+},
+{
+"email": "careers@mintakafoundation.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:21:03",
+"name": "Mintaka Foundation for Medical Research",
+"domain": "mintakafoundation.org",
+"co_source": "wikidata",
+"city": "Plan-les-Ouates, Switzerland"
+},
+{
+"email": "careers@rhimagnesita.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:21:09",
+"name": "RHI (Switzerland)",
+"domain": "rhimagnesita.com",
+"co_source": "wikidata",
+"city": "Zug, Switzerland"
+},
+{
+"email": "careers@fischersoehne.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:21:10",
+"name": "Fischer & S\u00f6hne AG",
+"domain": "fischersoehne.ch",
+"co_source": "wikidata",
+"city": "Muri, Switzerland"
+},
+{
+"email": "careers@labomatic.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:21:12",
+"name": "Labomatic Instruments (Switzerland)",
+"domain": "labomatic.ch",
+"co_source": "wikidata",
+"city": "Allschwil, Switzerland"
+},
+{
+"email": "careers@medicel.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:21:18",
+"name": "Medicel (Switzerland)",
+"domain": "medicel.com",
+"co_source": "wikidata",
+"city": "Thal, Switzerland"
+},
+{
+"email": "careers@rheinmetall-defence.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:21:23",
+"name": "Rheinmetall Air Defence (Switzerland)",
+"domain": "rheinmetall-defence.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@schmizo.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:21:24",
+"name": "Schmizo (Switzerland)",
+"domain": "schmizo.ch",
+"co_source": "wikidata",
+"city": "Oftringen, Switzerland"
+},
+{
+"email": "info@meteolabor.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:21:33",
+"name": "Meteolabor (Switzerland)",
+"domain": "meteolabor.ch",
+"co_source": "wikidata",
+"city": "Kempten, Switzerland"
+},
+{
+"email": "careers@ziemergroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:21:38",
+"name": "Ziemer Ophthalmic Systems (Switzerland)",
+"domain": "ziemergroup.com",
+"co_source": "wikidata",
+"city": "Bellmund, Switzerland"
+},
+{
+"email": "careers@medicoat.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:21:40",
+"name": "Medicoat (Switzerland)",
+"domain": "medicoat.com",
+"co_source": "wikidata",
+"city": "Aarau, Switzerland"
+},
+{
+"email": "info@oertli-instruments.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:21:53",
+"name": "Oertli Instrumente (Switzerland)",
+"domain": "oertli-instruments.com",
+"co_source": "wikidata",
+"city": "St. Gallen, Switzerland"
+},
+{
+"email": "careers.beringen@stratec.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T23:22:17",
+"name": "Stratec (Switzerland)",
+"domain": "stratec.com",
+"co_source": "wikidata",
+"city": "Beringen, Switzerland"
+},
+{
+"email": "info@stratec.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T23:22:17",
+"name": "Stratec (Switzerland)",
+"domain": "stratec.com",
+"co_source": "wikidata",
+"city": "Beringen, Switzerland"
+},
+{
+"email": "careers@greentox.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:18",
+"name": "GREEN Tox (Switzerland)",
+"domain": "greentox.org",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@straubmedical.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:19",
+"name": "Straub Medical (Switzerland)",
+"domain": "straubmedical.com",
+"co_source": "wikidata",
+"city": "Sargans, Switzerland"
+},
+{
+"email": "info@cis-pharma.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:26",
+"name": "CIS Pharma (Switzerland)",
+"domain": "cis-pharma.com",
+"co_source": "wikidata",
+"city": "Bubendorf, Switzerland"
+},
+{
+"email": "careers@cellmedica.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:29",
+"name": "Cell Medica (Switzerland)",
+"domain": "cellmedica.co.uk",
+"co_source": "wikidata",
+"city": "Schlieren, Switzerland"
+},
+{
+"email": "careers@interlifescience.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:31",
+"name": "Interlifescience (Switzerland)",
+"domain": "interlifescience.com",
+"co_source": "wikidata",
+"city": "Massagno, Switzerland"
+},
+{
+"email": "careers@bellushealth.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:36",
+"name": "Bellus Health (Switzerland)",
+"domain": "bellushealth.com",
+"co_source": "wikidata",
+"city": "Lausanne, Switzerland"
+},
+{
+"email": "careers@portmann-instruments.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:37",
+"name": "Portmann Instruments (Switzerland)",
+"domain": "portmann-instruments.ch",
+"co_source": "wikidata",
+"city": "Arlesheim, Switzerland"
+},
+{
+"email": "info@willson.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:37",
+"name": "Willson Band Instruments (Switzerland)",
+"domain": "willson.ch",
+"co_source": "wikidata",
+"city": "Flums, Switzerland"
+},
+{
+"email": "careers@sigma-tau.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:38",
+"name": "Sigma-Tau (Switzerland)",
+"domain": "sigma-tau.ch",
+"co_source": "wikidata",
+"city": "Mendrisio, Switzerland"
+},
+{
+"email": "careers@abbott.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:39",
+"name": "Abbott (Switzerland)",
+"domain": "abbott.ch",
+"co_source": "wikidata",
+"city": "Allschwil, Switzerland"
+},
+{
+"email": "careers@radiometer.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:43",
+"name": "Radiometer (Switzerland)",
+"domain": "radiometer.com",
+"co_source": "wikidata",
+"city": "Basel, Switzerland"
+},
+{
+"email": "info@adr-ac.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:45",
+"name": "ADR-AC (Switzerland)",
+"domain": "adr-ac.ch",
+"co_source": "wikidata",
+"city": "Bern, Switzerland"
+},
+{
+"email": "werner.pichler@adr-ac.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:45",
+"name": "ADR-AC (Switzerland)",
+"domain": "adr-ac.ch",
+"co_source": "wikidata",
+"city": "Bern, Switzerland"
+},
+{
+"email": "info@luciol.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:47",
+"name": "Luciol Instruments (Switzerland)",
+"domain": "luciol.com",
+"co_source": "wikidata",
+"city": "Noviodunum, Switzerland"
+},
+{
+"email": "cs@luciol.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:47",
+"name": "Luciol Instruments (Switzerland)",
+"domain": "luciol.com",
+"co_source": "wikidata",
+"city": "Noviodunum, Switzerland"
+},
+{
+"email": "careers@sanofi.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:51",
+"name": "Sanofi (Switzerland)",
+"domain": "sanofi.ch",
+"co_source": "wikidata",
+"city": "Vernier, Switzerland"
+},
+{
+"email": "careers@precisa.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:58",
+"name": "Precisa Gravimetrics (Switzerland)",
+"domain": "precisa.com",
+"co_source": "wikidata",
+"city": "Dietikon, Switzerland"
+},
+{
+"email": "careers@storzmedical.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:23:58",
+"name": "Storz Medical AG",
+"domain": "storzmedical.com",
+"co_source": "wikidata",
+"city": "T\u00e4gerwilen, Switzerland"
+},
+{
+"email": "careers@conceptivity-switzerland.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:24:43",
+"name": "Conceptivity (Switzerland)",
+"domain": "conceptivity-switzerland.com",
+"co_source": "wikidata",
+"city": "Geneva, Switzerland"
+},
+{
+"email": "careers@martel-consulting.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:24:50",
+"name": "Martel",
+"domain": "martel-consulting.ch",
+"co_source": "wikidata",
+"city": "Muri bei Bern, Switzerland"
+},
+{
+"email": "careers@geoexpert.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:24:51",
+"name": "GeoExpert (Switzerland)",
+"domain": "geoexpert.ch",
+"co_source": "wikidata",
+"city": "Embrach, Switzerland"
+},
+{
+"email": "info@hanserconsulting.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:06",
+"name": "BHP - Hanser und Partner (Switzerland)",
+"domain": "hanserconsulting.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "o.bloesch@hanserconsulting.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:06",
+"name": "BHP - Hanser und Partner (Switzerland)",
+"domain": "hanserconsulting.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@mfb-geo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:07",
+"name": "MFB-GeoConsulting (Switzerland)",
+"domain": "mfb-geo.com",
+"co_source": "wikidata",
+"city": "Messen, Switzerland"
+},
+{
+"email": "info@sigmaplan.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:11",
+"name": "Sigmaplan (Switzerland)",
+"domain": "sigmaplan.ch",
+"co_source": "wikidata",
+"city": "Bern, Switzerland"
+},
+{
+"email": "baebersold@sigmaplan.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:11",
+"name": "Sigmaplan (Switzerland)",
+"domain": "sigmaplan.ch",
+"co_source": "wikidata",
+"city": "Bern, Switzerland"
+},
+{
+"email": "careers@hci.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:16",
+"name": "Human Computer Interaction (Switzerland)",
+"domain": "hci.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "info@econcept.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:18",
+"name": "Econcept (Switzerland)",
+"domain": "econcept.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "spontanbewerbung@econcept.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:18",
+"name": "Econcept (Switzerland)",
+"domain": "econcept.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@bluebotics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:23",
+"name": "BlueBotics (Switzerland)",
+"domain": "bluebotics.com",
+"co_source": "wikidata",
+"city": "Lausanne, Switzerland"
+},
+{
+"email": "info@accelopment.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:26",
+"name": "Accelopment",
+"domain": "accelopment.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "jmueller@accelopment.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:26",
+"name": "Accelopment",
+"domain": "accelopment.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@quantis-intl.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:27",
+"name": "Quantis",
+"domain": "quantis-intl.com",
+"co_source": "wikidata",
+"city": "Lausanne, Switzerland"
+},
+{
+"email": "careers@cfse.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:31",
+"name": "CFS Engineering (Switzerland)",
+"domain": "cfse.ch",
+"co_source": "wikidata",
+"city": "Lausanne, Switzerland"
+},
+{
+"email": "careers@synergo.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:32",
+"name": "synergo",
+"domain": "synergo.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@temas.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:36",
+"name": "Technology and Management Services (Switzerland)",
+"domain": "temas.ch",
+"co_source": "wikidata",
+"city": "Arbon, Switzerland"
+},
+{
+"email": "info@smr.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:42",
+"name": "SMR Engineering and Development (Switzerland)",
+"domain": "smr.ch",
+"co_source": "wikidata",
+"city": "Biel/Bienne, Switzerland"
+},
+{
+"email": "tarkko.lehtinen@maillefer.net",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:42",
+"name": "Maillefer (Switzerland)",
+"domain": "maillefer.net",
+"co_source": "wikidata",
+"city": "Ecublens, Switzerland"
+},
+{
+"email": "tapani.savolainen@maillefer.net",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:42",
+"name": "Maillefer (Switzerland)",
+"domain": "maillefer.net",
+"co_source": "wikidata",
+"city": "Ecublens, Switzerland"
+},
+{
+"email": "welcome@andritz.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:44",
+"name": "Andritz (Switzerland)",
+"domain": "andritz.com",
+"co_source": "wikidata",
+"city": "Kriens, Switzerland"
+},
+{
+"email": "careers@genkyotex.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:25:58",
+"name": "Genkyotex (Switzerland)",
+"domain": "genkyotex.com",
+"co_source": "wikidata",
+"city": "Plan-les-Ouates, Switzerland"
+},
+{
+"email": "contact@saphyrion.ch",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T23:26:28",
+"name": "Saphyrion (Switzerland)",
+"domain": "saphyrion.ch",
+"co_source": "wikidata",
+"city": "Bioggio, Switzerland"
+},
+{
+"email": "%20contact@saphyrion.ch",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T23:26:28",
+"name": "Saphyrion (Switzerland)",
+"domain": "saphyrion.ch",
+"co_source": "wikidata",
+"city": "Bioggio, Switzerland"
+},
+{
+"email": "careers@solaronix.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:26:32",
+"name": "Solaronix (Switzerland)",
+"domain": "solaronix.com",
+"co_source": "wikidata",
+"city": "Aubonne, Switzerland"
+},
+{
+"email": "info@scientific.net",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:26:46",
+"name": "Trans Tech Publications",
+"domain": "scientific.net",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "ai@scientific.net",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:26:46",
+"name": "Trans Tech Publications",
+"domain": "scientific.net",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@synthena.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:26:49",
+"name": "Synthena (Switzerland)",
+"domain": "synthena.com",
+"co_source": "wikidata",
+"city": "Bern, Switzerland"
+},
+{
+"email": "careers@transcurebioservices.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:26:51",
+"name": "TransCure BioServices (Switzerland)",
+"domain": "transcurebioservices.com",
+"co_source": "wikidata",
+"city": "Geneva, Switzerland"
+},
+{
+"email": "topics@mdpi.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:26:52",
+"name": "MDPI",
+"domain": "mdpi.com",
+"co_source": "wikidata",
+"city": "Basel, Switzerland"
+},
+{
+"email": "careers@kyos.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:26:57",
+"name": "Kyos (Switzerland)",
+"domain": "kyos.ch",
+"co_source": "wikidata",
+"city": "Geneva, Switzerland"
+},
+{
+"email": "careers@mecos.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:26:59",
+"name": "Mecos Traxler (Switzerland)",
+"domain": "mecos.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@aaultrasonics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:27:12",
+"name": "Aktive Arc (Switzerland)",
+"domain": "aaultrasonics.com",
+"co_source": "wikidata",
+"city": "Neuch\u00e2tel, Switzerland"
+},
+{
+"email": "careers@karmic.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:27:12",
+"name": "Karmic (Switzerland)",
+"domain": "karmic.ch",
+"co_source": "wikidata",
+"city": "Lausanne, Switzerland"
+},
+{
+"email": "info@biolytix.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:27:17",
+"name": "Biolytix (Switzerland)",
+"domain": "biolytix.ch",
+"co_source": "wikidata",
+"city": "Solothurn, Switzerland"
+},
+{
+"email": "careers@netunion.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:27:25",
+"name": "NetUnion (Switzerland)",
+"domain": "netunion.com",
+"co_source": "wikidata",
+"city": "Lausanne, Switzerland"
+},
+{
+"email": "careers@meteotest.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:27:27",
+"name": "Meteotest (Switzerland)",
+"domain": "meteotest.ch",
+"co_source": "wikidata",
+"city": "Bern, Switzerland"
+},
+{
+"email": "info@nsmz.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:27:35",
+"name": "Norbert Schl\u00e4fli Maschinen (Switzerland)",
+"domain": "nsmz.com",
+"co_source": "wikidata",
+"city": "Zofingen, Switzerland"
+},
+{
+"email": "bewerbung@ist-ag.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T23:28:12",
+"name": "Innovative Sensor Technology (Switzerland)",
+"domain": "ist-ag.com",
+"co_source": "wikidata",
+"city": "Ebnat-Kappel, Switzerland"
+},
+{
+"email": "info@ist-ag.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:28:12",
+"name": "Innovative Sensor Technology (Switzerland)",
+"domain": "ist-ag.com",
+"co_source": "wikidata",
+"city": "Ebnat-Kappel, Switzerland"
+},
+{
+"email": "jobopportunities@philochem.ch",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T23:28:49",
+"name": "Philochem (Switzerland)",
+"domain": "philochem.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "info@philochem.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:28:49",
+"name": "Philochem (Switzerland)",
+"domain": "philochem.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "%20info@rainbowphotonics.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T23:29:04",
+"name": "Rainbow Photonics (Switzerland)",
+"domain": "rainbowphotonics.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "info@rainbowphotonics.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T23:29:04",
+"name": "Rainbow Photonics (Switzerland)",
+"domain": "rainbowphotonics.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@rapp.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:29:22",
+"name": "Rapp (Switzerland)",
+"domain": "rapp.ch",
+"co_source": "wikidata",
+"city": "Basel, Switzerland"
+},
+{
+"email": "careers@valtronic.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:29:39",
+"name": "Valtronic (Switzerland)",
+"domain": "valtronic.com",
+"co_source": "wikidata",
+"city": "Le Vaud, Switzerland"
+},
+{
+"email": "careers@rohrerbeck.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:29:42",
+"name": "Rohrer (Switzerland)",
+"domain": "rohrerbeck.ch",
+"co_source": "wikidata",
+"city": "Rheinfelden, Switzerland"
+},
+{
+"email": "careers@polygene.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:29:45",
+"name": "PolyGene",
+"domain": "polygene.ch",
+"co_source": "wikidata",
+"city": "R\u00fcmlang, Switzerland"
+},
+{
+"email": "info@safoso.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:29:49",
+"name": "Safoso (Switzerland)",
+"domain": "safoso.ch",
+"co_source": "wikidata",
+"city": "Bern, Switzerland"
+},
+{
+"email": "info@microsens.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:29:51",
+"name": "Microsens (Switzerland)",
+"domain": "microsens.ch",
+"co_source": "wikidata",
+"city": "Neuch\u00e2tel, Switzerland"
+},
+{
+"email": "careers@schneeberger.swiss",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:29:52",
+"name": "J.Schneeberger Maschinen (Switzerland)",
+"domain": "schneeberger.swiss",
+"co_source": "wikidata",
+"city": "Roggwil, Switzerland"
+},
+{
+"email": "careers@ordecsys.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:29:55",
+"name": "Ordecsys (Switzerland)",
+"domain": "ordecsys.com",
+"co_source": "wikidata",
+"city": "Ch\u00eane-Bourg, Switzerland"
+},
+{
+"email": "info@virtuellefabrik.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:00",
+"name": "Virtuelle Fabrik (Switzerland)",
+"domain": "virtuellefabrik.ch",
+"co_source": "wikidata",
+"city": "Brugg, Switzerland"
+},
+{
+"email": "careers@sciprom.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:01",
+"name": "Sciprom (Switzerland)",
+"domain": "sciprom.com",
+"co_source": "wikidata",
+"city": "Le Vaud, Switzerland"
+},
+{
+"email": "rainer.bacher@bacherenergie.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:05",
+"name": "Bacher Energie (Switzerland)",
+"domain": "bacherenergie.ch",
+"co_source": "wikidata",
+"city": "Baden, Switzerland"
+},
+{
+"email": "johanna.vontoggenburg@seecon.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:05",
+"name": "Seecon (Switzerland)",
+"domain": "seecon.ch",
+"co_source": "wikidata",
+"city": "Wolhusen, Switzerland"
+},
+{
+"email": "michael.kropac@seecon.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:05",
+"name": "Seecon (Switzerland)",
+"domain": "seecon.ch",
+"co_source": "wikidata",
+"city": "Wolhusen, Switzerland"
+},
+{
+"email": "info@cadcamation.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:06",
+"name": "Cadcamation (Switzerland)",
+"domain": "cadcamation.ch",
+"co_source": "wikidata",
+"city": "Onex, Switzerland"
+},
+{
+"email": "careers@platit.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:08",
+"name": "Platit (Switzerland)",
+"domain": "platit.com",
+"co_source": "wikidata",
+"city": "Selzach, Switzerland"
+},
+{
+"email": "careers@greenvalue-sa.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:15",
+"name": "GreenValue (Switzerland)",
+"domain": "greenvalue-sa.com",
+"co_source": "wikidata",
+"city": "Orbe, Switzerland"
+},
+{
+"email": "hr@novo-bc.ch",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:18",
+"name": "Novo Business Consultants (Switzerland)",
+"domain": "novo-bc.ch",
+"co_source": "wikidata",
+"city": "Bern, Switzerland"
+},
+{
+"email": "samet.ciftci@novo-bc.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:18",
+"name": "Novo Business Consultants (Switzerland)",
+"domain": "novo-bc.ch",
+"co_source": "wikidata",
+"city": "Bern, Switzerland"
+},
+{
+"email": "tkc@tkconsult.ch",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:26",
+"name": "TK Consult (Switzerland)",
+"domain": "tkconsult.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@unitechnologies.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:43",
+"name": "Unitechnologies (Switzerland)",
+"domain": "unitechnologies.com",
+"co_source": "wikidata",
+"city": "Bern, Switzerland"
+},
+{
+"email": "sottas@formative-works.ch",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:47",
+"name": "Sottas Formative Works (Switzerland)",
+"domain": "formative-works.ch",
+"co_source": "wikidata",
+"city": "Fribourg, Switzerland"
+},
+{
+"email": "bruegger@formative-works.ch",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:47",
+"name": "Sottas Formative Works (Switzerland)",
+"domain": "formative-works.ch",
+"co_source": "wikidata",
+"city": "Fribourg, Switzerland"
+},
+{
+"email": "careers@biocon.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:50",
+"name": "Biocon (Switzerland)",
+"domain": "biocon.com",
+"co_source": "wikidata",
+"city": "Del\u00e9mont, Switzerland"
+},
+{
+"email": "careers@flury-giuliani.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:51",
+"name": "Flury and Giuliani (Switzerland)",
+"domain": "flury-giuliani.ch",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@ruetter-soceco.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:30:54",
+"name": "R\u00fctter Soceco (Switzerland)",
+"domain": "ruetter-soceco.ch",
+"co_source": "wikidata",
+"city": "R\u00fcschlikon, Switzerland"
+},
+{
+"email": "careers@bg-21.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:31:08",
+"name": "BG Consulting Engineers (Switzerland)",
+"domain": "bg-21.com",
+"co_source": "wikidata",
+"city": "Lausanne, Switzerland"
+},
+{
+"email": "careers@biotie.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:31:08",
+"name": "Biotie Therapies (Switzerland)",
+"domain": "biotie.com",
+"co_source": "wikidata",
+"city": "Zurich, Switzerland"
+},
+{
+"email": "careers@risch.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T23:31:12",
+"name": "Labormedizinische Zentrum Dr Risch (Switzerland)",
+"domain": "risch.ch",
+"co_source": "wikidata",
+"city": "Bern, Switzerland"
 }
 ]
 }
