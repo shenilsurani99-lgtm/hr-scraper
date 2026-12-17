@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-17T10:15:02",
+"updated": "2026-12-17T10:30:11",
 "stats": {
 "companies": 31533,
-"waiting_to_search": 292,
-"no_email": 2911,
-"with_email": 28194
+"waiting_to_search": 127,
+"no_email": 2936,
+"with_email": 28334
 },
 "contacts": [
 {
@@ -320296,6 +320296,1606 @@
 "domain": "shellfishireland.com",
 "co_source": "wikidata",
 "city": "Cork, Ireland"
+},
+{
+"email": "koracareers@korahealthcare.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:15:17",
+"name": "Kora Healthcare (Ireland)",
+"domain": "korahealthcare.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@korahealthcare.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T10:15:17",
+"name": "Kora Healthcare (Ireland)",
+"domain": "korahealthcare.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "jobs@zeuspackaging.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:15:34",
+"name": "Zeus",
+"domain": "zeuspackaging.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "sdemoule@mco.ie",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T10:15:55",
+"name": "MCO (Ireland)",
+"domain": "mco.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@mco.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:15:55",
+"name": "MCO (Ireland)",
+"domain": "mco.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@romerogames.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:16:46",
+"name": "Romero Games",
+"domain": "romerogames.ie",
+"co_source": "wikidata",
+"city": "Galway, Ireland"
+},
+{
+"email": "careers@kinesis.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:16:48",
+"name": "Kinesis Health Technologies (Ireland)",
+"domain": "kinesis.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@oranprecast.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:16:52",
+"name": "Oran Pre-Cast (Ireland)",
+"domain": "oranprecast.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@goodtravelsoftware.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:16:56",
+"name": "Good Travel Software",
+"domain": "goodtravelsoftware.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "fios@gaelchultur.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:16:56",
+"name": "Col\u00e1iste na h\u00c9ireann/Gaelchult\u00far",
+"domain": "gaelchultur.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "ellen@gaelchultur.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:16:56",
+"name": "Col\u00e1iste na h\u00c9ireann/Gaelchult\u00far",
+"domain": "gaelchultur.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@crospon.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:16:59",
+"name": "Crospon (Ireland)",
+"domain": "crospon.com",
+"co_source": "wikidata",
+"city": "Galway, Ireland"
+},
+{
+"email": "careers@silvercloudhealth.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:17:00",
+"name": "SilverCloud (Ireland)",
+"domain": "silvercloudhealth.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@keladapharmachem.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:17:05",
+"name": "Kelada Pharmachem (Ireland)",
+"domain": "keladapharmachem.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@nuritas.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:17:06",
+"name": "Nuritas (Ireland)",
+"domain": "nuritas.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@mac.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:17:08",
+"name": "National Microelectronics Applications Centre (Ireland)",
+"domain": "mac.ie",
+"co_source": "wikidata",
+"city": "Limerick, Ireland"
+},
+{
+"email": "careers@pintail.eu",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:17:08",
+"name": "Pintail (Ireland)",
+"domain": "pintail.eu",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "info@teva.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:17:11",
+"name": "Teva Pharmaceuticals (Ireland)",
+"domain": "teva.ie",
+"co_source": "wikidata",
+"city": "Dundalk, Ireland"
+},
+{
+"email": "safety.ireland@teva.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:17:11",
+"name": "Teva Pharmaceuticals (Ireland)",
+"domain": "teva.ie",
+"co_source": "wikidata",
+"city": "Dundalk, Ireland"
+},
+{
+"email": "careers@aquamin.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:17:12",
+"name": "Marigot (Ireland)",
+"domain": "aquamin.com",
+"co_source": "wikidata",
+"city": "Cork, Ireland"
+},
+{
+"email": "info@kairoscomms.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:17:16",
+"name": "Kairos Communications",
+"domain": "kairoscomms.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@q4pr.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:17:23",
+"name": "Q4 Public Relations (Ireland)",
+"domain": "q4pr.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@eirecomposites.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:17:51",
+"name": "\u00c9ireComposites (Ireland)",
+"domain": "eirecomposites.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@mergon.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:17:52",
+"name": "Mergon (Ireland)",
+"domain": "mergon.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@impedans.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:17:54",
+"name": "Impedans (Ireland)",
+"domain": "impedans.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@ingersollrand.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:17:55",
+"name": "Ingersoll Rand",
+"domain": "ingersollrand.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@innovationzed.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:04",
+"name": "Innovation Zed (Ireland)",
+"domain": "innovationzed.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@chicken.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:14",
+"name": "Manor Farm (Ireland)",
+"domain": "chicken.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "hello@brandonbioscience.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:20",
+"name": "Brandon Bioscience (Ireland)",
+"domain": "brandonbioscience.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "hr@aquilabioscience.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:23",
+"name": "Aquila Bioscience (Ireland)",
+"domain": "aquilabioscience.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "commercial@aquilabioscience.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:23",
+"name": "Aquila Bioscience (Ireland)",
+"domain": "aquilabioscience.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@servusnet.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:32",
+"name": "ServusNet Informatics (Ireland)",
+"domain": "servusnet.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@eurofins.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:38",
+"name": "Eurofins (Ireland)",
+"domain": "eurofins.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@boliden.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:40",
+"name": "Boliden Tara Mines (Ireland)",
+"domain": "boliden.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@signlanguageinterpreting.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:45",
+"name": "Bridge Interpreting (Ireland)",
+"domain": "signlanguageinterpreting.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@genomicsmed.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:50",
+"name": "Genomics Medicine (Ireland)",
+"domain": "genomicsmed.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@solanotech.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:52",
+"name": "SolanoTech (Ireland)",
+"domain": "solanotech.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@molloyprecast.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:53",
+"name": "Molloy Environmental Systems (Ireland)",
+"domain": "molloyprecast.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@molloyprecast.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:53",
+"name": "Molloy Environmental Systems (Ireland)",
+"domain": "molloyprecast.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "enquiries@oxymem.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:55",
+"name": "OxyMem (Ireland)",
+"domain": "oxymem.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@tekno-surgical.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:18:58",
+"name": "Tekno Surgical (Ireland)",
+"domain": "tekno-surgical.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@sterlingpharmasolutions.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:19:18",
+"name": "Sterling (Ireland)",
+"domain": "sterlingpharmasolutions.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "hr@equilume.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:19:29",
+"name": "Equilume (Ireland)",
+"domain": "equilume.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@equilume.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:19:29",
+"name": "Equilume (Ireland)",
+"domain": "equilume.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@bioclinlabs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:19:37",
+"name": "BioClin (Ireland)",
+"domain": "bioclinlabs.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@anabio.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:19:38",
+"name": "AnaBio Technologies (Ireland)",
+"domain": "anabio.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@dell.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:19:40",
+"name": "Dell (Ireland)",
+"domain": "dell.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@microgenbiotech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:19:43",
+"name": "MicroGen Biotech (Ireland)",
+"domain": "microgenbiotech.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@pilotphotonics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:19:44",
+"name": "Pilot Photonics (Ireland)",
+"domain": "pilotphotonics.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@minchmalt.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:19:54",
+"name": "Minch Malt (Ireland)",
+"domain": "minchmalt.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@monaghanbio.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:19:55",
+"name": "Monaghan Biosciences (Ireland)",
+"domain": "monaghanbio.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@bhconsulting.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:19:56",
+"name": "BH Consulting (Ireland)",
+"domain": "bhconsulting.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@enzolve.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:19:56",
+"name": "Enzolve Technologies (Ireland)",
+"domain": "enzolve.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "info@redicare.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:20:08",
+"name": "RediCare (Ireland)",
+"domain": "redicare.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@iher.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:20:12",
+"name": "Irish Home Energy Rating Energy Services (Ireland)",
+"domain": "iher.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "daniel.weber@castolin.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:20:34",
+"name": "Castolin Eutectic (Ireland)",
+"domain": "castolin.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "simona.serban@castolin.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:20:34",
+"name": "Castolin Eutectic (Ireland)",
+"domain": "castolin.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@reprodoc.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:20:34",
+"name": "Reprodoc (Ireland)",
+"domain": "reprodoc.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@enbio.eu",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:20:39",
+"name": "ENBIO (Ireland)",
+"domain": "enbio.eu",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "jobs@techworks.ie",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:20:50",
+"name": "Techworks Marine (Ireland)",
+"domain": "techworks.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@vornia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:21:45",
+"name": "Vornia (Ireland)",
+"domain": "vornia.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@ucasadh.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:21:46",
+"name": "U-Casadh Project (Ireland)",
+"domain": "ucasadh.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "people@sixnationsrugby.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:21:58",
+"name": "Six Nations Rugby Ltd",
+"domain": "sixnationsrugby.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "info@xeolas.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:19",
+"name": "Xeolas Pharmaceuticals (Ireland)",
+"domain": "xeolas.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@transpharmation.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:20",
+"name": "Transpharmation (Ireland)",
+"domain": "transpharmation.co.uk",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@nsilico.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:21",
+"name": "NSilico (Ireland)",
+"domain": "nsilico.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@redtenergy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:23",
+"name": "RedT",
+"domain": "redtenergy.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "info@exergyn.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:25",
+"name": "Exergyn (Ireland)",
+"domain": "exergyn.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@avara.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:25",
+"name": "Avara Pharmaceutical Services (Ireland)",
+"domain": "avara.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "rebecca.watcon@plusvital.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:26",
+"name": "Plusvital (Ireland)",
+"domain": "plusvital.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "rebecca.watson@plusvital.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:26",
+"name": "Plusvital (Ireland)",
+"domain": "plusvital.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@ballyhouradevelopment.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:28",
+"name": "Ballyhoura Development (Ireland)",
+"domain": "ballyhouradevelopment.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@vitalograph.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:29",
+"name": "Vitalograph (Ireland)",
+"domain": "vitalograph.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@lafayette.org.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:31",
+"name": "Lafayette Ltd",
+"domain": "lafayette.org.uk",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@vitaactives.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:34",
+"name": "Vita Actives (Ireland)",
+"domain": "vitaactives.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@neuromoddevices.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:36",
+"name": "Neuromod (Ireland)",
+"domain": "neuromoddevices.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@siliconrepublic.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:39",
+"name": "Silicon Republic",
+"domain": "siliconrepublic.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "info@siliconrepublic.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T10:22:39",
+"name": "Silicon Republic",
+"domain": "siliconrepublic.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "info@roughmagic.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:23:00",
+"name": "Rough Magic Theatre (Ireland)",
+"domain": "roughmagic.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@kiteentertainment.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:23:01",
+"name": "Kite Entertainment (Ireland)",
+"domain": "kiteentertainment.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@ctlfilms.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:23:20",
+"name": "Crossing the Line (Ireland)",
+"domain": "ctlfilms.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@publicpolicy.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:23:30",
+"name": "PublicPolicy.ie (Ireland)",
+"domain": "publicpolicy.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@plasmaleap.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:23:31",
+"name": "PlasmaLeap",
+"domain": "plasmaleap.com",
+"co_source": "wikidata",
+"city": "County Dublin, Ireland"
+},
+{
+"email": "info@stopwatch.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:23:48",
+"name": "Stop. Watch Television (Ireland)",
+"domain": "stopwatch.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@aslaviationholdings.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:23:56",
+"name": "ASL Aviation Holdings",
+"domain": "aslaviationholdings.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@xilinx.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:23:57",
+"name": "Xilinx (Ireland)",
+"domain": "xilinx.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@whipsmartmedia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:24:00",
+"name": "Whipsmart Media (Ireland)",
+"domain": "whipsmartmedia.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@tilefilms.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:24:11",
+"name": "Tile Films (Ireland)",
+"domain": "tilefilms.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@keywordsstudios.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:24:12",
+"name": "Keywords Studios",
+"domain": "keywordsstudios.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@graftonarchitects.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:24:17",
+"name": "Grafton Architects",
+"domain": "graftonarchitects.ie",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@iconplc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:24:22",
+"name": "ICON plc",
+"domain": "iconplc.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@recordati.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:24:30",
+"name": "Recordati (Ireland)",
+"domain": "recordati.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@aptiv.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:24:33",
+"name": "Aptiv (Ireland)",
+"domain": "aptiv.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "apply@gourmettartco.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:24:33",
+"name": "Gourmet Tart Company",
+"domain": "gourmettartco.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@gourmettartco.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:24:33",
+"name": "Gourmet Tart Company",
+"domain": "gourmettartco.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@truefilms.tv",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:24:38",
+"name": "True Films (Ireland)",
+"domain": "truefilms.tv",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@mace.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:24:38",
+"name": "Mace (Republic of Ireland)",
+"domain": "mace.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "hq@mymind.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:24:42",
+"name": "MyMind",
+"domain": "mymind.org",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@keelings.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:24:44",
+"name": "Keelings",
+"domain": "keelings.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "oem@aerogen.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:25:10",
+"name": "Aerogen (Ireland)",
+"domain": "aerogen.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@aceandtate.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:25:13",
+"name": "Ace & Tate",
+"domain": "aceandtate.com",
+"co_source": "wikidata",
+"city": "Amsterdam, Ireland"
+},
+{
+"email": "careers@ika.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:25:21",
+"name": "Irish Kidney Association",
+"domain": "ika.ie",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "info@nographarma.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:25:26",
+"name": "Nogra Pharma (Ireland)",
+"domain": "nographarma.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@sas.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:25:30",
+"name": "SAS Institute (Ireland)",
+"domain": "sas.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "eolas@macallateo.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:25:32",
+"name": "Macalla Teoranta",
+"domain": "macallateo.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@tfcengage.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:25:33",
+"name": "TFC Research and Innovation Limited",
+"domain": "tfcengage.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@gtlkeurope.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:25:44",
+"name": "GTLK Europe",
+"domain": "gtlkeurope.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "info@wearecellix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:25:45",
+"name": "Cellix Limited",
+"domain": "wearecellix.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@buymie.eu",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:26:14",
+"name": "buymie",
+"domain": "buymie.eu",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@mitsui.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:26:15",
+"name": "Mitsui & Co (Ireland)",
+"domain": "mitsui.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@gocharge.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:26:18",
+"name": "GOcharge",
+"domain": "gocharge.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "leon@gocharge.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:26:18",
+"name": "GOcharge",
+"domain": "gocharge.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@amberoil.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:26:28",
+"name": "Amber",
+"domain": "amberoil.ie",
+"co_source": "wikidata",
+"city": "Fermoy, Ireland"
+},
+{
+"email": "careers@inverenergy.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:26:32",
+"name": "Inver Energy",
+"domain": "inverenergy.ie",
+"co_source": "wikidata",
+"city": "Cork, Ireland"
+},
+{
+"email": "careers@petstop.ie",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:26:43",
+"name": "Petstop",
+"domain": "petstop.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@petstop.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:26:43",
+"name": "Petstop",
+"domain": "petstop.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "recruitment@eirgrid.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:26:48",
+"name": "EirGrid Interconnector",
+"domain": "eirgrid.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "earlytalent@eirgrid.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:26:48",
+"name": "EirGrid Interconnector",
+"domain": "eirgrid.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "fellowshipinfo@sig.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T10:27:10",
+"name": "Susquehanna Ireland",
+"domain": "sig.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "enquiries@cenergise.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T10:27:19",
+"name": "Cenergise",
+"domain": "cenergise.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "info@electroroute.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T10:27:26",
+"name": "Electroroute Energy Trading",
+"domain": "electroroute.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@raheenleaghwindfarm.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:27:37",
+"name": "Raheenleagh Power Ltd",
+"domain": "raheenleaghwindfarm.ie",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "jobs@highfieldenergy.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:27:47",
+"name": "Mauricetown Wind Farm",
+"domain": "highfieldenergy.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "info@highfieldenergy.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T10:27:47",
+"name": "Mauricetown Wind Farm",
+"domain": "highfieldenergy.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "info@ntrplc.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T10:27:52",
+"name": "Ballycumber Wind Farm",
+"domain": "ntrplc.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "projects@ntrplc.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:27:52",
+"name": "Ballycumber Wind Farm",
+"domain": "ntrplc.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "australiaquery@wfscorp.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:10",
+"name": "World Fuel Commodities Services (Ireland)",
+"domain": "wfscorp.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "personeel@storm.be",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:11",
+"name": "Oldmill Wind",
+"domain": "storm.be",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@storm.be",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:11",
+"name": "Oldmill Wind",
+"domain": "storm.be",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@cf-partners.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:12",
+"name": "CFP Commodities",
+"domain": "cf-partners.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@geneva-trading.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:12",
+"name": "Geneva Ireland Financial Trading",
+"domain": "geneva-trading.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@sse.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:12",
+"name": "Cloosh Valley Wind Farm Designated Activity Company",
+"domain": "sse.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "par@energia.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:14",
+"name": "Huntstown Power Company",
+"domain": "energia.ie",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@pandapower.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:18",
+"name": "Panda Power",
+"domain": "pandapower.ie",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@brightenergy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:19",
+"name": "Ever Energy Supply",
+"domain": "brightenergy.com",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@mrprice.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:20",
+"name": "Mr. Price",
+"domain": "mrprice.ie",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@daybreakireland.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:20",
+"name": "Daybreak",
+"domain": "daybreakireland.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@spl.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:22",
+"name": "Slievereagh Power (CS) Ltd",
+"domain": "spl.ie",
+"co_source": "wikidata",
+"city": "Limerick, Ireland"
+},
+{
+"email": "consult@eirgrid.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:24",
+"name": "Scart Energy DAC",
+"domain": "eirgrid.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "hr@futurenergyireland.ie",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:25",
+"name": "FuturEnergy Ireland",
+"domain": "futurenergyireland.ie",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "finance@futurenergyireland.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:25",
+"name": "FuturEnergy Ireland",
+"domain": "futurenergyireland.ie",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "tara.cassidy@sherryfitz.ie",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:30",
+"name": "Sherry FitzGerald",
+"domain": "sherryfitz.ie",
+"co_source": "wikidata",
+"city": "Sandyford, Ireland"
+},
+{
+"email": "shane.quinlan@sherryfitz.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:30",
+"name": "Sherry FitzGerald",
+"domain": "sherryfitz.ie",
+"co_source": "wikidata",
+"city": "Sandyford, Ireland"
+},
+{
+"email": "info@homestoreandmore.ie",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:35",
+"name": "Home Store + More",
+"domain": "homestoreandmore.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@petmania.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:39",
+"name": "Petmania",
+"domain": "petmania.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@evergreen.ie",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:28:50",
+"name": "Evergreen Healthfoods",
+"domain": "evergreen.ie",
+"co_source": "wikidata",
+"city": "Galway, Ireland"
+},
+{
+"email": "recruitment@avantmoney.ie",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T10:29:00",
+"name": "Avant Money",
+"domain": "avantmoney.ie",
+"co_source": "wikidata",
+"city": "Carrick-on-Shannon, Ireland"
+},
+{
+"email": "dpo@avantmoney.ie",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T10:29:00",
+"name": "Avant Money",
+"domain": "avantmoney.ie",
+"co_source": "wikidata",
+"city": "Carrick-on-Shannon, Ireland"
+},
+{
+"email": "careers@bordnamona.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:29:25",
+"name": "Edenderry Power Operations",
+"domain": "bordnamona.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@jumpjuicebar.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:29:31",
+"name": "Jump Juice",
+"domain": "jumpjuicebar.com",
+"co_source": "wikidata",
+"city": "Fermoy, Ireland"
+},
+{
+"email": "careers@ezlivingfurniture.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:29:42",
+"name": "EZ Living Furniture",
+"domain": "ezlivingfurniture.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@did.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:29:43",
+"name": "DID Electrical",
+"domain": "did.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@experimentalfilmsociety.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:29:54",
+"name": "Experimental Film Society",
+"domain": "experimentalfilmsociety.com",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@mizzoni.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:29:56",
+"name": "Mizzoni's Pizza",
+"domain": "mizzoni.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "info@donnybrookfair.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:29:58",
+"name": "Donnybrook Fair",
+"domain": "donnybrookfair.ie",
+"co_source": "wikidata",
+"city": "Cork, Ireland"
+},
+{
+"email": "careers@carryout.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:30:00",
+"name": "Carry Out",
+"domain": "carryout.ie",
+"co_source": "wikidata",
+"city": "Ireland"
+},
+{
+"email": "careers@freshthegoodfoodmarket.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:30:02",
+"name": "Fresh",
+"domain": "freshthegoodfoodmarket.ie",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "stakeholder@esbnetworks.ie",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T10:30:05",
+"name": "ESB Networks",
+"domain": "esbnetworks.ie",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
+},
+{
+"email": "careers@petworlddirect.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:30:07",
+"name": "Petworld",
+"domain": "petworlddirect.ie",
+"co_source": "wikidata",
+"city": "Castlebar, Ireland"
+},
+{
+"email": "careers@dng.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T10:30:09",
+"name": "DNG Group",
+"domain": "dng.ie",
+"co_source": "wikidata",
+"city": "Dublin, Ireland"
 }
 ]
 }
