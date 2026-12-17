@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-17T13:08:46",
+"updated": "2026-12-17T13:23:06",
 "stats": {
-"companies": 31533,
+"companies": 31536,
 "waiting_to_search": 0,
 "no_email": 2941,
-"with_email": 28456
+"with_email": 28459
 },
 "contacts": [
 {
@@ -323226,6 +323226,36 @@
 "domain": "ramdvg.com",
 "co_source": "wikidata",
 "city": "Ireland"
+},
+{
+"email": "hiring@instasupply.ca",
+"confidence": 95,
+"source": "hn",
+"created_at": "2026-12-17T13:17:21",
+"name": "InstaSupply",
+"domain": "instasupply.ca",
+"co_source": "hn-hiring",
+"city": null
+},
+{
+"email": "annafohl@bridgemaker.com",
+"confidence": 95,
+"source": "hn",
+"created_at": "2026-12-17T13:17:21",
+"name": "June (by BridgeMaker)",
+"domain": "bridgemaker.com",
+"co_source": "hn-hiring",
+"city": null
+},
+{
+"email": "ryan@salesjack.com",
+"confidence": 95,
+"source": "hn",
+"created_at": "2026-12-17T13:17:21",
+"name": "SalesJack",
+"domain": "salesjack.com",
+"co_source": "hn-hiring",
+"city": null
 }
 ]
 }
