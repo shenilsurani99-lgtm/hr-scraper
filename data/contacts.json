@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-17T02:18:24",
+"updated": "2026-12-17T02:33:28",
 "stats": {
 "companies": 31005,
-"waiting_to_search": 253,
-"no_email": 2875,
-"with_email": 27742
+"waiting_to_search": 125,
+"no_email": 2880,
+"with_email": 27865
 },
 "contacts": [
 {
@@ -315046,6 +315046,1426 @@
 "domain": "fsolarme.com",
 "co_source": "wikidata",
 "city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "hello@vorel.ai",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:19:05",
+"name": "Vorel",
+"domain": "vorel.ai",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "emilio@cfo.ventures",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:19:11",
+"name": "CFO Ventures",
+"domain": "cfo.ventures",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@reclaima.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:19:30",
+"name": "Reclaima",
+"domain": "reclaima.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "careers@uaewellnesslab.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:19:33",
+"name": "Wellness Labs",
+"domain": "uaewellnesslab.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@lustycreators.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:19:34",
+"name": "Lusty Creators",
+"domain": "lustycreators.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "careers@banamind.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:05",
+"name": "Banamind",
+"domain": "banamind.ai",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@ahmadaluminium.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:06",
+"name": "Ahmad Aluminium & Glass Cont",
+"domain": "ahmadaluminium.ae",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "careers@bqx.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:06",
+"name": "BQX",
+"domain": "bqx.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "daisy@futureino.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:09",
+"name": "Futureino",
+"domain": "futureino.ai",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "katherin@futureino.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:09",
+"name": "Futureino",
+"domain": "futureino.ai",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "contact@geotax-dubai.tax",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:10",
+"name": "GEOTAX",
+"domain": "geotax-dubai.tax",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@aimuse.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:10",
+"name": "MUSE Trendy Toy",
+"domain": "aimuse.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "vladimir.bojovic@numbersleven.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:13",
+"name": "Number Sleven FZ-LLC",
+"domain": "numbersleven.com",
+"co_source": "wikidata",
+"city": "Ras Al Khaimah Free Trade Zone, United Arab Emirates"
+},
+{
+"email": "team@minershub.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:16",
+"name": "MinersHub",
+"domain": "minershub.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "helen@mindbe-education.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:19",
+"name": "MindBE Education",
+"domain": "mindbe-education.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates, United Arab Emirates"
+},
+{
+"email": "info@mindbe-education.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:19",
+"name": "MindBE Education",
+"domain": "mindbe-education.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates, United Arab Emirates"
+},
+{
+"email": "info@techlancersme.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:25",
+"name": "Techlancers Middle East",
+"domain": "techlancersme.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@gilanimobility.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:42",
+"name": "Gilani Mobility",
+"domain": "gilanimobility.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "services@lenouar.ae",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:46",
+"name": "Lenouar",
+"domain": "lenouar.ae",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "contact@wusoolcapital.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:48",
+"name": "Wusool Capital",
+"domain": "wusoolcapital.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "info@numix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:49",
+"name": "Numix Automotive Coatings",
+"domain": "numix.com",
+"co_source": "wikidata",
+"city": "Sharjah, United Arab Emirates"
+},
+{
+"email": "contact@amanatvaults.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:20:53",
+"name": "Amanat Vaults",
+"domain": "amanatvaults.com",
+"co_source": "wikidata",
+"city": "Sharjah, United Arab Emirates"
+},
+{
+"email": "info@in-business.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:21:11",
+"name": "InBusiness Advisory DMCC",
+"domain": "in-business.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "hello@evplus.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:21:14",
+"name": "EVPlus.ae",
+"domain": "evplus.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@aabdxb.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:21:16",
+"name": "Abdulrahman AlNuaimi Auditing of Accounts LLC",
+"domain": "aabdxb.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@setix.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:21:43",
+"name": "Setix",
+"domain": "setix.ai",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@neweralearning.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:21:45",
+"name": "New Era Learning",
+"domain": "neweralearning.org",
+"co_source": "wikidata",
+"city": "Sharjah, United Arab Emirates"
+},
+{
+"email": "junaidahmadkhan@edgeerpconsulting.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:21:53",
+"name": "EdgeERP Consulting",
+"domain": "edgeerpconsulting.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@thepaystubs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:21:54",
+"name": "ThePayStubs",
+"domain": "thepaystubs.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@teamrhino.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:21:55",
+"name": "Team Rhino Marketing Consultants FZE",
+"domain": "teamrhino.ae",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "careers@azdan.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:03",
+"name": "Azdan",
+"domain": "azdan.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@acme-one.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:03",
+"name": "ACME One",
+"domain": "acme-one.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "hasan.nasir@acme-one.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:03",
+"name": "ACME One",
+"domain": "acme-one.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@formenzo.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:08",
+"name": "Formenzo",
+"domain": "formenzo.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@fandomwire.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:14",
+"name": "FandomWire",
+"domain": "fandomwire.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "connect@lemonstone.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:22",
+"name": "Lemonstone AI",
+"domain": "lemonstone.ai",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@suitefleet.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:23",
+"name": "SuiteFleet",
+"domain": "suitefleet.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "hello@cbaestate.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:26",
+"name": "CBA Real Estate",
+"domain": "cbaestate.com",
+"co_source": "wikidata",
+"city": "Business Bay, United Arab Emirates"
+},
+{
+"email": "care@cbaestate.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:26",
+"name": "CBA Real Estate",
+"domain": "cbaestate.com",
+"co_source": "wikidata",
+"city": "Business Bay, United Arab Emirates"
+},
+{
+"email": "hello@dotnot.solutions",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:28",
+"name": "Dotnot",
+"domain": "dotnot.solutions",
+"co_source": "wikidata",
+"city": "Kochi, United Arab Emirates"
+},
+{
+"email": "info@visatop.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:37",
+"name": "VisaTop",
+"domain": "visatop.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "abenezer@inseat.co",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:44",
+"name": "INSEAT",
+"domain": "inseat.co",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "info@dubaistartbusiness.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:59",
+"name": "Start Business Services",
+"domain": "dubaistartbusiness.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "gareth@dubaistartbusiness.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:59",
+"name": "Start Business Services",
+"domain": "dubaistartbusiness.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@toptobottomsocial.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:22:59",
+"name": "Top To Bottom Social",
+"domain": "toptobottomsocial.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates, United Arab Emirates"
+},
+{
+"email": "sarvat@agents.sarvat.ai",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:23:03",
+"name": "Sarvat AI",
+"domain": "sarvat.ai",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@animatedtimes.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:23:05",
+"name": "Animated Times",
+"domain": "animatedtimes.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "careers@datahabibi.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:23:08",
+"name": "dataHabibi",
+"domain": "datahabibi.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@tycoonscreators.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:23:25",
+"name": "Tycoons Creators",
+"domain": "tycoonscreators.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@sarabeauty.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:23:29",
+"name": "Sara Beauty Home Spa",
+"domain": "sarabeauty.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "info@blockwill.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:23:33",
+"name": "BlockWill",
+"domain": "blockwill.io",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@tamga.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:23:34",
+"name": "Tamga",
+"domain": "tamga.com",
+"co_source": "wikidata",
+"city": "Sharjah, United Arab Emirates"
+},
+{
+"email": "info@auraaer.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:23:52",
+"name": "Auraaer",
+"domain": "auraaer.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@dofreeze.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:23:56",
+"name": "Dofreeze",
+"domain": "dofreeze.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@simplifylabs.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:24:06",
+"name": "SimplifyLabs",
+"domain": "simplifylabs.io",
+"co_source": "wikidata",
+"city": "Ras Al Khaimah, United Arab Emirates"
+},
+{
+"email": "chrisv@royalestays.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:25:49",
+"name": "Royale Stays - Property Management Dubai",
+"domain": "royalestays.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@lumitech.co",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T02:25:50",
+"name": "Lumitech",
+"domain": "lumitech.co",
+"co_source": "wikidata",
+"city": "Dubai Silicon Oasis, United Arab Emirates"
+},
+{
+"email": "partners@lumitech.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:25:50",
+"name": "Lumitech",
+"domain": "lumitech.co",
+"co_source": "wikidata",
+"city": "Dubai Silicon Oasis, United Arab Emirates"
+},
+{
+"email": "hr@iss-relocations.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T02:25:59",
+"name": "ISS Relocations",
+"domain": "iss-relocations.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "enquiry@iss-relocations.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:25:59",
+"name": "ISS Relocations",
+"domain": "iss-relocations.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@dmdc.ae",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T02:26:02",
+"name": "DMDC Group",
+"domain": "dmdc.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@dmdc.ae",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:26:02",
+"name": "DMDC Group",
+"domain": "dmdc.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "contact@sigmavc.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:26:25",
+"name": "Sigma Capital",
+"domain": "sigmavc.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "careers@sssports.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:26:49",
+"name": "Sun and Sand Sports",
+"domain": "sssports.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "hr@we-carbon.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T02:26:50",
+"name": "WeCarbon",
+"domain": "we-carbon.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@we-carbon.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:26:50",
+"name": "WeCarbon",
+"domain": "we-carbon.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@cledor.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:26:53",
+"name": "Cledor",
+"domain": "cledor.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@nexala.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:27:24",
+"name": "Nexala AI",
+"domain": "nexala.ai",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "info@uaepc.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:27:25",
+"name": "UAEPC Computers",
+"domain": "uaepc.com",
+"co_source": "wikidata",
+"city": "Sharjah, United Arab Emirates"
+},
+{
+"email": "info@decurity.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:27:27",
+"name": "Decurity",
+"domain": "decurity.io",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@securityquotient.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:27:30",
+"name": "Security Quotient",
+"domain": "securityquotient.io",
+"co_source": "wikidata",
+"city": "Singapore, United Arab Emirates"
+},
+{
+"email": "careers@statusgroup.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:27:32",
+"name": "Status GroupAE",
+"domain": "statusgroup.ae",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "info@maisonprivee.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:27:33",
+"name": "Maison Priv\u00e9e Arabia",
+"domain": "maisonprivee.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@globesoccer.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:27:37",
+"name": "Globe Soccer DWC LLC",
+"domain": "globesoccer.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "register@globesoccer.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:27:37",
+"name": "Globe Soccer DWC LLC",
+"domain": "globesoccer.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@atto.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:27:39",
+"name": "ATTO Group",
+"domain": "atto.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "hello@withfeeling.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:27:43",
+"name": "WithFeeling",
+"domain": "withfeeling.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "chris@withfeeling.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:27:43",
+"name": "WithFeeling",
+"domain": "withfeeling.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@agile-ft.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:27:44",
+"name": "Agile Financial Technologies",
+"domain": "agile-ft.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@yourtaxadvice.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:27:50",
+"name": "ITA Business Consultants",
+"domain": "yourtaxadvice.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@igniteaccess.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:27:53",
+"name": "ignite energy access",
+"domain": "igniteaccess.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "info@syncrow.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:28:17",
+"name": "Syncrow",
+"domain": "syncrow.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@propspace.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:28:30",
+"name": "PropSpace",
+"domain": "propspace.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "developer.success@playgama.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:28:34",
+"name": "Playgama",
+"domain": "playgama.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@khimjisrelocations.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:28:46",
+"name": "Khimji Ramdas Relocation Services",
+"domain": "khimjisrelocations.ae",
+"co_source": "wikidata",
+"city": "United Arab Emirates, United Arab Emirates"
+},
+{
+"email": "careers@mangoproxy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:29:03",
+"name": "MangoProxy",
+"domain": "mangoproxy.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "hello@wolker.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:29:11",
+"name": "WOLKER",
+"domain": "wolker.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@wolkis.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:29:13",
+"name": "WOLKIS",
+"domain": "wolkis.ai",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "contact@stratalink.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:29:14",
+"name": "StrataLink",
+"domain": "stratalink.org",
+"co_source": "wikidata",
+"city": "Bengaluru, United Arab Emirates"
+},
+{
+"email": "hello@luxelpac.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:29:16",
+"name": "Luxel Pac",
+"domain": "luxelpac.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@primeoasis.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:29:17",
+"name": "Prime Oasis",
+"domain": "primeoasis.ai",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@mtmessestand.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:29:24",
+"name": "MT Messe Stand",
+"domain": "mtmessestand.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "careers@gemwallet.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:29:25",
+"name": "Gem Wallet LLC",
+"domain": "gemwallet.com",
+"co_source": "wikidata",
+"city": "Sharjah, United Arab Emirates"
+},
+{
+"email": "people@crickslab.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T02:29:25",
+"name": "Crickslab",
+"domain": "crickslab.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "contact@d24group.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:29:27",
+"name": "D24 Fintech Group",
+"domain": "d24group.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "careers@bearhost.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:29:28",
+"name": "Bearhost",
+"domain": "bearhost.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "info@autozoneuae.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:29:29",
+"name": "AutoZone UAE - AutoZone Assembling LLC",
+"domain": "autozoneuae.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "hello@bluemintservices.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:29:55",
+"name": "BlueMint Services",
+"domain": "bluemintservices.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@dubaiprod.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:02",
+"name": "Dubai Prod",
+"domain": "dubaiprod.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@beyin.me",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:05",
+"name": "Beyin Digital Technology Limited",
+"domain": "beyin.me",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "hello@authority.coffee",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:05",
+"name": "Authority.Coffee",
+"domain": "authority.coffee",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@huntica.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:22",
+"name": "Huntica",
+"domain": "huntica.co",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@wykyk.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:30",
+"name": "Wykyk FZ-LLC",
+"domain": "wykyk.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@rhodiumfx.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:33",
+"name": "Rhodium FX",
+"domain": "rhodiumfx.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@mounts.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:36",
+"name": "Mounts.ae",
+"domain": "mounts.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@snoxfedc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:48",
+"name": "SNOXFEDC",
+"domain": "snoxfedc.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "info@obliqueconsult.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:49",
+"name": "Oblique Consult",
+"domain": "obliqueconsult.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "vault@itss.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:50",
+"name": "ITSS L.L.C-FZ",
+"domain": "itss.co",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "aog@gfa.aero",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:52",
+"name": "Golden Falcon Aviation",
+"domain": "gfa.aero",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "info@gfa.aero",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:52",
+"name": "Golden Falcon Aviation",
+"domain": "gfa.aero",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "info@titaniumescrow.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:55",
+"name": "Titanium Financial Ltd",
+"domain": "titaniumescrow.ae",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "info@gccdomestic.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:58",
+"name": "GCC Domestic",
+"domain": "gccdomestic.com",
+"co_source": "wikidata",
+"city": "Ajman, United Arab Emirates"
+},
+{
+"email": "ibrahim@gccdomestic.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:58",
+"name": "GCC Domestic",
+"domain": "gccdomestic.com",
+"co_source": "wikidata",
+"city": "Ajman, United Arab Emirates"
+},
+{
+"email": "careers@astewlot.et",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:30:58",
+"name": "Astewlot",
+"domain": "astewlot.et",
+"co_source": "wikidata",
+"city": "Addis Ababa, United Arab Emirates"
+},
+{
+"email": "broadcast@oasisstudio.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:31:11",
+"name": "Oasis Studio",
+"domain": "oasisstudio.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "jobs@crafixx.ae",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T02:31:14",
+"name": "Crafixx",
+"domain": "crafixx.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@crafixx.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:31:14",
+"name": "Crafixx",
+"domain": "crafixx.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "hello@sagerank.io",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:31:51",
+"name": "SageRank Software Solutions FZ-LLC",
+"domain": "sagerank.io",
+"co_source": "wikidata",
+"city": "Ras al-Khaimah, United Arab Emirates"
+},
+{
+"email": "veer@sagerank.io",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:31:51",
+"name": "SageRank Software Solutions FZ-LLC",
+"domain": "sagerank.io",
+"co_source": "wikidata",
+"city": "Ras al-Khaimah, United Arab Emirates"
+},
+{
+"email": "info@primealley.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:01",
+"name": "Prime Alley Technology",
+"domain": "primealley.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "talk2me@www.pangaeax.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:04",
+"name": "PangaeaX",
+"domain": "pangaeax.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@phoenix-pack.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:10",
+"name": "Phoenix Dison Tec",
+"domain": "phoenix-pack.com",
+"co_source": "wikidata",
+"city": "Emirate of Sharjah, United Arab Emirates"
+},
+{
+"email": "hello@wearekairos.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:12",
+"name": "We Are Kairos",
+"domain": "wearekairos.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "gert@wearekairos.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:12",
+"name": "We Are Kairos",
+"domain": "wearekairos.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@gryffincapitalist.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:34",
+"name": "Gryffin Capitalist",
+"domain": "gryffincapitalist.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "setupnow@gryffincapitalist.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:34",
+"name": "Gryffin Capitalist",
+"domain": "gryffincapitalist.com",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "careers@tomsher.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:44",
+"name": "Tomsher Technologies",
+"domain": "tomsher.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@tomsher.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:44",
+"name": "Tomsher Technologies",
+"domain": "tomsher.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@ggbm.ae",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:44",
+"name": "Green Guard Contracting L.L.C",
+"domain": "ggbm.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "accounts@mansionedition.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:49",
+"name": "Mansion Edition",
+"domain": "mansionedition.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "private@mansionedition.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:49",
+"name": "Mansion Edition",
+"domain": "mansionedition.ae",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@estatereels.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:50",
+"name": "EstateReels",
+"domain": "estatereels.ae",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "info@neovision-wealth.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:51",
+"name": "Neovision Wealth Management",
+"domain": "neovision-wealth.com",
+"co_source": "wikidata",
+"city": "Abu Dhabi, United Arab Emirates"
+},
+{
+"email": "info@hkzinterior.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:53",
+"name": "HKZ Interior Decoration LLC",
+"domain": "hkzinterior.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@loopmobile.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:55",
+"name": "Loop Mobile FZCO",
+"domain": "loopmobile.io",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@nqshmedia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:56",
+"name": "Naqsh Media",
+"domain": "nqshmedia.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@mustadeem.ae",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:32:59",
+"name": "Mustadeem",
+"domain": "mustadeem.ae",
+"co_source": "wikidata",
+"city": "United Arab Emirates"
+},
+{
+"email": "info@hitek.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:33:00",
+"name": "HITEK AI",
+"domain": "hitek.ai",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "assist@adengage.digital",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:33:02",
+"name": "AdEngage",
+"domain": "adengage.digital",
+"co_source": "wikidata",
+"city": "Mumbai, United Arab Emirates"
+},
+{
+"email": "info@singapore-bella-entertainment.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:33:10",
+"name": "Bella Entertainment",
+"domain": "singapore-bella-entertainment.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "info@bella-entertainment.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-17T02:33:13",
+"name": "Bella Entertainment",
+"domain": "bella-entertainment.com",
+"co_source": "wikidata",
+"city": "Dubai, United Arab Emirates"
+},
+{
+"email": "careers@galadariequip.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-17T02:33:13",
+"name": "Galadari Equipment Solutions",
+"domain": "galadariequip.com",
+"co_source": "wikidata",
+"city": "Emirate of Dubai, United Arab Emirates"
 }
 ]
 }
