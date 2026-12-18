@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-18T13:15:30",
+"updated": "2026-12-18T13:30:36",
 "stats": {
-"companies": 33392,
-"waiting_to_search": 0,
+"companies": 33407,
+"waiting_to_search": 1,
 "no_email": 3035,
-"with_email": 30220
+"with_email": 30234
 },
 "contacts": [
 {
@@ -343486,6 +343486,146 @@
 "domain": "casehelp.com",
 "co_source": "yc",
 "city": "New York City, NY, USA"
+},
+{
+"email": "careers@pathrobotics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T13:18:55",
+"name": "Path Robotics",
+"domain": "pathrobotics.com",
+"co_source": "ats:greenhouse",
+"city": "Columbus, Ohio"
+},
+{
+"email": "careers@12twenty.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T13:19:10",
+"name": "12twenty",
+"domain": "12twenty.com",
+"co_source": "ats:greenhouse",
+"city": "Remote"
+},
+{
+"email": "hiring@later.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-18T13:19:24",
+"name": "Later",
+"domain": "later.com",
+"co_source": "ats:greenhouse",
+"city": "Boston, Massachusetts, United States"
+},
+{
+"email": "careers@steercrm.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T13:20:47",
+"name": "Steer",
+"domain": "steercrm.com",
+"co_source": "ats:greenhouse",
+"city": "United States (Remote)"
+},
+{
+"email": "careers@acilearning.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T13:20:52",
+"name": "ACI Learning",
+"domain": "acilearning.com",
+"co_source": "ats:greenhouse",
+"city": "Remote"
+},
+{
+"email": "careers@versaterm.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T13:20:57",
+"name": "Versaterm",
+"domain": "versaterm.com",
+"co_source": "ats:greenhouse",
+"city": "Canada (Remote)"
+},
+{
+"email": "careers@nasdaq.app",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T13:21:01",
+"name": "Nasdaq",
+"domain": "nasdaq.app",
+"co_source": "ats:greenhouse",
+"city": "Toronto"
+},
+{
+"email": "careers@pacvue.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T13:21:10",
+"name": "Pacvue",
+"domain": "pacvue.com",
+"co_source": "ats:greenhouse",
+"city": "US Remote "
+},
+{
+"email": "careers@handshake.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T13:28:44",
+"name": "Handshake",
+"domain": "handshake.com",
+"co_source": "ats:ashby",
+"city": "San Francisco, CA"
+},
+{
+"email": "careers@horizon3.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T13:29:46",
+"name": "Horizon3Ai",
+"domain": "horizon3.ai",
+"co_source": "ats:ashby",
+"city": "US, Remote"
+},
+{
+"email": "careers@cyberhaven.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T13:30:24",
+"name": "Cyberhaven",
+"domain": "cyberhaven.com",
+"co_source": "ats:ashby",
+"city": "India Remote"
+},
+{
+"email": "hello@tenex.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-18T13:30:27",
+"name": "Tenex",
+"domain": "tenex.io",
+"co_source": "ats:ashby",
+"city": "Remote, USA"
+},
+{
+"email": "careers@terac.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T13:30:27",
+"name": "Terac",
+"domain": "terac.com",
+"co_source": "ats:ashby",
+"city": "San Francisco"
+},
+{
+"email": "careers@adaptivesecurity.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T13:30:31",
+"name": "Adaptivesecurity",
+"domain": "adaptivesecurity.com",
+"co_source": "ats:ashby",
+"city": "NYC"
 }
 ]
 }
