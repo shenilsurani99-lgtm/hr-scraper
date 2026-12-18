@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-18T06:04:27",
+"updated": "2026-12-18T06:18:48",
 "stats": {
 "companies": 33375,
-"waiting_to_search": 3,
+"waiting_to_search": 0,
 "no_email": 3034,
-"with_email": 30201
+"with_email": 30204
 },
 "contacts": [
 {
@@ -343286,6 +343286,36 @@
 "domain": "mybtlr.com",
 "co_source": "himalayas",
 "city": "United States"
+},
+{
+"email": "careers@saksoff5th.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T06:06:06",
+"name": "Saks OFF 5TH",
+"domain": "saksoff5th.com",
+"co_source": "himalayas",
+"city": "India"
+},
+{
+"email": "careers@aviary.dev",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T06:06:14",
+"name": "Aviary",
+"domain": "aviary.dev",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@integrate.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T06:06:18",
+"name": "Integrate",
+"domain": "integrate.com",
+"co_source": "himalayas",
+"city": "India"
 }
 ]
 }
