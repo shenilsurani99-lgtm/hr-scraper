@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-18T13:30:36",
+"updated": "2026-12-18T13:45:00",
 "stats": {
 "companies": 33407,
-"waiting_to_search": 1,
+"waiting_to_search": 0,
 "no_email": 3035,
-"with_email": 30234
+"with_email": 30235
 },
 "contacts": [
 {
@@ -343626,6 +343626,16 @@
 "domain": "adaptivesecurity.com",
 "co_source": "ats:ashby",
 "city": "NYC"
+},
+{
+"email": "careers@defysecurity.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T13:32:44",
+"name": "Defy Security",
+"domain": "defysecurity.com",
+"co_source": "ats:ashby",
+"city": "United States"
 }
 ]
 }
