@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-18T09:54:15",
+"updated": "2026-12-18T10:08:39",
 "stats": {
-"companies": 33387,
-"waiting_to_search": 12,
-"no_email": 3034,
-"with_email": 30204
+"companies": 33392,
+"waiting_to_search": 0,
+"no_email": 3035,
+"with_email": 30220
 },
 "contacts": [
 {
@@ -343316,6 +343316,176 @@
 "domain": "integrate.com",
 "co_source": "himalayas",
 "city": "India"
+},
+{
+"email": "jobs@quaise.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-18T09:54:21",
+"name": "Quaise",
+"domain": "quaise.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "ir@meridian-holdings.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-18T09:55:03",
+"name": "Meridian Holdings Inc.",
+"domain": "meridian-holdings.com",
+"co_source": "wikidata",
+"city": "Las Vegas, United States"
+},
+{
+"email": "info@circadian.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-18T09:55:10",
+"name": "CIRCADIAN",
+"domain": "circadian.com",
+"co_source": "wikidata",
+"city": "Stoneham, United States"
+},
+{
+"email": "sgoodwin@circadian.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-18T09:55:10",
+"name": "CIRCADIAN",
+"domain": "circadian.com",
+"co_source": "wikidata",
+"city": "Stoneham, United States"
+},
+{
+"email": "consulting@unionkitchen.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-18T09:55:59",
+"name": "Union Kitchen",
+"domain": "unionkitchen.com",
+"co_source": "wikidata",
+"city": "Washington, D.C., United States"
+},
+{
+"email": "info@z-beam.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-18T09:55:59",
+"name": "Z-Beam Laser Cleaning",
+"domain": "z-beam.com",
+"co_source": "wikidata",
+"city": "Belmont, United States"
+},
+{
+"email": "careers@tinyfish.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T09:56:01",
+"name": "TinyFish",
+"domain": "tinyfish.ai",
+"co_source": "wikidata",
+"city": "Palo Alto, United States"
+},
+{
+"email": "careers@dailypay.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T09:56:02",
+"name": "DailyPay",
+"domain": "dailypay.com",
+"co_source": "wikidata",
+"city": "New York City, United States"
+},
+{
+"email": "careers@essayservice.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T09:56:02",
+"name": "EssayService",
+"domain": "essayservice.com",
+"co_source": "wikidata",
+"city": "United States"
+},
+{
+"email": "careers@uniphore.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T09:56:05",
+"name": "Uniphore",
+"domain": "uniphore.com",
+"co_source": "wikidata",
+"city": "Palo Alto, United States"
+},
+{
+"email": "careers@madisonchannel.us",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T09:56:10",
+"name": "Madison Channel",
+"domain": "madisonchannel.us",
+"co_source": "wikidata",
+"city": "Los Angeles, United States"
+},
+{
+"email": "info@vivosense.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-18T09:56:31",
+"name": "VivoSense",
+"domain": "vivosense.com",
+"co_source": "wikidata",
+"city": "San Diego, United States"
+},
+{
+"email": "hello@truewind.ai",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-18T10:04:51",
+"name": "Truewind",
+"domain": "truewind.ai",
+"co_source": "yc",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "contact@flowmingo.ai",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-18T10:05:00",
+"name": "Flowmingo",
+"domain": "flowmingo.ai",
+"co_source": "yc",
+"city": "Singapore, Singapore; Ho Chi Minh City, Vietnam"
+},
+{
+"email": "hello@getconduit.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-18T10:05:45",
+"name": "Conduit",
+"domain": "getconduit.ai",
+"co_source": "yc",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "careers@aseon.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T10:05:48",
+"name": "Aseon Labs",
+"domain": "aseon.com",
+"co_source": "yc",
+"city": "San Francisco, CA, USA"
+},
+{
+"email": "careers@casehelp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-18T10:05:54",
+"name": "Wayco",
+"domain": "casehelp.com",
+"co_source": "yc",
+"city": "New York City, NY, USA"
 }
 ]
 }
