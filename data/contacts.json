@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T15:32:17",
+"updated": "2026-12-19T15:46:40",
 "stats": {
-"companies": 37535,
-"waiting_to_search": 30,
-"no_email": 3357,
-"with_email": 33995
+"companies": 37556,
+"waiting_to_search": 0,
+"no_email": 3358,
+"with_email": 34045
 },
 "contacts": [
 {
@@ -387316,6 +387316,596 @@
 "domain": "circus-group.com",
 "co_source": "wikidata",
 "city": "Munich, Germany"
+},
+{
+"email": "talent@genesisenergy.co.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T15:32:53",
+"name": "Genesis Energy Limited",
+"domain": "genesisenergy.co.nz",
+"co_source": "wikidata",
+"city": "Auckland City, New Zealand"
+},
+{
+"email": "careers@meridianenergy.co.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T15:32:57",
+"name": "Meridian Energy",
+"domain": "meridianenergy.co.nz",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "hello@meridianenergy.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:32:57",
+"name": "Meridian Energy",
+"domain": "meridianenergy.co.nz",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "careers@manawaenergy.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:33:57",
+"name": "Manawa Energy",
+"domain": "manawaenergy.co.nz",
+"co_source": "wikidata",
+"city": "Tauranga, New Zealand"
+},
+{
+"email": "careers@contactenergy.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:33:59",
+"name": "Contact Energy",
+"domain": "contactenergy.co.nz",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "alperen.akdogan@marleyspoon.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:00",
+"name": "Marley Spoon Inc.",
+"domain": "marleyspoon.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "partnerships@marleyspoon.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:00",
+"name": "Marley Spoon Inc.",
+"domain": "marleyspoon.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@airnewzealand.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:02",
+"name": "Air New Zealand",
+"domain": "airnewzealand.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "vibclub@burgerfuel.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:02",
+"name": "BurgerFuel",
+"domain": "burgerfuel.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@skycity.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:03",
+"name": "Skycity Entertainment Group",
+"domain": "skycity.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@spark.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:03",
+"name": "Spark New Zealand",
+"domain": "spark.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@chorus.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:05",
+"name": "Chorus Limited",
+"domain": "chorus.co.nz",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "careers@compleo-charging.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:07",
+"name": "Compleo Charging Technologies GmbH",
+"domain": "compleo-charging.com",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "careers@briscoegroup.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:10",
+"name": "Briscoe Group",
+"domain": "briscoegroup.co.nz",
+"co_source": "wikidata",
+"city": "Morningside, New Zealand"
+},
+{
+"email": "careers@fletcherbuilding.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:12",
+"name": "Fletcher Building",
+"domain": "fletcherbuilding.co.nz",
+"co_source": "wikidata",
+"city": "Auckland City, New Zealand"
+},
+{
+"email": "pedusacareers@pacificedgedx.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:14",
+"name": "Pacific Edge Limited",
+"domain": "pacificedgedx.com",
+"co_source": "wikidata",
+"city": "Dunedin, New Zealand"
+},
+{
+"email": "careers@heartland.co.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:16",
+"name": "HEARTLAND GROUP HOLDINGS LIMITED",
+"domain": "heartland.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "info@heartland.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:16",
+"name": "HEARTLAND GROUP HOLDINGS LIMITED",
+"domain": "heartland.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "international.service@tui-blue.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:17",
+"name": "TUI Blue",
+"domain": "tui-blue.com",
+"co_source": "wikidata",
+"city": "Hanover, Germany"
+},
+{
+"email": "careers@thewarehousegroup.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:27",
+"name": "The Warehouse Group",
+"domain": "thewarehousegroup.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@rymanhealthcare.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:30",
+"name": "Ryman Healthcare",
+"domain": "rymanhealthcare.co.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "info@thlonline.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:37",
+"name": "Tourism Holdings Limited",
+"domain": "thlonline.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "investor.relations@thlonline.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:37",
+"name": "Tourism Holdings Limited",
+"domain": "thlonline.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@fphcare.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:34:44",
+"name": "Fisher & Paykel Healthcare",
+"domain": "fphcare.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@neurenpharma.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:35:10",
+"name": "Neuren Pharmaceuticals (New Zealand)",
+"domain": "neurenpharma.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@strideproperty.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:35:12",
+"name": "Stride Property",
+"domain": "strideproperty.co.nz",
+"co_source": "wikidata",
+"city": "Auckland Central, New Zealand"
+},
+{
+"email": "careers@lctglobal.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:35:14",
+"name": "Living Cell Technologies",
+"domain": "lctglobal.com",
+"co_source": "wikidata",
+"city": "Manukau City, New Zealand"
+},
+{
+"email": "careers@vector.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:35:39",
+"name": "Vector Limited",
+"domain": "vector.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@z.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:35:44",
+"name": "Z Energy",
+"domain": "z.co.nz",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "careers@xero.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:35:48",
+"name": "Xero Limited",
+"domain": "xero.com",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "customer.service@aftpharm.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:35:48",
+"name": "AFT Pharmaceuticals (New Zealand)",
+"domain": "aftpharm.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@blackpearl.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:35:51",
+"name": "Blackpearl Group",
+"domain": "blackpearl.com",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "careers@myfoodbag.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:35:51",
+"name": "My Food Bag",
+"domain": "myfoodbag.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@vistagroup.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:35:52",
+"name": "Vista Entertainment Solutions",
+"domain": "vistagroup.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@panthm.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T15:42:22",
+"name": "PANTHM AI Labs",
+"domain": "panthm.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "info@panthm.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:42:22",
+"name": "PANTHM AI Labs",
+"domain": "panthm.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@cognityhire.in",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T15:42:22",
+"name": "CognityHire",
+"domain": "cognityhire.in",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "info@cognityhire.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:42:22",
+"name": "CognityHire",
+"domain": "cognityhire.in",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "%20ask.careers@ltm.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T15:42:23",
+"name": "LTM Limited",
+"domain": "ltm.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "hello@blankline.org",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T15:42:41",
+"name": "Blankline",
+"domain": "blankline.org",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "research@blankline.org",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T15:42:41",
+"name": "Blankline",
+"domain": "blankline.org",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "nishanth@for10cloud.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T15:42:56",
+"name": "For10 Technology Private Limited",
+"domain": "for10cloud.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "official@for10cloud.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:42:56",
+"name": "For10 Technology Private Limited",
+"domain": "for10cloud.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@ekfrazo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:43:14",
+"name": "Ekfrazo Technologies",
+"domain": "ekfrazo.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@covechat.app",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:43:44",
+"name": "Hestarion Technologies Private Limited",
+"domain": "covechat.app",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "contact@enmero.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:43:47",
+"name": "Enmero",
+"domain": "enmero.in",
+"co_source": "wikidata",
+"city": "India, India"
+},
+{
+"email": "info@novaxai.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:43:48",
+"name": "NovaX AI",
+"domain": "novaxai.in",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "contact@crassinfotech.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:43:49",
+"name": "CRASS Infotech",
+"domain": "crassinfotech.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "info@ithinklogistics.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:43:50",
+"name": "iThink Logistics",
+"domain": "ithinklogistics.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "admin@mytravaly.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:43:54",
+"name": "MyTravaly",
+"domain": "mytravaly.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "care@mytravaly.com.bd",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:43:56",
+"name": "MyTravaly",
+"domain": "mytravaly.com.bd",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@fastthemes.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:43:56",
+"name": "Fast Themes",
+"domain": "fastthemes.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "contact@zifyglobo.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:44:00",
+"name": "Zify Globo Private Limited",
+"domain": "zifyglobo.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@mytravaly.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:44:00",
+"name": "MyTravaly",
+"domain": "mytravaly.in",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@evatril.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:44:12",
+"name": "Evatril",
+"domain": "evatril.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "hello@skywebtech.net",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:44:13",
+"name": "SkyWebTech",
+"domain": "skywebtech.net",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@tantrshell.online",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T15:44:19",
+"name": "TantrShell",
+"domain": "tantrshell.online",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "official@zorqelisai.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:44:25",
+"name": "ZorQelis AI",
+"domain": "zorqelisai.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "hello@zorqelisai.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T15:44:25",
+"name": "ZorQelis AI",
+"domain": "zorqelisai.com",
+"co_source": "wikidata",
+"city": "India"
 }
 ]
 }
