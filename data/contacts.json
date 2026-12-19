@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T12:48:38",
+"updated": "2026-12-19T13:03:28",
 "stats": {
-"companies": 36658,
+"companies": 36680,
 "waiting_to_search": 0,
-"no_email": 3272,
-"with_email": 33233
+"no_email": 3274,
+"with_email": 33253
 },
 "contacts": [
 {
@@ -378226,6 +378226,256 @@
 "domain": "endless.co.nz",
 "co_source": "wikidata",
 "city": "Auckland, New Zealand"
+},
+{
+"email": "gmuend@nubert.de",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T13:01:10",
+"name": "Nubert",
+"domain": "nubert.de",
+"co_source": "wikidata",
+"city": "Schw\u00e4bisch Gm\u00fcnd, Germany"
+},
+{
+"email": "duisburg@nubert.de",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T13:01:10",
+"name": "Nubert",
+"domain": "nubert.de",
+"co_source": "wikidata",
+"city": "Schw\u00e4bisch Gm\u00fcnd, Germany"
+},
+{
+"email": "careers@lamudi.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:01:24",
+"name": "Lamudi",
+"domain": "lamudi.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@wonder.me",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:01:25",
+"name": "Wonder",
+"domain": "wonder.me",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "careers@companisto.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:01:25",
+"name": "Companisto",
+"domain": "companisto.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@carmudi.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:01:48",
+"name": "Carmudi",
+"domain": "carmudi.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@xtremeair.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:01:53",
+"name": "XtremeAir",
+"domain": "xtremeair.com",
+"co_source": "wikidata",
+"city": "Magdeburg-Cochstedt Airport, Germany"
+},
+{
+"email": "careers@mydealz.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:01",
+"name": "Mydealz.de",
+"domain": "mydealz.de",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@blacklane.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:06",
+"name": "Blacklane",
+"domain": "blacklane.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "r.douw@emfactory.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:08",
+"name": "Emotion Media Factory",
+"domain": "emfactory.de",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "h.doerner@emfactory.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:08",
+"name": "Emotion Media Factory",
+"domain": "emfactory.de",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "careers@mikrokopter.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:09",
+"name": "MikroKopter",
+"domain": "mikrokopter.de",
+"co_source": "wikidata",
+"city": "Moormerland, Germany"
+},
+{
+"email": "careers@hohner.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:09",
+"name": "Hohner",
+"domain": "hohner.de",
+"co_source": "wikidata",
+"city": "Trossingen, Germany"
+},
+{
+"email": "customerservice.us@cx.birkenstock.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:11",
+"name": "Birkenstock",
+"domain": "birkenstock.com",
+"co_source": "wikidata",
+"city": "Neustadt (Wied), Germany"
+},
+{
+"email": "info@syndikat.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:14",
+"name": "Mietsh\u00e4user Syndikat",
+"domain": "syndikat.org",
+"co_source": "wikidata",
+"city": "Freiburg im Breisgau, Germany"
+},
+{
+"email": "aginternational@syndikat.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:14",
+"name": "Mietsh\u00e4user Syndikat",
+"domain": "syndikat.org",
+"co_source": "wikidata",
+"city": "Freiburg im Breisgau, Germany"
+},
+{
+"email": "careers@globus.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:14",
+"name": "Globus",
+"domain": "globus.de",
+"co_source": "wikidata",
+"city": "Sankt Wendel, Germany"
+},
+{
+"email": "careers@vaarhaft.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:25",
+"name": "Vaarhaft",
+"domain": "vaarhaft.com",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "communications@haymarket.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:26",
+"name": "Haymarket Media Group",
+"domain": "haymarket.com",
+"co_source": "wikidata",
+"city": "Brunswick, Germany"
+},
+{
+"email": "info@haymarket.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:26",
+"name": "Haymarket Media Group",
+"domain": "haymarket.com",
+"co_source": "wikidata",
+"city": "Brunswick, Germany"
+},
+{
+"email": "careers@workidentity.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:27",
+"name": "workidentity GmbH",
+"domain": "workidentity.de",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "info@greenbone.net",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:53",
+"name": "Greenbone AG",
+"domain": "greenbone.net",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "channel@greenbone.net",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:53",
+"name": "Greenbone AG",
+"domain": "greenbone.net",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "rgerhards@adiscon.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:57",
+"name": "Adiscon GmbH",
+"domain": "adiscon.com",
+"co_source": "wikidata",
+"city": "Gro\u00dfrinderfeld, Germany"
+},
+{
+"email": "careers@helm-nagel.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:02:58",
+"name": "Helm & Nagel GmbH",
+"domain": "helm-nagel.com",
+"co_source": "wikidata",
+"city": "A\u00dflar, Germany"
 }
 ]
 }
