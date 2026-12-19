@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T18:12:58",
+"updated": "2026-12-19T18:27:24",
 "stats": {
-"companies": 38077,
-"waiting_to_search": 66,
-"no_email": 3385,
-"with_email": 34473
+"companies": 38101,
+"waiting_to_search": 0,
+"no_email": 3388,
+"with_email": 34560
 },
 "contacts": [
 {
@@ -392796,6 +392796,946 @@
 "domain": "loyjoy.com",
 "co_source": "wikidata",
 "city": "M\u00fcnster, Germany"
+},
+{
+"email": "kontakt@smartragents.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:37",
+"name": "SMarTrAgents",
+"domain": "smartragents.ai",
+"co_source": "wikidata",
+"city": "Binswangen, Germany"
+},
+{
+"email": "careers@guardingpearsoftware.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:39",
+"name": "GuardingPearSoftware",
+"domain": "guardingpearsoftware.com",
+"co_source": "wikidata",
+"city": "M\u00fcnster, Germany"
+},
+{
+"email": "contact@scraiber.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:39",
+"name": "Scraiber",
+"domain": "scraiber.com",
+"co_source": "wikidata",
+"city": "Minden, Germany"
+},
+{
+"email": "careers@matrixone.health",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:40",
+"name": "Matrix One",
+"domain": "matrixone.health",
+"co_source": "wikidata",
+"city": "Kehl, Germany"
+},
+{
+"email": "hello@skillsail.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:40",
+"name": "Skillsail",
+"domain": "skillsail.com",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "careers@adanos.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:42",
+"name": "Adanos Software GmbH",
+"domain": "adanos.org",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "hi@octolens.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:42",
+"name": "Octolens",
+"domain": "octolens.com",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "info@dynvon.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:45",
+"name": "dynvon",
+"domain": "dynvon.com",
+"co_source": "wikidata",
+"city": "Nuremberg, Germany"
+},
+{
+"email": "abethke@dynvon.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:45",
+"name": "dynvon",
+"domain": "dynvon.com",
+"co_source": "wikidata",
+"city": "Nuremberg, Germany"
+},
+{
+"email": "careers@plentyone.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:45",
+"name": "PlentyONE",
+"domain": "plentyone.com",
+"co_source": "wikidata",
+"city": "Kassel, Germany"
+},
+{
+"email": "careers@hypatos.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:46",
+"name": "Hypatos",
+"domain": "hypatos.ai",
+"co_source": "wikidata",
+"city": "Potsdam, Germany"
+},
+{
+"email": "service@cloudginny.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:47",
+"name": "Cloudginny",
+"domain": "cloudginny.com",
+"co_source": "wikidata",
+"city": "Hallbergmoos, Germany"
+},
+{
+"email": "careers@synetra.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:47",
+"name": "synetra GmbH",
+"domain": "synetra.de",
+"co_source": "wikidata",
+"city": "Bremen, Germany"
+},
+{
+"email": "info@nexoria-systems.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:50",
+"name": "Nexoria Systems",
+"domain": "nexoria-systems.de",
+"co_source": "wikidata",
+"city": "Kelkheim, Germany"
+},
+{
+"email": "hi@cinify.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:51",
+"name": "cinify",
+"domain": "cinify.io",
+"co_source": "wikidata",
+"city": "Gelsenkirchen, Germany"
+},
+{
+"email": "service@beautinda.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:53",
+"name": "Beautinda",
+"domain": "beautinda.de",
+"co_source": "wikidata",
+"city": "Essen, Germany"
+},
+{
+"email": "contact@terminz.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:14:58",
+"name": "Bornwerk UG",
+"domain": "terminz.com",
+"co_source": "wikidata",
+"city": "Dortmund, Germany"
+},
+{
+"email": "info@godemi.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T18:15:18",
+"name": "demi Technologies",
+"domain": "godemi.com",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "hallo@nidai.eu",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T18:15:20",
+"name": "Nidai",
+"domain": "nidai.eu",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "mohamed.shafey@nidai.eu",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:15:20",
+"name": "Nidai",
+"domain": "nidai.eu",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "j.busch@adtribute.io",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T18:15:24",
+"name": "adtribute",
+"domain": "adtribute.io",
+"co_source": "wikidata",
+"city": "Germering, Germany"
+},
+{
+"email": "office@adtribute.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:15:24",
+"name": "adtribute",
+"domain": "adtribute.io",
+"co_source": "wikidata",
+"city": "Germering, Germany"
+},
+{
+"email": "info@anytax.io",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T18:15:24",
+"name": "AnyTax",
+"domain": "anytax.io",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "contact@quavon.de",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:07",
+"name": "Quavon UG",
+"domain": "quavon.de",
+"co_source": "wikidata",
+"city": "Rosenheim, Germany"
+},
+{
+"email": "mail@quavon.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:07",
+"name": "Quavon UG",
+"domain": "quavon.de",
+"co_source": "wikidata",
+"city": "Rosenheim, Germany"
+},
+{
+"email": "hallo@ordio.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:08",
+"name": "Ordio",
+"domain": "ordio.com",
+"co_source": "wikidata",
+"city": "Cologne, Germany"
+},
+{
+"email": "careers@mind-stack.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:09",
+"name": "MindStack GmbH",
+"domain": "mind-stack.com",
+"co_source": "wikidata",
+"city": "Gr\u00e4felfing, Germany"
+},
+{
+"email": "kontakt@rm-impact.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:17",
+"name": "RM Impact",
+"domain": "rm-impact.ai",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "info@smart-medication.eu",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:21",
+"name": "smart medication eHealth Solutions GmbH",
+"domain": "smart-medication.eu",
+"co_source": "wikidata",
+"city": "Frankfurt, Germany"
+},
+{
+"email": "kontakt@explo-gmbh.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:22",
+"name": "Explo GmbH",
+"domain": "explo-gmbh.de",
+"co_source": "wikidata",
+"city": "Kiel, Germany"
+},
+{
+"email": "helge@maptoolkit.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:24",
+"name": "Maptoolkit",
+"domain": "maptoolkit.com",
+"co_source": "wikidata",
+"city": "Constance, Germany"
+},
+{
+"email": "peter@maptoolkit.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:24",
+"name": "Maptoolkit",
+"domain": "maptoolkit.com",
+"co_source": "wikidata",
+"city": "Constance, Germany"
+},
+{
+"email": "careers@laddro.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:26",
+"name": "Laddro",
+"domain": "laddro.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "info@apatex.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:28",
+"name": "Apatex GbR",
+"domain": "apatex.de",
+"co_source": "wikidata",
+"city": "Freiberg, Germany"
+},
+{
+"email": "info@code-fabrik.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:31",
+"name": "CodeFabrik GmbH",
+"domain": "code-fabrik.com",
+"co_source": "wikidata",
+"city": "Osnabr\u00fcck, Germany"
+},
+{
+"email": "info@legacymind.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:33",
+"name": "LegacyMind GmbH",
+"domain": "legacymind.de",
+"co_source": "wikidata",
+"city": "Ingolstadt, Germany"
+},
+{
+"email": "careers@omq.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:35",
+"name": "OMQ",
+"domain": "omq.ai",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@movo.media",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:40",
+"name": "movo media GmbH",
+"domain": "movo.media",
+"co_source": "wikidata",
+"city": "Bonn, Germany"
+},
+{
+"email": "career@foodforecast.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:41",
+"name": "foodforecast",
+"domain": "foodforecast.com",
+"co_source": "wikidata",
+"city": "Cologne, Germany"
+},
+{
+"email": "info@solutions-apps.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:16:43",
+"name": "Solutions-Apps DG GmbH",
+"domain": "solutions-apps.com",
+"co_source": "wikidata",
+"city": "Herford, Germany"
+},
+{
+"email": "anfrage@artschwager-kohl.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:17:02",
+"name": "Artschwager + Kohl Software GmbH",
+"domain": "artschwager-kohl.de",
+"co_source": "wikidata",
+"city": "Herzogenaurach, Germany"
+},
+{
+"email": "careers@webmetic.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:17:03",
+"name": "Webmetic",
+"domain": "webmetic.de",
+"co_source": "wikidata",
+"city": "Oberhaching, Germany"
+},
+{
+"email": "career@fedeva.ai",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T18:17:14",
+"name": "Fedeva",
+"domain": "fedeva.ai",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "hello@fedeva.ai",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T18:17:14",
+"name": "Fedeva",
+"domain": "fedeva.ai",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "contact@watch.diy",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T18:17:22",
+"name": "watch.diy",
+"domain": "watch.diy",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@geovision.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:17:46",
+"name": "GEOVISION GmbH & Co. KG",
+"domain": "geovision.de",
+"co_source": "wikidata",
+"city": "Pfaffenhofen an der Glonn, Germany"
+},
+{
+"email": "hello@newlifedigital.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:17:51",
+"name": "New Life Digital",
+"domain": "newlifedigital.de",
+"co_source": "wikidata",
+"city": "Mannheim, Germany"
+},
+{
+"email": "hello@cambrion.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:17:51",
+"name": "Cambrion",
+"domain": "cambrion.ai",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "careers@securo-net.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:17:52",
+"name": "Securo Net",
+"domain": "securo-net.com",
+"co_source": "wikidata",
+"city": "Paderborn, Germany"
+},
+{
+"email": "info@makandra.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:18:03",
+"name": "makandra",
+"domain": "makandra.de",
+"co_source": "wikidata",
+"city": "Augsburg, Germany"
+},
+{
+"email": "team@3d-tool.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:18:09",
+"name": "3D-Tool GmbH & Co. KG",
+"domain": "3d-tool.de",
+"co_source": "wikidata",
+"city": "Weinheim, Germany"
+},
+{
+"email": "careers@myneva.eu",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:18:09",
+"name": "myneva",
+"domain": "myneva.eu",
+"co_source": "wikidata",
+"city": "Essen, Germany"
+},
+{
+"email": "careers@3d-tool.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:18:12",
+"name": "3D-Tool GmbH & Co. KG",
+"domain": "3d-tool.com",
+"co_source": "wikidata",
+"city": "Weinheim, Germany"
+},
+{
+"email": "hello@infranest.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:18:18",
+"name": "InfraNest",
+"domain": "infranest.io",
+"co_source": "wikidata",
+"city": "Cologne, Germany"
+},
+{
+"email": "careers@vendtrix.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:18:18",
+"name": "Faltrix-Solutions GmbH",
+"domain": "vendtrix.de",
+"co_source": "wikidata",
+"city": "Oederan, Germany"
+},
+{
+"email": "frank@kreuzberg-audio.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:18:19",
+"name": "Kreuzberg Audio",
+"domain": "kreuzberg-audio.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@nyba.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:18:24",
+"name": "NYBA",
+"domain": "nyba.ai",
+"co_source": "wikidata",
+"city": "Frankfurt, Germany"
+},
+{
+"email": "info@jedox.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:18:31",
+"name": "Jedox GmbH",
+"domain": "jedox.com",
+"co_source": "wikidata",
+"city": "Freiburg im Breisgau, Germany"
+},
+{
+"email": "jobs@scale.eu",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T18:18:40",
+"name": "SCALE GmbH",
+"domain": "scale.eu",
+"co_source": "wikidata",
+"city": "Ingolstadt, Germany"
+},
+{
+"email": "info@mindpeak.ai",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T18:19:08",
+"name": "Mindpeak",
+"domain": "mindpeak.ai",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "noah@nemox.ai",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T18:19:11",
+"name": "nemox",
+"domain": "nemox.ai",
+"co_source": "wikidata",
+"city": "Bodolz, Germany"
+},
+{
+"email": "web26@gosign.de",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T18:19:13",
+"name": "Gosign GmbH",
+"domain": "gosign.de",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "careers@prisma-schools.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:20:08",
+"name": "Prisma Schools",
+"domain": "prisma-schools.com",
+"co_source": "wikidata",
+"city": "Bad W\u00fcnnenberg, Germany"
+},
+{
+"email": "careers@telesherpa.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:20:11",
+"name": "Telesherpa GmbH",
+"domain": "telesherpa.com",
+"co_source": "wikidata",
+"city": "Bonn, Germany"
+},
+{
+"email": "info@swot.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:20:14",
+"name": "SWOT Controlling GmbH",
+"domain": "swot.de",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@conmeet.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:20:14",
+"name": "conmeet",
+"domain": "conmeet.io",
+"co_source": "wikidata",
+"city": "Borken, Germany"
+},
+{
+"email": "careers@meetovo.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:20:15",
+"name": "MEETOVO",
+"domain": "meetovo.de",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "careers@k3-konfigurator.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:20:15",
+"name": "ObjectCode GmbH",
+"domain": "k3-konfigurator.de",
+"co_source": "wikidata",
+"city": "L\u00fcnen, Germany"
+},
+{
+"email": "careers@stephandepta.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:20:18",
+"name": "Stephan Depta Softwareentwicklung",
+"domain": "stephandepta.de",
+"co_source": "wikidata",
+"city": "Eichenzell, Germany"
+},
+{
+"email": "info@weezly.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:20:21",
+"name": "Weezly GmbH",
+"domain": "weezly.de",
+"co_source": "wikidata",
+"city": "Leipzig, Germany"
+},
+{
+"email": "careers@imagenotion.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:20:23",
+"name": "ImageNotion",
+"domain": "imagenotion.com",
+"co_source": "wikidata",
+"city": "Baden-Baden, Germany"
+},
+{
+"email": "careers@digitaladventures.com.au",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T18:22:38",
+"name": "Digital Adventures",
+"domain": "digitaladventures.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "hello@digitaladventures.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T18:22:38",
+"name": "Digital Adventures",
+"domain": "digitaladventures.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "hello@viabuild.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T18:23:01",
+"name": "VIABUILD",
+"domain": "viabuild.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@chronosoft.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:23:25",
+"name": "Chronosoft",
+"domain": "chronosoft.com.au",
+"co_source": "wikidata",
+"city": "Brisbane, Australia"
+},
+{
+"email": "careers@csiro.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:23:28",
+"name": "Trustworthy Systems",
+"domain": "csiro.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "hello@wylliott.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:23:52",
+"name": "Wylliott Labs",
+"domain": "wylliott.com",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@sublimehq.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:24:01",
+"name": "Sublime HQ",
+"domain": "sublimehq.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@aiuniti.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:24:05",
+"name": "AI Uniti",
+"domain": "aiuniti.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@mailenable.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:24:06",
+"name": "MailEnable Pty. Ltd",
+"domain": "mailenable.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@idy.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:24:06",
+"name": "Idy Pty Ltd",
+"domain": "idy.ai",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "research@pencs.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:24:07",
+"name": "Pen CS",
+"domain": "pencs.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "aneis@cybersentien.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:24:07",
+"name": "CyberSentien",
+"domain": "cybersentien.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "leanne.robb@openpoint.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:24:09",
+"name": "Open Point",
+"domain": "openpoint.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "hello@flitch.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:24:13",
+"name": "Flitch Solutions",
+"domain": "flitch.io",
+"co_source": "wikidata",
+"city": "Perth, Australia"
+},
+{
+"email": "careers@merchmix.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:24:16",
+"name": "Merchmix",
+"domain": "merchmix.co",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "hello@goldensoftwareengineers.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:24:17",
+"name": "Golden Software Engineers Pty Ltd",
+"domain": "goldensoftwareengineers.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@cryspiq.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:24:20",
+"name": "Crysp Intelligence",
+"domain": "cryspiq.com",
+"co_source": "wikidata",
+"city": "Perth, Australia"
+},
+{
+"email": "careers@kyritech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:24:33",
+"name": "Kyritech",
+"domain": "kyritech.com",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "hello@thirdhorizonlabs.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:24:38",
+"name": "Third Horizon Labs",
+"domain": "thirdhorizonlabs.au",
+"co_source": "wikidata",
+"city": "Canberra, Australia"
+},
+{
+"email": "team@coacha.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:25:03",
+"name": "Coacha",
+"domain": "coacha.co",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "team@mobile-squad.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:25:12",
+"name": "Mobile Squad",
+"domain": "mobile-squad.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@flowerstoreinabox.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T18:25:36",
+"name": "enflexion",
+"domain": "flowerstoreinabox.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "dpo@dosya.dev",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T18:25:39",
+"name": "Dosya Pty Ltd",
+"domain": "dosya.dev",
+"co_source": "wikidata",
+"city": "Brisbane, Australia"
 }
 ]
 }
