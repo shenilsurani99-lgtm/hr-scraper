@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T12:05:26",
+"updated": "2026-12-19T12:19:56",
 "stats": {
 "companies": 36658,
-"waiting_to_search": 16,
+"waiting_to_search": 0,
 "no_email": 3272,
-"with_email": 33217
+"with_email": 33233
 },
 "contacts": [
 {
@@ -378016,6 +378016,216 @@
 "domain": "santebarley.com",
 "co_source": "wikidata",
 "city": "New Zealand"
+},
+{
+"email": "headoffice@craigsip.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T12:06:33",
+"name": "Craigs Investment Partners",
+"domain": "craigsip.com",
+"co_source": "wikidata",
+"city": "Tauranga, New Zealand"
+},
+{
+"email": "clientservices@craigsip.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:06:33",
+"name": "Craigs Investment Partners",
+"domain": "craigsip.com",
+"co_source": "wikidata",
+"city": "Tauranga, New Zealand"
+},
+{
+"email": "careers@wolfconstruction.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:06:40",
+"name": "Wolf Construction Limited",
+"domain": "wolfconstruction.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@hqtravelgroup.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:00",
+"name": "HQ Travel Group",
+"domain": "hqtravelgroup.org",
+"co_source": "wikidata",
+"city": "New Plymouth, New Zealand"
+},
+{
+"email": "info@serencolabs.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:08",
+"name": "Serenco Labs NZ Limited",
+"domain": "serencolabs.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "info@legendstory.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:11",
+"name": "Legend Story Studios",
+"domain": "legendstory.com",
+"co_source": "wikidata",
+"city": "Auckland Region, New Zealand"
+},
+{
+"email": "art@legendstory.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:11",
+"name": "Legend Story Studios",
+"domain": "legendstory.com",
+"co_source": "wikidata",
+"city": "Auckland Region, New Zealand"
+},
+{
+"email": "careers@arbitr.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:11",
+"name": "Arbitr Group Limited",
+"domain": "arbitr.ai",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@urbansales.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:14",
+"name": "Urban Sales",
+"domain": "urbansales.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "info@temukapottery.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:14",
+"name": "Temuka Pottery",
+"domain": "temukapottery.co.nz",
+"co_source": "wikidata",
+"city": "Temuka, New Zealand"
+},
+{
+"email": "lucy@temukapottery.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:14",
+"name": "Temuka Pottery",
+"domain": "temukapottery.co.nz",
+"co_source": "wikidata",
+"city": "Temuka, New Zealand"
+},
+{
+"email": "contact@motionsickness.company",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:15",
+"name": "Motion Sickness",
+"domain": "motionsickness.company",
+"co_source": "wikidata",
+"city": "Grey Lynn, New Zealand"
+},
+{
+"email": "info@underoverarch.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:16",
+"name": "Underground Overground Archaeology",
+"domain": "underoverarch.co.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "kirsa.webb@underoverarch.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:16",
+"name": "Underground Overground Archaeology",
+"domain": "underoverarch.co.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "shop@gustavconcept.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:16",
+"name": "Tuesday On The Beach Ltd.",
+"domain": "gustavconcept.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "hello@gustavconcept.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:16",
+"name": "Tuesday On The Beach Ltd.",
+"domain": "gustavconcept.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@skylineenterprises.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:19",
+"name": "Skyline Enterprises",
+"domain": "skylineenterprises.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@picspeanutbutter.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:20",
+"name": "Pic's Peanut Butter",
+"domain": "picspeanutbutter.com",
+"co_source": "wikidata",
+"city": "Nelson, New Zealand"
+},
+{
+"email": "enquiries@blakaviation.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:23",
+"name": "BLAK Aviation",
+"domain": "blakaviation.com",
+"co_source": "wikidata",
+"city": "Palmerston North, New Zealand"
+},
+{
+"email": "hello@playtech.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:25",
+"name": "Playtech",
+"domain": "playtech.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "hello@endless.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:07:26",
+"name": "endless metals",
+"domain": "endless.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
 }
 ]
 }
