@@ -259,41 +259,44 @@ def import_lists():
 # ---------- Wikidata: the open, community-checked database behind Wikipedia ----------
 # Real registered companies with an official website, still operating, per country.
 # One country per weekly slot so each query stays small and reliable.
-# Focus markets: India, UK, Germany, Australia, New Zealand (equal turns).
+# Focus markets. Big countries time out as one query, so each (country, company type) is its own small query.
 WD_COUNTRIES = [("Q668", "India"), ("Q145", "United Kingdom"), ("Q183", "Germany"), ("Q408", "Australia"), ("Q664", "New Zealand")]
-WD_TYPES = "wd:Q4830453 wd:Q783794 wd:Q6881511 wd:Q891723 wd:Q18388277 wd:Q1589009 wd:Q21980538"
-WD_Q = """SELECT ?c ?cLabel ?site (SAMPLE(?hqL) AS ?hq) WHERE {
-  VALUES ?t { %s } ?c wdt:P31 ?t; wdt:P17 wd:%s; wdt:P856 ?site; rdfs:label ?cLabel. FILTER(LANG(?cLabel)="en")
-  FILTER NOT EXISTS { ?c wdt:P576 ?end } FILTER NOT EXISTS { ?c wdt:P1366 ?succ }
+WD_TYPES = ["Q4830453", "Q783794", "Q1589009", "Q891723", "Q18388277", "Q1058914", "Q6881511", "Q21980538"]
+WD_SLOTS = [(c, t) for t in WD_TYPES for c in WD_COUNTRIES]
+WD_Q = """SELECT ?c ?cLabel ?site ?hqL WHERE {
+  ?c wdt:P31 wd:%s; wdt:P17 wd:%s; wdt:P856 ?site; rdfs:label ?cLabel. FILTER(LANG(?cLabel)="en")
+  FILTER NOT EXISTS { ?c wdt:P576 ?end }
   OPTIONAL { ?c wdt:P159 ?h. ?h rdfs:label ?hqL FILTER(LANG(?hqL)="en") }
-} GROUP BY ?c ?cLabel ?site LIMIT 25000"""
+} LIMIT 15000"""
+
 
 def import_wikidata():
-    """Every few hours, pull one country's companies from Wikidata (rotating; India twice per cycle)."""
-    if not _due("wd_last", hours=2):
+    """Every 20 min, one (country, type) query; a full pass over the focus markets takes about a day."""
+    if not _due("wd_last", hours=1 / 3):
         return 0
     db.kv_set("wd_last", db.now())
-    i = int(db.kv_get("wd_i") or 0)
-    db.kv_set("wd_i", str((i + 1) % len(WD_COUNTRIES)))
-    qid, country = WD_COUNTRIES[i % len(WD_COUNTRIES)]
-    r = get("https://query.wikidata.org/sparql", timeout=90, params={"query": WD_Q % (WD_TYPES, qid), "format": "json"},
+    i = int(db.kv_get("wd_j") or 0)
+    db.kv_set("wd_j", str((i + 1) % len(WD_SLOTS)))
+    (qid, country), typ = WD_SLOTS[i % len(WD_SLOTS)]
+    r = get("https://query.wikidata.org/sparql", timeout=75, params={"query": WD_Q % (typ, qid), "format": "json"},
             headers={"Accept": "application/sparql-results+json", "User-Agent": "company-list-bot/1.0 (open-data research)"})
     if not r:
-        db.log("discover", f"wikidata {country}: no answer")
+        db.log("discover", f"wikidata {country}/{typ}: no answer")
         return 0
-    n = 0
     try:
         rows = r.json()["results"]["bindings"]
     except (ValueError, KeyError):
         return 0
+    n, seen = 0, set()
     for b in rows:
         name = b.get("cLabel", {}).get("value", "")
         dom = root_domain(b["site"]["value"])
-        if not dom or re.fullmatch(r"Q\d+", name) or is_aggregator(dom):
+        if not dom or dom in seen or re.fullmatch(r"Q\d+", name) or is_aggregator(dom):
             continue
-        hq = b.get("hq", {}).get("value")
+        seen.add(dom)
+        hq = b.get("hqL", {}).get("value")
         n += db.add_company(name[:80], dom, "wikidata", city=f"{hq}, {country}" if hq else country)
-    db.log("discover", f"wikidata {country}: {len(rows)} rows, +{n} companies")
+    db.log("discover", f"wikidata {country}/{typ}: {len(rows)} rows, +{n} companies")
     return n
 
 
