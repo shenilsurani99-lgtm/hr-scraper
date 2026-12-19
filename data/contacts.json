@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T09:37:55",
+"updated": "2026-12-19T09:52:17",
 "stats": {
 "companies": 35963,
-"waiting_to_search": 3,
+"waiting_to_search": 0,
 "no_email": 3214,
-"with_email": 32597
+"with_email": 32600
 },
 "contacts": [
 {
@@ -370506,6 +370506,46 @@
 "domain": "perk.com",
 "co_source": "arbeitnow",
 "city": "Amsterdam"
+},
+{
+"email": "careers@ockai.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:39:36",
+"name": "oCKai",
+"domain": "ockai.com",
+"co_source": "arbeitnow",
+"city": "Munich"
+},
+{
+"email": "info@payter.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:39:41",
+"name": "Payter B.V.",
+"domain": "payter.com",
+"co_source": "arbeitnow",
+"city": "Rotterdam, Zuid-Holland, Nederland"
+},
+{
+"email": "supplychain@payter.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:39:41",
+"name": "Payter B.V.",
+"domain": "payter.com",
+"co_source": "arbeitnow",
+"city": "Rotterdam, Zuid-Holland, Nederland"
+},
+{
+"email": "careers@vertigisgroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:39:47",
+"name": "VertiGIS Group",
+"domain": "vertigisgroup.com",
+"co_source": "arbeitnow",
+"city": "Bonn, Nordrhein-Westfalen, Deutschland"
 }
 ]
 }
