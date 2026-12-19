@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T17:27:46",
+"updated": "2026-12-19T17:42:12",
 "stats": {
 "companies": 37714,
-"waiting_to_search": 40,
-"no_email": 3365,
-"with_email": 34156
+"waiting_to_search": 0,
+"no_email": 3366,
+"with_email": 34195
 },
 "contacts": [
 {
@@ -389254,6 +389254,446 @@
 "created_at": "2026-12-19T17:27:46",
 "name": "Salesken",
 "domain": "salesken.ai",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@sazm.in",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T17:28:21",
+"name": "SazM",
+"domain": "sazm.in",
+"co_source": "wikidata",
+"city": "Tirunelveli, India"
+},
+{
+"email": "hello@sazm.in",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:28:21",
+"name": "SazM",
+"domain": "sazm.in",
+"co_source": "wikidata",
+"city": "Tirunelveli, India"
+},
+{
+"email": "contact@softwarecrafting.in",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:28:31",
+"name": "SoftwareCrafting",
+"domain": "softwarecrafting.in",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "info@softwarecrafting.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:28:31",
+"name": "SoftwareCrafting",
+"domain": "softwarecrafting.in",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "contact@assystant.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:28:37",
+"name": "Assystant",
+"domain": "assystant.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "hello@calidadinfotech.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:28:38",
+"name": "Calidad Infotech",
+"domain": "calidadinfotech.com",
+"co_source": "wikidata",
+"city": "Ahmedabad, India"
+},
+{
+"email": "contact@hrengage.ai",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:28:39",
+"name": "Engage HRMS",
+"domain": "hrengage.ai",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "careers@nukkadshops.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:28:54",
+"name": "NukkadShops",
+"domain": "nukkadshops.com",
+"co_source": "wikidata",
+"city": "Hyderabad, India"
+},
+{
+"email": "careers@hexab.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:29:00",
+"name": "Hexabin Infotech",
+"domain": "hexab.in",
+"co_source": "wikidata",
+"city": "Chennai, India"
+},
+{
+"email": "hello@reyanlabs.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:29:05",
+"name": "ReyanLabs",
+"domain": "reyanlabs.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "info@berribot.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:29:25",
+"name": "BerriBot",
+"domain": "berribot.com",
+"co_source": "wikidata",
+"city": "Coimbatore, India"
+},
+{
+"email": "hello@enhanciar.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:29:31",
+"name": "Enhanciar",
+"domain": "enhanciar.in",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "architect@rehanquantlab.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:29:31",
+"name": "Rehan Quant Lab",
+"domain": "rehanquantlab.com",
+"co_source": "wikidata",
+"city": "Patna, India"
+},
+{
+"email": "careers@nakodax.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:29:31",
+"name": "NakodaX",
+"domain": "nakodax.com",
+"co_source": "wikidata",
+"city": "Indore, India"
+},
+{
+"email": "careers@shipsar.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:29:31",
+"name": "Shipsar Developers",
+"domain": "shipsar.in",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@syskapro.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:29:32",
+"name": "Syska Pro",
+"domain": "syskapro.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "info@workaholicdevelopers.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:29:33",
+"name": "Workaholic Developers",
+"domain": "workaholicdevelopers.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "info@propvanceitsolutions.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:29:34",
+"name": "Propvance IT Solutions Private Limited",
+"domain": "propvanceitsolutions.com",
+"co_source": "wikidata",
+"city": "Dewas, India"
+},
+{
+"email": "info@tejaxo.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:29:36",
+"name": "Tejaxo Technologies Pvt. Ltd.",
+"domain": "tejaxo.com",
+"co_source": "wikidata",
+"city": "Palwal, India"
+},
+{
+"email": "careers@bytephase.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:29:41",
+"name": "BytePhase Technologies",
+"domain": "bytephase.com",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "team@bsinnovate.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:30:09",
+"name": "BS Innovate",
+"domain": "bsinnovate.com",
+"co_source": "wikidata",
+"city": "Ahmedabad, India"
+},
+{
+"email": "careers@imagekit.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:30:10",
+"name": "ImageKit",
+"domain": "imagekit.io",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "hr@spinetechnologies.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T17:30:13",
+"name": "Spine Technologies",
+"domain": "spinetechnologies.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "enq@spinetechnologies.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:30:13",
+"name": "Spine Technologies",
+"domain": "spinetechnologies.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@techdome.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:30:18",
+"name": "Techdome Solutions",
+"domain": "techdome.io",
+"co_source": "wikidata",
+"city": "Hyderabad, India"
+},
+{
+"email": "connect@remitso.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:30:20",
+"name": "RemitSo",
+"domain": "remitso.com",
+"co_source": "wikidata",
+"city": "Kolkata, India"
+},
+{
+"email": "info@nariro.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:30:22",
+"name": "NARIRO SOFTWARE PRIVATE LIMITED",
+"domain": "nariro.com",
+"co_source": "wikidata",
+"city": "Lucknow, India"
+},
+{
+"email": "hr@nextwebi.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T17:30:30",
+"name": "Nextwebi IT Solutions Private Limited",
+"domain": "nextwebi.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "projects@nextwebi.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:30:30",
+"name": "Nextwebi IT Solutions Private Limited",
+"domain": "nextwebi.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "hello@codefree.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:30:39",
+"name": "Codefree",
+"domain": "codefree.io",
+"co_source": "wikidata",
+"city": "Ghaziabad, India"
+},
+{
+"email": "hello@paalstack.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:30:44",
+"name": "Paalstack",
+"domain": "paalstack.com",
+"co_source": "wikidata",
+"city": "Chennai, India"
+},
+{
+"email": "hello@rachyet.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:30:46",
+"name": "Rachyet",
+"domain": "rachyet.com",
+"co_source": "wikidata",
+"city": "Ahmedabad, India"
+},
+{
+"email": "hello@nayaha.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:30:47",
+"name": "Nayaha India Techno Private Limited",
+"domain": "nayaha.com",
+"co_source": "wikidata",
+"city": "Indore, India"
+},
+{
+"email": "compliance@nayaha.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:30:47",
+"name": "Nayaha India Techno Private Limited",
+"domain": "nayaha.com",
+"co_source": "wikidata",
+"city": "Indore, India"
+},
+{
+"email": "info@minebrat.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:31:04",
+"name": "Minebrat",
+"domain": "minebrat.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@dingg.app",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:31:05",
+"name": "DINGG",
+"domain": "dingg.app",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "shivam@agentloopr.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:31:08",
+"name": "Agent Loopr",
+"domain": "agentloopr.com",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "info@aiobstechnologies.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:31:11",
+"name": "AIOBS Technologies",
+"domain": "aiobstechnologies.com",
+"co_source": "wikidata",
+"city": "Nagpur, India"
+},
+{
+"email": "contact@heyora.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:31:14",
+"name": "Ora Intelligence",
+"domain": "heyora.in",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@tradexcodez.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:31:15",
+"name": "TradexCodez",
+"domain": "tradexcodez.com",
+"co_source": "wikidata",
+"city": "Chennai, India"
+},
+{
+"email": "careers@infiwebs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:31:20",
+"name": "InfiWebs",
+"domain": "infiwebs.com",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "info@ptriinnovation.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:31:51",
+"name": "PTRI Innovation",
+"domain": "ptriinnovation.com",
+"co_source": "wikidata",
+"city": "Ahmedabad, India"
+},
+{
+"email": "careers@ebuilding.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:31:53",
+"name": "EBuilding Private Limited",
+"domain": "ebuilding.in",
+"co_source": "wikidata",
+"city": "Ahmedabad, India"
+},
+{
+"email": "careers@ironvault.app",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:31:57",
+"name": "IronVault Digital Trust",
+"domain": "ironvault.app",
 "co_source": "wikidata",
 "city": "India"
 }
