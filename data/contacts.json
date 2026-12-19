@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T17:13:02",
+"updated": "2026-12-19T17:27:46",
 "stats": {
-"companies": 37611,
-"waiting_to_search": 0,
-"no_email": 3359,
-"with_email": 34099
+"companies": 37714,
+"waiting_to_search": 40,
+"no_email": 3365,
+"with_email": 34156
 },
 "contacts": [
 {
@@ -388556,6 +388556,706 @@
 "domain": "1000minds.com",
 "co_source": "wikidata",
 "city": "Dunedin, New Zealand"
+},
+{
+"email": "careers@adiosplat.io",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T17:22:11",
+"name": "AdiOS",
+"domain": "adiosplat.io",
+"co_source": "wikidata",
+"city": "Hyderabad, India"
+},
+{
+"email": "malay@adiosplat.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:22:11",
+"name": "AdiOS",
+"domain": "adiosplat.io",
+"co_source": "wikidata",
+"city": "Hyderabad, India"
+},
+{
+"email": "mudita@oswaldlabs.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T17:22:39",
+"name": "Oswald Labs",
+"domain": "oswaldlabs.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "delhi@oswaldlabs.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:22:39",
+"name": "Oswald Labs",
+"domain": "oswaldlabs.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "hello@verbosetechlabs.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:22:57",
+"name": "Verbose TechLabs LLP",
+"domain": "verbosetechlabs.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "info@indapoint.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:23:03",
+"name": "IndaPoint Technologies",
+"domain": "indapoint.com",
+"co_source": "wikidata",
+"city": "Vadodara, India"
+},
+{
+"email": "careers@logicboxes.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:23:06",
+"name": "LogicBoxes",
+"domain": "logicboxes.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@aiaj.tech",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:23:09",
+"name": "AIAJ Technocrats",
+"domain": "aiaj.tech",
+"co_source": "wikidata",
+"city": "Nagpur, India"
+},
+{
+"email": "careers@mcube.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:23:11",
+"name": "MCUBE",
+"domain": "mcube.com",
+"co_source": "wikidata",
+"city": "India, India"
+},
+{
+"email": "careers@mojoomla.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:23:12",
+"name": "Mojoomla",
+"domain": "mojoomla.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@geoiq.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:23:47",
+"name": "GeoIQ",
+"domain": "geoiq.io",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@elitebilling.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:23:48",
+"name": "Elite Billing",
+"domain": "elitebilling.in",
+"co_source": "wikidata",
+"city": "Erode, India"
+},
+{
+"email": "connect@zelthy.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:23:52",
+"name": "Zelthy",
+"domain": "zelthy.com",
+"co_source": "wikidata",
+"city": "Seattle, India"
+},
+{
+"email": "hello@pixsoffice.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:23:52",
+"name": "Pixsoffice",
+"domain": "pixsoffice.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@yash12007.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:23:52",
+"name": "Yash12007",
+"domain": "yash12007.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "contact@redpulsesoftware.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:23:53",
+"name": "Redpulse Software",
+"domain": "redpulsesoftware.in",
+"co_source": "wikidata",
+"city": "Karur district, India"
+},
+{
+"email": "info@jktechhub.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:23:56",
+"name": "JK Tech Hub",
+"domain": "jktechhub.com",
+"co_source": "wikidata",
+"city": "Rajkot, India"
+},
+{
+"email": "contact@fosautomations.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:04",
+"name": "FOS Automations",
+"domain": "fosautomations.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@rediff.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:07",
+"name": "Rediff",
+"domain": "rediff.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@magnence.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:08",
+"name": "Magnence",
+"domain": "magnence.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "contact@magnence.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:08",
+"name": "Magnence",
+"domain": "magnence.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@enacton.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:16",
+"name": "EnactOn Technologies",
+"domain": "enacton.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "contact@enacton.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:16",
+"name": "EnactOn Technologies",
+"domain": "enacton.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@wincredibletech.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:17",
+"name": "Wincredible Technologies",
+"domain": "wincredibletech.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "partnerships@wincredibletech.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:17",
+"name": "Wincredible Technologies",
+"domain": "wincredibletech.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "mohit.parkash@digisurface.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:20",
+"name": "DigiSurface",
+"domain": "digisurface.co",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "info@digisurface.co",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:20",
+"name": "DigiSurface",
+"domain": "digisurface.co",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "careers@9pic.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:39",
+"name": "9Pic AI",
+"domain": "9pic.ai",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "contact@opstral.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:42",
+"name": "Opstral",
+"domain": "opstral.ai",
+"co_source": "wikidata",
+"city": "Indore, India"
+},
+{
+"email": "hello@schogle.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:45",
+"name": "Schogle",
+"domain": "schogle.com",
+"co_source": "wikidata",
+"city": "Bankura, India"
+},
+{
+"email": "careers@vantagecircle.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:45",
+"name": "Vantage Circle",
+"domain": "vantagecircle.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "pr@vantagecircle.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:45",
+"name": "Vantage Circle",
+"domain": "vantagecircle.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@vialoop.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:53",
+"name": "ViaLoop",
+"domain": "vialoop.in",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "contact@mesrai.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:55",
+"name": "Mesrai",
+"domain": "mesrai.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "hr@shantiinfosoft.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:57",
+"name": "Shanti Infosoft",
+"domain": "shantiinfosoft.com",
+"co_source": "wikidata",
+"city": "Indore, India"
+},
+{
+"email": "info@shantiinfosoft.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:57",
+"name": "Shanti Infosoft",
+"domain": "shantiinfosoft.com",
+"co_source": "wikidata",
+"city": "Indore, India"
+},
+{
+"email": "careers@sentrup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:24:57",
+"name": "Sentrup",
+"domain": "sentrup.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "hello@botsense.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:25:01",
+"name": "BotSense",
+"domain": "botsense.io",
+"co_source": "wikidata",
+"city": "Indore, India"
+},
+{
+"email": "info@botsense.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:25:01",
+"name": "BotSense",
+"domain": "botsense.io",
+"co_source": "wikidata",
+"city": "Indore, India"
+},
+{
+"email": "hiring@borentis.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T17:25:13",
+"name": "Borentis",
+"domain": "borentis.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "hello@borentis.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:25:13",
+"name": "Borentis",
+"domain": "borentis.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "info@ilmiratech.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:25:25",
+"name": "ILMIRA TECHNOLOGIES",
+"domain": "ilmiratech.com",
+"co_source": "wikidata",
+"city": "Tiruchirappalli, India"
+},
+{
+"email": "care@daksh902.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:25:37",
+"name": "Daksh902",
+"domain": "daksh902.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@isolutiononline.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:25:39",
+"name": "I Solution Microsystems Private Limited",
+"domain": "isolutiononline.com",
+"co_source": "wikidata",
+"city": "Jaipur, India"
+},
+{
+"email": "careers@actioneer.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:25:41",
+"name": "Actioneer",
+"domain": "actioneer.com",
+"co_source": "wikidata",
+"city": "Mountain View, India"
+},
+{
+"email": "contact@musicmuni.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:25:45",
+"name": "MusicMuni Labs",
+"domain": "musicmuni.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "info@exuverse.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:25:50",
+"name": "Exuverse",
+"domain": "exuverse.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "contact@codedtx.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:25:54",
+"name": "CodeDTX Solutions",
+"domain": "codedtx.com",
+"co_source": "wikidata",
+"city": "Chennai, India"
+},
+{
+"email": "hello@vivaahli.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:25:54",
+"name": "Vivaahli",
+"domain": "vivaahli.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "team@opsenova.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:26:01",
+"name": "Opsenova",
+"domain": "opsenova.com",
+"co_source": "wikidata",
+"city": "Guwahati, India"
+},
+{
+"email": "careers@zyroai.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T17:26:06",
+"name": "ZyroAI",
+"domain": "zyroai.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "chief@thenexuspivot.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:26:14",
+"name": "The Nexus Pivot",
+"domain": "thenexuspivot.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@kommify.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:26:27",
+"name": "Kommify",
+"domain": "kommify.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "ashish@audifytech.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T17:26:29",
+"name": "Audify Tech Private Limited",
+"domain": "audifytech.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "hello@magnutai.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:26:29",
+"name": "Magnut AI",
+"domain": "magnutai.com",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "enterprise@nextonus.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:26:40",
+"name": "NextOnus Software",
+"domain": "nextonus.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "relations@nextonus.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:26:40",
+"name": "NextOnus Software",
+"domain": "nextonus.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "info@alphaaiservice.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:26:41",
+"name": "Alpha AI Service",
+"domain": "alphaaiservice.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@merdot.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:26:45",
+"name": "Merdot",
+"domain": "merdot.com",
+"co_source": "wikidata",
+"city": "Ahmedabad, India"
+},
+{
+"email": "connect@cybroscape.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:26:46",
+"name": "Cybroscape Technologies",
+"domain": "cybroscape.com",
+"co_source": "wikidata",
+"city": "United States, India"
+},
+{
+"email": "apps@limurse.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:26:51",
+"name": "Limurse",
+"domain": "limurse.ai",
+"co_source": "wikidata",
+"city": "Ghaziabad, India"
+},
+{
+"email": "contact@medixfy.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:27:04",
+"name": "Medixfy",
+"domain": "medixfy.com",
+"co_source": "wikidata",
+"city": "Jamnagar, India"
+},
+{
+"email": "connect@medixfy.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:27:04",
+"name": "Medixfy",
+"domain": "medixfy.com",
+"co_source": "wikidata",
+"city": "Jamnagar, India"
+},
+{
+"email": "contact@chittortech.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:27:14",
+"name": "ChittorTech",
+"domain": "chittortech.in",
+"co_source": "wikidata",
+"city": "Chittorgarh district, India"
+},
+{
+"email": "business@chittortech.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:27:14",
+"name": "ChittorTech",
+"domain": "chittortech.in",
+"co_source": "wikidata",
+"city": "Chittorgarh district, India"
+},
+{
+"email": "careers@vxceed.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:27:19",
+"name": "Vxceed",
+"domain": "vxceed.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@adinand.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:27:20",
+"name": "Adinand Innovations",
+"domain": "adinand.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "contact@techminddevelopers.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:27:29",
+"name": "Tech Mind Developers",
+"domain": "techminddevelopers.in",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "contact@indianappguy.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:27:33",
+"name": "Indianappguy Tech Private Limited",
+"domain": "indianappguy.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@salesken.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:27:46",
+"name": "Salesken",
+"domain": "salesken.ai",
+"co_source": "wikidata",
+"city": "India"
 }
 ]
 }
