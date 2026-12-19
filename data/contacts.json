@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T06:05:01",
+"updated": "2026-12-19T06:20:12",
 "stats": {
 "companies": 35884,
-"waiting_to_search": 1970,
-"no_email": 3098,
-"with_email": 30667
+"waiting_to_search": 1771,
+"no_email": 3123,
+"with_email": 30841
 },
 "contacts": [
 {
@@ -348466,6 +348466,1926 @@
 "domain": "supre.com.au",
 "co_source": "wikidata",
 "city": "Geelong, Australia"
+},
+{
+"email": "talent.resourcing@transgrid.com.au",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T06:05:15",
+"name": "TransGrid",
+"domain": "transgrid.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@transfieldservices.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:06:20",
+"name": "Broadspectrum",
+"domain": "transfieldservices.com",
+"co_source": "wikidata",
+"city": "North Sydney, Australia"
+},
+{
+"email": "careers@transadelaide.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:06:34",
+"name": "TransAdelaide",
+"domain": "transadelaide.com.au",
+"co_source": "wikidata",
+"city": "Adelaide, Australia"
+},
+{
+"email": "careers@straitlink.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:06:34",
+"name": "Toll Shipping",
+"domain": "straitlink.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@tarocash.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:06:50",
+"name": "Tarocash",
+"domain": "tarocash.com.au",
+"co_source": "wikidata",
+"city": "Alexandria, Australia"
+},
+{
+"email": "careers@tmbank.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:06:51",
+"name": "Teachers Mutual Bank",
+"domain": "tmbank.com.au",
+"co_source": "wikidata",
+"city": "Homebush, Australia"
+},
+{
+"email": "careers@ticketek.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:06:51",
+"name": "Ticketek",
+"domain": "ticketek.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@tontine.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:06:53",
+"name": "Tontine Group",
+"domain": "tontine.com.au",
+"co_source": "wikidata",
+"city": "Brunswick East, Australia"
+},
+{
+"email": "info@tassielink.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:06:54",
+"name": "Tassielink Transit",
+"domain": "tassielink.com.au",
+"co_source": "wikidata",
+"city": "Derwent Park, Australia"
+},
+{
+"email": "careers@themonkeys.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:06:54",
+"name": "The Monkeys",
+"domain": "themonkeys.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "feedback@coffeeclub.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:06:55",
+"name": "The Coffee Club",
+"domain": "coffeeclub.com.au",
+"co_source": "wikidata",
+"city": "West End, Australia"
+},
+{
+"email": "careers@target.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:07:01",
+"name": "Target Australia",
+"domain": "target.com.au",
+"co_source": "wikidata",
+"city": "Williams Landing, Australia"
+},
+{
+"email": "nikita@umbrellaent.com.au",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T06:07:01",
+"name": "Umbrella Entertainment",
+"domain": "umbrellaent.com.au",
+"co_source": "wikidata",
+"city": "Kew, Australia"
+},
+{
+"email": "hudson@www.umbrellaent.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:07:01",
+"name": "Umbrella Entertainment",
+"domain": "umbrellaent.com.au",
+"co_source": "wikidata",
+"city": "Kew, Australia"
+},
+{
+"email": "info@thepra.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:07:04",
+"name": "The People's Republic of Animation",
+"domain": "thepra.com.au",
+"co_source": "wikidata",
+"city": "Adelaide, Australia"
+},
+{
+"email": "careers@thegoodguys.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:07:05",
+"name": "The Good Guys",
+"domain": "thegoodguys.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@supercheapauto.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:07:06",
+"name": "Supercheap Auto",
+"domain": "supercheapauto.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "employmentpathways@cleanaway.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T06:07:20",
+"name": "Cleanaway Waste Management Limited",
+"domain": "cleanaway.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@tpg.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:07:21",
+"name": "TPG Telecom",
+"domain": "tpg.com.au",
+"co_source": "wikidata",
+"city": "North Ryde, Australia"
+},
+{
+"email": "careers@tagroup.net.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:07:24",
+"name": "Transit Australia Group",
+"domain": "tagroup.net.au",
+"co_source": "wikidata",
+"city": "Robina, Australia"
+},
+{
+"email": "cs@tyro.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T06:07:38",
+"name": "Tyro Payments",
+"domain": "tyro.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@vline.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:00",
+"name": "V/Line",
+"domain": "vline.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@victrack.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:06",
+"name": "VicTrack",
+"domain": "victrack.com.au",
+"co_source": "wikidata",
+"city": "Docklands, Australia"
+},
+{
+"email": "careers@verveenergy.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:08",
+"name": "Verve Energy",
+"domain": "verveenergy.com.au",
+"co_source": "wikidata",
+"city": "Perth, Australia"
+},
+{
+"email": "careers@virginmobile.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:16",
+"name": "Virgin Mobile Australia",
+"domain": "virginmobile.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "consumerfeedback@tassal.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:23",
+"name": "Tassal",
+"domain": "tassal.com.au",
+"co_source": "wikidata",
+"city": "Hobart, Australia"
+},
+{
+"email": "careers@unisuper.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:30",
+"name": "UniSuper",
+"domain": "unisuper.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@wickedcampers.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:38",
+"name": "Wicked Campers",
+"domain": "wickedcampers.com",
+"co_source": "wikidata",
+"city": "Brisbane, Australia"
+},
+{
+"email": "online@wickedcampers.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:38",
+"name": "Wicked Campers",
+"domain": "wickedcampers.com",
+"co_source": "wikidata",
+"city": "Brisbane, Australia"
+},
+{
+"email": "careers@uncletobys.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:38",
+"name": "Uncle Tobys",
+"domain": "uncletobys.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@trublu.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:40",
+"name": "Tru Blu Entertainment",
+"domain": "trublu.com.au",
+"co_source": "wikidata",
+"city": "Punchbowl, Australia"
+},
+{
+"email": "investors@tweglobal.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:45",
+"name": "Treasury Wine Estates",
+"domain": "tweglobal.com",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@veracitysystems.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:47",
+"name": "Veracity Systems",
+"domain": "veracitysystems.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@videlli.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:50",
+"name": "Videlli Limited",
+"domain": "videlli.com",
+"co_source": "wikidata",
+"city": "Balcatta, Australia"
+},
+{
+"email": "careers@whsp.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:53",
+"name": "Washington H. Soul Pattinson",
+"domain": "whsp.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@topgear.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:08:53",
+"name": "Trax Models",
+"domain": "topgear.com.au",
+"co_source": "wikidata",
+"city": "Silverwater, Australia"
+},
+{
+"email": "careers@wattyl.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:01",
+"name": "Wattyl",
+"domain": "wattyl.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "marketing@visy.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:05",
+"name": "Visy Industries",
+"domain": "visy.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@webjet.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:08",
+"name": "Webjet Limited",
+"domain": "webjet.com.au",
+"co_source": "wikidata",
+"city": "City of Melbourne, Australia"
+},
+{
+"email": "careers@vittoriacoffee.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:08",
+"name": "Vittoria Coffee",
+"domain": "vittoriacoffee.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "hr@wilcom.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:09",
+"name": "Wilcom International",
+"domain": "wilcom.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "ventas@wilcom.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:09",
+"name": "Wilcom International",
+"domain": "wilcom.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "investor.relations@tpgtelecom.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:12",
+"name": "TPG Telecom",
+"domain": "tpgtelecom.com.au",
+"co_source": "wikidata",
+"city": "North Sydney, Australia"
+},
+{
+"email": "careers@wolfminerals.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:19",
+"name": "Wolf Minerals",
+"domain": "wolfminerals.com.au",
+"co_source": "wikidata",
+"city": "Perth, Australia"
+},
+{
+"email": "careers@weatherzone.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:21",
+"name": "Weatherzone",
+"domain": "weatherzone.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@witchery.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:30",
+"name": "Witchery",
+"domain": "witchery.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@on.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:34",
+"name": "Internode",
+"domain": "on.net",
+"co_source": "wikidata",
+"city": "Adelaide, Australia"
+},
+{
+"email": "careers@worldnomads.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:37",
+"name": "worldnomads.com",
+"domain": "worldnomads.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@qenos.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:39",
+"name": "Qenos Pty Limited",
+"domain": "qenos.com",
+"co_source": "wikidata",
+"city": "Altona, Australia"
+},
+{
+"email": "marketing@zarraffas.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:41",
+"name": "Zarraffa's Coffee",
+"domain": "zarraffas.com",
+"co_source": "wikidata",
+"city": "Gold Coast, Australia"
+},
+{
+"email": "careers@arrowenergy.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:44",
+"name": "Arrow Energy",
+"domain": "arrowenergy.com.au",
+"co_source": "wikidata",
+"city": "Brisbane, Australia"
+},
+{
+"email": "careers@zenithrecords.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:45",
+"name": "Zenith Records",
+"domain": "zenithrecords.org",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@spiritoftasmania.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:09:56",
+"name": "TT-Line Company",
+"domain": "spiritoftasmania.com.au",
+"co_source": "wikidata",
+"city": "Devonport, Australia"
+},
+{
+"email": "web@sinfonia.cc",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T06:10:05",
+"name": "Sinfonia",
+"domain": "sinfonia.cc",
+"co_source": "wikidata",
+"city": "Osaka Prefecture, Australia"
+},
+{
+"email": "audition@sinfonia.cc",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:10:05",
+"name": "Sinfonia",
+"domain": "sinfonia.cc",
+"co_source": "wikidata",
+"city": "Osaka Prefecture, Australia"
+},
+{
+"email": "careers@njstar.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:10:10",
+"name": "NJStar Software Corp",
+"domain": "njstar.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@sej.co.jp",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:10:16",
+"name": "7-Eleven Japan",
+"domain": "sej.co.jp",
+"co_source": "wikidata",
+"city": "Nibanch\u014d, Australia"
+},
+{
+"email": "team@eidos.org.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:10:24",
+"name": "Eidos Institute",
+"domain": "eidos.org.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@ifml.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:10:52",
+"name": "International Ferro Metals",
+"domain": "ifml.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "info@boxa.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:10",
+"name": "Boxa",
+"domain": "boxa.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@coachconcepts.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:12",
+"name": "Coach Concepts",
+"domain": "coachconcepts.com.au",
+"co_source": "wikidata",
+"city": "Rocklea, Australia"
+},
+{
+"email": "careers@architectus.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:17",
+"name": "Architectus",
+"domain": "architectus.com.au",
+"co_source": "wikidata",
+"city": "Australia, Australia"
+},
+{
+"email": "info@bankvic.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:24",
+"name": "BankVic",
+"domain": "bankvic.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "operations@bankvic.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:24",
+"name": "BankVic",
+"domain": "bankvic.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@aapt.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:30",
+"name": "AAPT Limited",
+"domain": "aapt.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "australia@2xu.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:31",
+"name": "2XU",
+"domain": "2xu.com",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "wholesale.aus@2xu.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:31",
+"name": "2XU",
+"domain": "2xu.com",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "info@hardybrothers.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:31",
+"name": "Hardy Brothers",
+"domain": "hardybrothers.com.au",
+"co_source": "wikidata",
+"city": "Brisbane, Australia"
+},
+{
+"email": "careers@mushroomgroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:32",
+"name": "Mushroom Group",
+"domain": "mushroomgroup.com",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@denning.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:35",
+"name": "Denning Manufacturing",
+"domain": "denning.com.au",
+"co_source": "wikidata",
+"city": "Acacia Ridge, Australia"
+},
+{
+"email": "careers@2wink.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:41",
+"name": "2wink",
+"domain": "2wink.com.au",
+"co_source": "wikidata",
+"city": "Perth, Australia"
+},
+{
+"email": "careers@bcf.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:41",
+"name": "BCF",
+"domain": "bcf.com.au",
+"co_source": "wikidata",
+"city": "Strathpine, Australia"
+},
+{
+"email": "arafura@arultd.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:42",
+"name": "Arafura Rare Earths",
+"domain": "arultd.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "nolansproject@arultd.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:42",
+"name": "Arafura Rare Earths",
+"domain": "arultd.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@frontiertouring.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:43",
+"name": "Frontier Touring Company",
+"domain": "frontiertouring.com",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@yarratrams.com.au",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:48",
+"name": "Yarra Trams",
+"domain": "yarratrams.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "recruitment@bobjane.com.au",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:53",
+"name": "Bob Jane T-Marts",
+"domain": "bobjane.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "ecommerce@bobjane.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:53",
+"name": "Bob Jane T-Marts",
+"domain": "bobjane.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "info@capementelle.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:58",
+"name": "Cape Mentelle Vineyards",
+"domain": "capementelle.com.au",
+"co_source": "wikidata",
+"city": "Western Australia, Australia"
+},
+{
+"email": "cellardoor@capementelle.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:11:58",
+"name": "Cape Mentelle Vineyards",
+"domain": "capementelle.com.au",
+"co_source": "wikidata",
+"city": "Western Australia, Australia"
+},
+{
+"email": "careers@gml.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:07",
+"name": "Godden Mackay Logan",
+"domain": "gml.com.au",
+"co_source": "wikidata",
+"city": "Redfern, Australia"
+},
+{
+"email": "careers@crownsydney.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:15",
+"name": "Crown Sydney",
+"domain": "crownsydney.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@lentonbrae.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:15",
+"name": "Lenton Brae Estate",
+"domain": "lentonbrae.com",
+"co_source": "wikidata",
+"city": "Wilyabrup, Australia"
+},
+{
+"email": "cellardoor@fermoy.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:19",
+"name": "Fermoy Estate",
+"domain": "fermoy.com.au",
+"co_source": "wikidata",
+"city": "Wilyabrup, Australia"
+},
+{
+"email": "friends@fermoy.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:19",
+"name": "Fermoy Estate",
+"domain": "fermoy.com.au",
+"co_source": "wikidata",
+"city": "Wilyabrup, Australia"
+},
+{
+"email": "careers@harbourcityferries.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:29",
+"name": "Transdev Sydney Ferries",
+"domain": "harbourcityferries.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@foresthillwines.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:29",
+"name": "Forest Hill Vineyard",
+"domain": "foresthillwines.com.au",
+"co_source": "wikidata",
+"city": "Western Australia, Australia"
+},
+{
+"email": "careers@pierro.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:30",
+"name": "Pierro",
+"domain": "pierro.com.au",
+"co_source": "wikidata",
+"city": "Wilyabrup, Australia"
+},
+{
+"email": "careers@woodlandswines.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:32",
+"name": "Woodlands Wines",
+"domain": "woodlandswines.com.au",
+"co_source": "wikidata",
+"city": "Wilyabrup, Australia"
+},
+{
+"email": "careers@jarviswalker.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:33",
+"name": "Jarvis Walker",
+"domain": "jarviswalker.com.au",
+"co_source": "wikidata",
+"city": "Balwyn, Australia"
+},
+{
+"email": "careers@4cabling.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:33",
+"name": "4cabling",
+"domain": "4cabling.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@stellabella.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:39",
+"name": "Stella Bella Wines",
+"domain": "stellabella.com.au",
+"co_source": "wikidata",
+"city": "Margaret River, Australia"
+},
+{
+"email": "careers@airtasker.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:42",
+"name": "Airtasker",
+"domain": "airtasker.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "correspondence@mosswood.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:48",
+"name": "Moss Wood",
+"domain": "mosswood.com.au",
+"co_source": "wikidata",
+"city": "Wilyabrup, Australia"
+},
+{
+"email": "clare@mosswood.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:48",
+"name": "Moss Wood",
+"domain": "mosswood.com.au",
+"co_source": "wikidata",
+"city": "Wilyabrup, Australia"
+},
+{
+"email": "careers@captaincookcruises.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:49",
+"name": "Captain Cook Cruises Western Australia",
+"domain": "captaincookcruises.com.au",
+"co_source": "wikidata",
+"city": "Perth, Australia"
+},
+{
+"email": "wangaratta@biosis.com.au",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:51",
+"name": "Biosis Pty Ltd",
+"domain": "biosis.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "recruitment@biosis.com.au",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T06:12:51",
+"name": "Biosis Pty Ltd",
+"domain": "biosis.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@godfreys.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:02",
+"name": "Godfreys",
+"domain": "godfreys.co.nz",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "customerservice@citybeach.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:03",
+"name": "City Beach",
+"domain": "citybeach.com.au",
+"co_source": "wikidata",
+"city": "Brisbane, Australia"
+},
+{
+"email": "careers@homehardware.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:03",
+"name": "Home Timber & Hardware",
+"domain": "homehardware.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@goldmark.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:03",
+"name": "Goldmark Jeweller",
+"domain": "goldmark.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@bone-ltd.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:20",
+"name": "Bone Medical",
+"domain": "bone-ltd.com",
+"co_source": "wikidata",
+"city": "Perth, Australia"
+},
+{
+"email": "info@benitec.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:22",
+"name": "Benitec Biopharma Ltd",
+"domain": "benitec.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@essentialenergy.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:22",
+"name": "Essential Energy",
+"domain": "essentialenergy.com.au",
+"co_source": "wikidata",
+"city": "Port Macquarie, Australia"
+},
+{
+"email": "careers@clickenergy.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:30",
+"name": "Click Energy",
+"domain": "clickenergy.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "hr@leightonasia.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:31",
+"name": "Leighton Asia",
+"domain": "leightonasia.com",
+"co_source": "wikidata",
+"city": "Hong Kong, Australia"
+},
+{
+"email": "info@leightonasia.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:31",
+"name": "Leighton Asia",
+"domain": "leightonasia.com",
+"co_source": "wikidata",
+"city": "Hong Kong, Australia"
+},
+{
+"email": "careers@betta.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:31",
+"name": "Betta Home Living",
+"domain": "betta.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@healthyhabits.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:32",
+"name": "Healthy Habits",
+"domain": "healthyhabits.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@mooks.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:32",
+"name": "Mooks clothing company",
+"domain": "mooks.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "bargains@dimmeys.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:34",
+"name": "Dimmeys",
+"domain": "dimmeys.com.au",
+"co_source": "wikidata",
+"city": "Australia, Australia"
+},
+{
+"email": "careers@godfreys.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:34",
+"name": "Godfreys",
+"domain": "godfreys.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "vok@vok.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:48",
+"name": "Vok Beverages",
+"domain": "vok.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@rosenbergshoes.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:48",
+"name": "Rosenberg shoes",
+"domain": "rosenbergshoes.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "customercareusa@jurlique.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:55",
+"name": "Jurlique",
+"domain": "jurlique.com",
+"co_source": "wikidata",
+"city": "Australia, Australia"
+},
+{
+"email": "uateamwear@iscsport.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:55",
+"name": "International Sports Clothing",
+"domain": "iscsport.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "customerservice@iscsport.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:55",
+"name": "International Sports Clothing",
+"domain": "iscsport.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@uniloc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:13:58",
+"name": "Uniloc",
+"domain": "uniloc.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "enquiries@pcfa.org.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:14:04",
+"name": "Prostate Cancer Foundation of Australia",
+"domain": "pcfa.org.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "nursing@pcfa.org.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:14:04",
+"name": "Prostate Cancer Foundation of Australia",
+"domain": "pcfa.org.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@senexenergy.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:14:05",
+"name": "Senex Energy Limited",
+"domain": "senexenergy.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@nnooo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:14:11",
+"name": "Nnooo",
+"domain": "nnooo.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@invocare.com.au",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T06:14:12",
+"name": "Invocare Limited",
+"domain": "invocare.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@oneflare.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:14:17",
+"name": "Oneflare",
+"domain": "oneflare.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@sportsbet.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:14:19",
+"name": "Sportsbet",
+"domain": "sportsbet.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@ozspy.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:14:32",
+"name": "OzSpy",
+"domain": "ozspy.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@flexicar.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:14:52",
+"name": "Flexicar",
+"domain": "flexicar.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "globalgraduate.rhc@ramsayhealth.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T06:14:52",
+"name": "Ramsay Health Care",
+"domain": "ramsayhealth.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "schoolimprovement@acer.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:00",
+"name": "ACER",
+"domain": "acer.org",
+"co_source": "wikidata",
+"city": "Camberwell, Australia"
+},
+{
+"email": "careers@theiconic.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:03",
+"name": "The Iconic",
+"domain": "theiconic.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@godfreyhirst.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:05",
+"name": "Godfrey Hirst Carpets",
+"domain": "godfreyhirst.com",
+"co_source": "wikidata",
+"city": "Geelong, Australia"
+},
+{
+"email": "careers@qcoal.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:12",
+"name": "QCoal",
+"domain": "qcoal.com.au",
+"co_source": "wikidata",
+"city": "Brisbane, Australia"
+},
+{
+"email": "wine@driftwoodwines.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:14",
+"name": "Driftwood Estate",
+"domain": "driftwoodwines.com.au",
+"co_source": "wikidata",
+"city": "Wilyabrup, Australia"
+},
+{
+"email": "careers@nickscali.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:15",
+"name": "Nick Scali Furniture",
+"domain": "nickscali.com.au",
+"co_source": "wikidata",
+"city": "Lidcombe, Australia"
+},
+{
+"email": "info@shine.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:17",
+"name": "Shine Lawyers",
+"domain": "shine.com.au",
+"co_source": "wikidata",
+"city": "Brisbane, Australia"
+},
+{
+"email": "careers@sybiz.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:19",
+"name": "Sybiz Software Pty Ltd",
+"domain": "sybiz.com",
+"co_source": "wikidata",
+"city": "Adelaide, Australia"
+},
+{
+"email": "careers@strattonfinance.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:26",
+"name": "Stratton Finance",
+"domain": "strattonfinance.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@smartsparrow.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:43",
+"name": "Smart Sparrow",
+"domain": "smartsparrow.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@meriton.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:44",
+"name": "Meriton",
+"domain": "meriton.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "nghome@kleenheat.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:47",
+"name": "Kleenheat Gas",
+"domain": "kleenheat.com.au",
+"co_source": "wikidata",
+"city": "Perth, Australia"
+},
+{
+"email": "careers@wineaustralia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:47",
+"name": "Wine Australia",
+"domain": "wineaustralia.com",
+"co_source": "wikidata",
+"city": "Adelaide, Australia"
+},
+{
+"email": "tastingroom@millbrook.wine",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:57",
+"name": "Millbrook Winery",
+"domain": "millbrook.wine",
+"co_source": "wikidata",
+"city": "Jarrahdale, Australia"
+},
+{
+"email": "restaurant@millbrook.wine",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:15:57",
+"name": "Millbrook Winery",
+"domain": "millbrook.wine",
+"co_source": "wikidata",
+"city": "Jarrahdale, Australia"
+},
+{
+"email": "careers@camillaandmarc.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T06:16:17",
+"name": "Camilla and Marc",
+"domain": "camillaandmarc.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@anguscoote.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:16:20",
+"name": "Angus & Coote",
+"domain": "anguscoote.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "talent@huonaqua.com.au",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T06:16:37",
+"name": "Huon Aquaculture",
+"domain": "huonaqua.com.au",
+"co_source": "wikidata",
+"city": "Dover, Australia"
+},
+{
+"email": "huonaqua@huonaqua.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:16:37",
+"name": "Huon Aquaculture",
+"domain": "huonaqua.com.au",
+"co_source": "wikidata",
+"city": "Dover, Australia"
+},
+{
+"email": "careers@jumbuckpastoral.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:16:41",
+"name": "Jumbuck Pastoral Company",
+"domain": "jumbuckpastoral.com",
+"co_source": "wikidata",
+"city": "Adelaide, Australia"
+},
+{
+"email": "careers@smallworldsocial.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:16:42",
+"name": "Google Glass breastfeeding app trial",
+"domain": "smallworldsocial.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@smithbrookwines.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:16:54",
+"name": "Smithbrook Wines",
+"domain": "smithbrookwines.com.au",
+"co_source": "wikidata",
+"city": "Pemberton, Australia"
+},
+{
+"email": "careers@designcrowd.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:16:55",
+"name": "DesignCrowd",
+"domain": "designcrowd.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@conradgargett.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:16:56",
+"name": "Conrad Gargett Riddel Ancher Mortlock Woolley",
+"domain": "conradgargett.com.au",
+"co_source": "wikidata",
+"city": "Brisbane, Australia"
+},
+{
+"email": "wine@picardy.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:16:56",
+"name": "Picardy",
+"domain": "picardy.com.au",
+"co_source": "wikidata",
+"city": "Pemberton, Australia"
+},
+{
+"email": "harry@picardy.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:16:56",
+"name": "Picardy",
+"domain": "picardy.com.au",
+"co_source": "wikidata",
+"city": "Pemberton, Australia"
+},
+{
+"email": "careers@wisewine.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:17:05",
+"name": "Wise Wine",
+"domain": "wisewine.com.au",
+"co_source": "wikidata",
+"city": "Eagle Bay, Australia"
+},
+{
+"email": "scentregroupcareers@scentregroup.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T06:17:09",
+"name": "Scentre Group",
+"domain": "scentregroup.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@afcmma.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:17:16",
+"name": "Australian Fighting Championship",
+"domain": "afcmma.com.au",
+"co_source": "wikidata",
+"city": "Australia, Australia"
+},
+{
+"email": "careers@deepwoods.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:17:17",
+"name": "Deep Woods Estate",
+"domain": "deepwoods.com.au",
+"co_source": "wikidata",
+"city": "Yallingup, Australia"
+},
+{
+"email": "careers@salmat.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:17:18",
+"name": "Salmat",
+"domain": "salmat.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@aquila.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:17:19",
+"name": "Aquila Shoes",
+"domain": "aquila.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@mybudget.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:17:28",
+"name": "MyBudget",
+"domain": "mybudget.com.au",
+"co_source": "wikidata",
+"city": "Adelaide, Australia"
+},
+{
+"email": "isismill@isissugar.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T06:17:29",
+"name": "Isis Central Sugar Mill",
+"domain": "isissugar.com.au",
+"co_source": "wikidata",
+"city": "Childers, Australia"
+},
+{
+"email": "careers@fantasticfurniture.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:17:52",
+"name": "Fantastic Furniture",
+"domain": "fantasticfurniture.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@telechoice.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:17:53",
+"name": "TeleChoice",
+"domain": "telechoice.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@pieface.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:18:02",
+"name": "Pie Face",
+"domain": "pieface.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@hipages.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:18:03",
+"name": "Hipages Group",
+"domain": "hipages.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "info@alibaba.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:18:12",
+"name": "Ali Baba",
+"domain": "alibaba.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "enquiries@southerncrosstransit.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:18:17",
+"name": "Southern Cross Transit",
+"domain": "southerncrosstransit.com.au",
+"co_source": "wikidata",
+"city": "Karana Downs, Australia"
+},
+{
+"email": "careers@xblades.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:18:26",
+"name": "XBlades",
+"domain": "xblades.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@kasaustralia.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:18:36",
+"name": "KAS Australia",
+"domain": "kasaustralia.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@zambrero.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:18:38",
+"name": "Zambrero",
+"domain": "zambrero.co.nz",
+"co_source": "wikidata",
+"city": "Sydney Central Business District, Australia"
+},
+{
+"email": "careers@zambrero.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:18:39",
+"name": "Zambrero",
+"domain": "zambrero.co.uk",
+"co_source": "wikidata",
+"city": "Sydney Central Business District, Australia"
+},
+{
+"email": "careers@prouds.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:18:49",
+"name": "Prouds",
+"domain": "prouds.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@zambrero.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:18:52",
+"name": "Zambrero",
+"domain": "zambrero.com",
+"co_source": "wikidata",
+"city": "Sydney Central Business District, Australia"
+},
+{
+"email": "careers@bellpotter.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:18:58",
+"name": "Bell Potter",
+"domain": "bellpotter.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@redarc.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:19:03",
+"name": "Redarc Electronics",
+"domain": "redarc.com.au",
+"co_source": "wikidata",
+"city": "Lonsdale, Australia"
+},
+{
+"email": "careers@mi9.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:19:11",
+"name": "Mi9",
+"domain": "mi9.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@zambrero.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:19:16",
+"name": "Zambrero",
+"domain": "zambrero.ie",
+"co_source": "wikidata",
+"city": "Sydney Central Business District, Australia"
+},
+{
+"email": "careers@beteasy.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:19:16",
+"name": "BetEasy",
+"domain": "beteasy.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@rebelsport.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:19:22",
+"name": "Rebel",
+"domain": "rebelsport.com.au",
+"co_source": "wikidata",
+"city": "Silverwater, Australia"
+},
+{
+"email": "careers@longitude131.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:19:32",
+"name": "Longitude 131\u00b0",
+"domain": "longitude131.com.au",
+"co_source": "wikidata",
+"city": "Yulara, Australia"
+},
+{
+"email": "careers@zambrero.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:19:39",
+"name": "Zambrero",
+"domain": "zambrero.com.au",
+"co_source": "wikidata",
+"city": "Sydney Central Business District, Australia"
+},
+{
+"email": "careers@mrwhippy.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:19:40",
+"name": "Mr Whippy",
+"domain": "mrwhippy.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@stan.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:19:42",
+"name": "Stan",
+"domain": "stan.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@wallacebishop.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:19:49",
+"name": "Wallace Bishop",
+"domain": "wallacebishop.com.au",
+"co_source": "wikidata",
+"city": "Australia, Australia"
+},
+{
+"email": "enquiries@stockspot.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T06:19:57",
+"name": "Stockspot",
+"domain": "stockspot.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@sealinktravelgroup.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:20:01",
+"name": "SeaLink Travel Group",
+"domain": "sealinktravelgroup.com.au",
+"co_source": "wikidata",
+"city": "Adelaide, Australia"
+},
+{
+"email": "careers@johnholland.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:20:04",
+"name": "John Holland Group",
+"domain": "johnholland.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@big4.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:20:05",
+"name": "BIG4 Holiday Parks",
+"domain": "big4.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@spudshed.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:20:07",
+"name": "Spudshed",
+"domain": "spudshed.com.au",
+"co_source": "wikidata",
+"city": "Perth, Australia"
+},
+{
+"email": "careers@transdevsydney.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T06:20:08",
+"name": "Transdev Sydney Light Rail",
+"domain": "transdevsydney.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
 }
 ]
 }
