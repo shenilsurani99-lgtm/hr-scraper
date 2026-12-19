@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T16:01:01",
+"updated": "2026-12-19T16:15:30",
 "stats": {
-"companies": 37556,
+"companies": 37593,
 "waiting_to_search": 0,
-"no_email": 3358,
-"with_email": 34045
+"no_email": 3359,
+"with_email": 34081
 },
 "contacts": [
 {
@@ -387906,6 +387906,426 @@
 "domain": "zorqelisai.com",
 "co_source": "wikidata",
 "city": "India"
+},
+{
+"email": "hello@speechmatics.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T16:02:46",
+"name": "Speechmatics",
+"domain": "speechmatics.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@classroom365.co.uk",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:08",
+"name": "Classroom365",
+"domain": "classroom365.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "office@classroom365.co.uk",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:08",
+"name": "Classroom365",
+"domain": "classroom365.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@itoworld.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:11",
+"name": "Ito World",
+"domain": "itoworld.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@landclan.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:13",
+"name": "LandClan",
+"domain": "landclan.com",
+"co_source": "wikidata",
+"city": "Gerrards Cross, United Kingdom"
+},
+{
+"email": "recruitment@nurseflex.co.uk",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:17",
+"name": "NurseFlex",
+"domain": "nurseflex.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "hello@nurseflex.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:17",
+"name": "NurseFlex",
+"domain": "nurseflex.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@riovic.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:36",
+"name": "Riovic",
+"domain": "riovic.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@museophile.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:44",
+"name": "Museophile Limited",
+"domain": "museophile.com",
+"co_source": "wikidata",
+"city": "Oxford, United Kingdom"
+},
+{
+"email": "info@legislate.tech",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:45",
+"name": "Legislate Technologies Limited",
+"domain": "legislate.tech",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "collective@metamute.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:49",
+"name": "Mute Publishing",
+"domain": "metamute.org",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "services@metamute.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:49",
+"name": "Mute Publishing",
+"domain": "metamute.org",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@virti.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:52",
+"name": "Virti",
+"domain": "virti.com",
+"co_source": "wikidata",
+"city": "Bristol, United Kingdom"
+},
+{
+"email": "careers@financegpt.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:53",
+"name": "FinanceGPT",
+"domain": "financegpt.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "info@twinkl.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:53",
+"name": "Twinkl",
+"domain": "twinkl.co.uk",
+"co_source": "wikidata",
+"city": "Wollongong, United Kingdom"
+},
+{
+"email": "info@tg0.co.uk",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:53",
+"name": "TG0",
+"domain": "tg0.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@lightyear.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:53",
+"name": "Lightyear",
+"domain": "lightyear.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@leadforensics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:56",
+"name": "Lead Forensics",
+"domain": "leadforensics.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@scrums.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:57",
+"name": "Scrums.com",
+"domain": "scrums.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "hello@scrums.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:57",
+"name": "Scrums.com",
+"domain": "scrums.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "uk@mapp.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:58",
+"name": "Mapp Digital UK Ltd.",
+"domain": "mapp.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "americas@mapp.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:58",
+"name": "Mapp Digital UK Ltd.",
+"domain": "mapp.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "help@payfit.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:59",
+"name": "PayFit",
+"domain": "payfit.com",
+"co_source": "wikidata",
+"city": "Paris, United Kingdom"
+},
+{
+"email": "hr@solar-digital.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:59",
+"name": "Solar Digital",
+"domain": "solar-digital.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "coop@solar-digital.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:03:59",
+"name": "Solar Digital",
+"domain": "solar-digital.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@financegptlabs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:04:01",
+"name": "FinanceGPT",
+"domain": "financegptlabs.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@carenowlivein.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:04:17",
+"name": "CareNow Live-In",
+"domain": "carenowlivein.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@tribeproject.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:04:20",
+"name": "The Tribe Project",
+"domain": "tribeproject.org",
+"co_source": "wikidata",
+"city": "Telford, United Kingdom"
+},
+{
+"email": "play@joa.live",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T16:04:35",
+"name": "JOA",
+"domain": "joa.live",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@careabode.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:04:36",
+"name": "CareAbode",
+"domain": "careabode.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "blacklion@melanized.co.uk",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T16:04:37",
+"name": "Melanized Limited",
+"domain": "melanized.co.uk",
+"co_source": "wikidata",
+"city": "Coventry, United Kingdom"
+},
+{
+"email": "careers@materialnetwork.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:04:37",
+"name": "Material Network",
+"domain": "materialnetwork.com",
+"co_source": "wikidata",
+"city": "Weybridge, United Kingdom"
+},
+{
+"email": "ontheradar@sonarit.co.uk",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T16:04:40",
+"name": "Sonar IT Services",
+"domain": "sonarit.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@carziqo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:04:53",
+"name": "Carziqo",
+"domain": "carziqo.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "hello@totem.systems",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:04:55",
+"name": "Chaahk Limited",
+"domain": "totem.systems",
+"co_source": "wikidata",
+"city": "Salisbury, United Kingdom"
+},
+{
+"email": "careers@ably.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:04:55",
+"name": "Ably",
+"domain": "ably.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@settlin.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:04:56",
+"name": "Settlin",
+"domain": "settlin.io",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "contact@xerotech.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:04:58",
+"name": "XEROTECH AI",
+"domain": "xerotech.io",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "contact@merchi.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:05:22",
+"name": "merchi.ai",
+"domain": "merchi.ai",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "consult@niranexus.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:05:24",
+"name": "NiraNexus Ltd",
+"domain": "niranexus.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@modelmole.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:05:28",
+"name": "ModelMole",
+"domain": "modelmole.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@lonsys.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:05:29",
+"name": "London Systems",
+"domain": "lonsys.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
 }
 ]
 }
