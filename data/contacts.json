@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T05:04:14",
+"updated": "2026-12-19T05:19:25",
 "stats": {
-"companies": 33407,
-"waiting_to_search": 0,
-"no_email": 3035,
-"with_email": 30235
+"companies": 35884,
+"waiting_to_search": 2434,
+"no_email": 3044,
+"with_email": 30269
 },
 "contacts": [
 {
@@ -343636,6 +343636,426 @@
 "domain": "defysecurity.com",
 "co_source": "ats:ashby",
 "city": "United States"
+},
+{
+"email": "tactics@umbro.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T05:15:43",
+"name": "Umbro",
+"domain": "umbro.com",
+"co_source": "wikidata",
+"city": "Manchester, Australia"
+},
+{
+"email": "earlycareers@lendlease.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T05:16:28",
+"name": "Lendlease",
+"domain": "lendlease.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "globalsupplychain@lendlease.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:16:28",
+"name": "Lendlease",
+"domain": "lendlease.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@qbe.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:16:38",
+"name": "QBE Insurance",
+"domain": "qbe.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@bhp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:16:40",
+"name": "BHP Group",
+"domain": "bhp.com",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@agl.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:16:41",
+"name": "AGL Energy",
+"domain": "agl.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@aquariusplatinum.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:06",
+"name": "Aquarius Platinum",
+"domain": "aquariusplatinum.com",
+"co_source": "wikidata",
+"city": "Hamilton, Australia"
+},
+{
+"email": "careers@ansell.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:12",
+"name": "Ansell",
+"domain": "ansell.com",
+"co_source": "wikidata",
+"city": "City of Yarra, Australia"
+},
+{
+"email": "bondholdercommunications@computershare.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:14",
+"name": "Computershare",
+"domain": "computershare.com",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "jobsrexgroup@rex.com.au",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:15",
+"name": "Rex Airlines",
+"domain": "rex.com.au",
+"co_source": "wikidata",
+"city": "Mascot, Australia"
+},
+{
+"email": "marketing@rex.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:15",
+"name": "Rex Airlines",
+"domain": "rex.com.au",
+"co_source": "wikidata",
+"city": "Mascot, Australia"
+},
+{
+"email": "careers@commbank.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:19",
+"name": "Commonwealth Bank",
+"domain": "commbank.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "investorrelations@brambles.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:20",
+"name": "Brambles Limited",
+"domain": "brambles.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "businessflyer@virginaustralia.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:21",
+"name": "Virgin Australia Regional Airlines",
+"domain": "virginaustralia.com",
+"co_source": "wikidata",
+"city": "Perth, Australia"
+},
+{
+"email": "federal.government@virginaustralia.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:21",
+"name": "Virgin Australia Regional Airlines",
+"domain": "virginaustralia.com",
+"co_source": "wikidata",
+"city": "Perth, Australia"
+},
+{
+"email": "shares@amp.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:26",
+"name": "AMP Limited",
+"domain": "amp.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "ampsuper@amp.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:26",
+"name": "AMP Limited",
+"domain": "amp.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "wholesale@akubra.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:27",
+"name": "Akubra",
+"domain": "akubra.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "online@akubra.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:27",
+"name": "Akubra",
+"domain": "akubra.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "aria.mail@aria.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:27",
+"name": "Australian Recording Industry Association",
+"domain": "aria.com.au",
+"co_source": "wikidata",
+"city": "Australia, Australia"
+},
+{
+"email": "charts.mail@aria.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:27",
+"name": "Australian Recording Industry Association",
+"domain": "aria.com.au",
+"co_source": "wikidata",
+"city": "Australia, Australia"
+},
+{
+"email": "careers@telstra.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:30",
+"name": "Telstra",
+"domain": "telstra.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@anz.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:32",
+"name": "Australia and New Zealand Banking Group",
+"domain": "anz.co.nz",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@ozminerals.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:33",
+"name": "OZ Minerals",
+"domain": "ozminerals.com",
+"co_source": "wikidata",
+"city": "Adelaide, Australia"
+},
+{
+"email": "community.partnerships@actewagl.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:34",
+"name": "ActewAGL",
+"domain": "actewagl.com.au",
+"co_source": "wikidata",
+"city": "Canberra, Australia"
+},
+{
+"email": "creative@aussiebum.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:49",
+"name": "aussieBum",
+"domain": "aussiebum.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "model@aussiebum.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:17:49",
+"name": "aussieBum",
+"domain": "aussiebum.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@originenergy.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:18:19",
+"name": "Origin Energy",
+"domain": "originenergy.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@optus.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:18:19",
+"name": "Optus",
+"domain": "optus.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@rode.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:18:27",
+"name": "R\u00f8de Microphones",
+"domain": "rode.com",
+"co_source": "wikidata",
+"city": "Silverwater, Australia"
+},
+{
+"email": "careers@asx.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:18:27",
+"name": "Australian Securities Exchange",
+"domain": "asx.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "careers@csl.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:18:29",
+"name": "CSL Limited",
+"domain": "csl.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@nufarm.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:18:31",
+"name": "Nufarm",
+"domain": "nufarm.com",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@newcrest.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:18:56",
+"name": "Newcrest Mining",
+"domain": "newcrest.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@bolwell.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:18:58",
+"name": "Bolwell",
+"domain": "bolwell.com",
+"co_source": "wikidata",
+"city": "Mordialloc, Australia"
+},
+{
+"email": "careers@santos.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:18:59",
+"name": "Santos",
+"domain": "santos.com",
+"co_source": "wikidata",
+"city": "Adelaide, Australia"
+},
+{
+"email": "debt@wesfarmers.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:19:14",
+"name": "Wesfarmers",
+"domain": "wesfarmers.com.au",
+"co_source": "wikidata",
+"city": "Perth, Australia"
+},
+{
+"email": "info@wesfarmers.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T05:19:14",
+"name": "Wesfarmers",
+"domain": "wesfarmers.com.au",
+"co_source": "wikidata",
+"city": "Perth, Australia"
+},
+{
+"email": "careers@bluescope.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:19:14",
+"name": "BlueScope Steel",
+"domain": "bluescope.com",
+"co_source": "wikidata",
+"city": "120 Collins Street, Australia"
+},
+{
+"email": "careers@fastmail.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:19:14",
+"name": "Fastmail",
+"domain": "fastmail.com",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
+},
+{
+"email": "careers@incat.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:19:20",
+"name": "Incat",
+"domain": "incat.com.au",
+"co_source": "wikidata",
+"city": "Hobart, Australia"
+},
+{
+"email": "careers@chep.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T05:19:21",
+"name": "CHEP",
+"domain": "chep.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
 }
 ]
 }
