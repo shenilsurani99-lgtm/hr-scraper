@@ -177,7 +177,9 @@ def tick(n=3):
     """Search emails for the next `n` new companies."""
     with db.conn() as c:
         rows = c.execute("SELECT * FROM companies WHERE status='new' ORDER BY "
-                         "CASE WHEN source LIKE 'ats:%' THEN 0 ELSE 1 END, id LIMIT ?", (n,)).fetchall()
+                         "CASE WHEN city LIKE '%India%' OR city LIKE '%United Kingdom%' OR city LIKE '%Germany%' OR city LIKE '%Australia%' "
+            "OR city LIKE '%New Zealand%' OR domain LIKE '%.in' OR domain LIKE '%.uk' OR domain LIKE '%.de' OR domain LIKE '%.au' OR domain LIKE '%.nz' THEN 0 ELSE 1 END, "
+            "CASE WHEN source LIKE 'ats:%' THEN 0 ELSE 1 END, id LIMIT ?", (n,)).fetchall()
     for co in rows:
         try:
             found = find_for(co)
@@ -214,6 +216,8 @@ def run_parallel(deadline, workers=16):
     with db.conn() as c:
         queue = [dict(r) for r in c.execute(
             "SELECT * FROM companies WHERE status='new' ORDER BY "
+            "CASE WHEN city LIKE '%India%' OR city LIKE '%United Kingdom%' OR city LIKE '%Germany%' OR city LIKE '%Australia%' "
+            "OR city LIKE '%New Zealand%' OR domain LIKE '%.in' OR domain LIKE '%.uk' OR domain LIKE '%.de' OR domain LIKE '%.au' OR domain LIKE '%.nz' THEN 0 ELSE 1 END, "
             "CASE WHEN source LIKE 'ats:%' THEN 0 ELSE 1 END, id LIMIT 2000").fetchall()]
     stats = [0, 0]
 

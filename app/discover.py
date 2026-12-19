@@ -259,10 +259,8 @@ def import_lists():
 # ---------- Wikidata: the open, community-checked database behind Wikipedia ----------
 # Real registered companies with an official website, still operating, per country.
 # One country per weekly slot so each query stays small and reliable.
-WD_COUNTRIES = [("Q668", "India"), ("Q668", "India"), ("Q30", "United States"), ("Q145", "United Kingdom"),
-                ("Q183", "Germany"), ("Q16", "Canada"), ("Q408", "Australia"), ("Q334", "Singapore"),
-                ("Q878", "United Arab Emirates"), ("Q55", "Netherlands"), ("Q27", "Ireland"), ("Q142", "France"),
-                ("Q34", "Sweden"), ("Q39", "Switzerland")]
+# Focus markets: India, UK, Germany, Australia, New Zealand (equal turns).
+WD_COUNTRIES = [("Q668", "India"), ("Q145", "United Kingdom"), ("Q183", "Germany"), ("Q408", "Australia"), ("Q664", "New Zealand")]
 WD_TYPES = "wd:Q4830453 wd:Q783794 wd:Q6881511 wd:Q891723 wd:Q18388277 wd:Q1589009 wd:Q21980538"
 WD_Q = """SELECT ?c ?cLabel ?site (SAMPLE(?hqL) AS ?hq) WHERE {
   VALUES ?t { %s } ?c wdt:P31 ?t; wdt:P17 wd:%s; wdt:P856 ?site; rdfs:label ?cLabel. FILTER(LANG(?cLabel)="en")
@@ -272,7 +270,7 @@ WD_Q = """SELECT ?c ?cLabel ?site (SAMPLE(?hqL) AS ?hq) WHERE {
 
 def import_wikidata():
     """Every few hours, pull one country's companies from Wikidata (rotating; India twice per cycle)."""
-    if not _due("wd_last", hours=4):
+    if not _due("wd_last", hours=2):
         return 0
     db.kv_set("wd_last", db.now())
     i = int(db.kv_get("wd_i") or 0)
