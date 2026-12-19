@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T11:50:17",
+"updated": "2026-12-19T12:05:26",
 "stats": {
-"companies": 36593,
-"waiting_to_search": 83,
-"no_email": 3265,
-"with_email": 33092
+"companies": 36658,
+"waiting_to_search": 16,
+"no_email": 3272,
+"with_email": 33217
 },
 "contacts": [
 {
@@ -376426,6 +376426,1596 @@
 "domain": "doehle-assekuranz.de",
 "co_source": "wikidata",
 "city": "Hamburg, Germany"
+},
+{
+"email": "talent@stark-defence.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T11:50:23",
+"name": "STARK",
+"domain": "stark-defence.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "contact@stark-defence.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:50:23",
+"name": "STARK",
+"domain": "stark-defence.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "info@jan-kath.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T11:51:00",
+"name": "Jan Kath Design",
+"domain": "jan-kath.com",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "gabyherzog@jan-kath.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T11:51:00",
+"name": "Jan Kath Design",
+"domain": "jan-kath.com",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "careers@playparc.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:51:24",
+"name": "PLAYPARC GmbH",
+"domain": "playparc.de",
+"co_source": "wikidata",
+"city": "Bad Driburg, Germany"
+},
+{
+"email": "careers@streamerzone.gg",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:02",
+"name": "Streamerzone.gg",
+"domain": "streamerzone.gg",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "careers@atlogis.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:06",
+"name": "ATLOGIS",
+"domain": "atlogis.de",
+"co_source": "wikidata",
+"city": "G\u00fctersloh, Germany"
+},
+{
+"email": "info@imovis.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:07",
+"name": "Imovis GmbH",
+"domain": "imovis.de",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "vertrieb@imovis.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:07",
+"name": "Imovis GmbH",
+"domain": "imovis.de",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "careers@suedblick.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:07",
+"name": "S\u00fcdblick Augenzentren",
+"domain": "suedblick.de",
+"co_source": "wikidata",
+"city": "Friedberg, Germany"
+},
+{
+"email": "careers@luebke-wiedemann.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:07",
+"name": "L\u00fcbke + Wiedemann KG",
+"domain": "luebke-wiedemann.de",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "info@gak-textilrecycling.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:07",
+"name": "GAK Textilrecycling",
+"domain": "gak-textilrecycling.de",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@wir-sind-essbar.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:08",
+"name": "Terra Concordia",
+"domain": "wir-sind-essbar.org",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "info@sumaoptix.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:09",
+"name": "Sumaoptix GmbH",
+"domain": "sumaoptix.de",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "careers@kittl.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:09",
+"name": "Kittl",
+"domain": "kittl.com",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "kontakt@ergolutions.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:10",
+"name": "Ergolutions GmbH",
+"domain": "ergolutions.de",
+"co_source": "wikidata",
+"city": "Halver, Germany"
+},
+{
+"email": "careers@fachdidaktik.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:15",
+"name": "Gesellschaft f\u00fcr Fachdidaktik",
+"domain": "fachdidaktik.org",
+"co_source": "wikidata",
+"city": "Kiel, Germany"
+},
+{
+"email": "careers@zeppelin-systems.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:15",
+"name": "Zeppelin Systems",
+"domain": "zeppelin-systems.com",
+"co_source": "wikidata",
+"city": "Friedrichshafen, Germany"
+},
+{
+"email": "careers@silbermann.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:19",
+"name": "Gottfried Silbermann Society",
+"domain": "silbermann.org",
+"co_source": "wikidata",
+"city": "Freiberg, Germany"
+},
+{
+"email": "info@raymedix.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:46",
+"name": "RayMedix",
+"domain": "raymedix.de",
+"co_source": "wikidata",
+"city": "Krefeld, Germany"
+},
+{
+"email": "contact@pleias.fr",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:50",
+"name": "Pleias",
+"domain": "pleias.fr",
+"co_source": "wikidata",
+"city": "Paris, Germany"
+},
+{
+"email": "ivan@pleias.fr",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:50",
+"name": "Pleias",
+"domain": "pleias.fr",
+"co_source": "wikidata",
+"city": "Paris, Germany"
+},
+{
+"email": "info@bikeexchange.nl",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:56",
+"name": "BikeExchange DE Vertriebs GmbH",
+"domain": "bikeexchange.nl",
+"co_source": "wikidata",
+"city": "W\u00fcrzburg, Germany"
+},
+{
+"email": "info@bikeexchange.be",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T11:52:57",
+"name": "BikeExchange DE Vertriebs GmbH",
+"domain": "bikeexchange.be",
+"co_source": "wikidata",
+"city": "W\u00fcrzburg, Germany"
+},
+{
+"email": "bewerbung@lvdigital.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:53:11",
+"name": "LV digital GmbH",
+"domain": "lvdigital.de",
+"co_source": "wikidata",
+"city": "M\u00fcnster, Germany"
+},
+{
+"email": "recruitment@releaf.co.uk",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T11:53:18",
+"name": "Releaf DE",
+"domain": "releaf.co.uk",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "investors@releaf.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:53:18",
+"name": "Releaf DE",
+"domain": "releaf.co.uk",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "careers@boilr.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:53:44",
+"name": "boilr",
+"domain": "boilr.ai",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@alko-tech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:53:46",
+"name": "AL-KO Kober Vehicle Technology",
+"domain": "alko-tech.com",
+"co_source": "wikidata",
+"city": "Bavaria, Germany"
+},
+{
+"email": "info@sigma-laser.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T11:53:49",
+"name": "Sigma Laser GmbH",
+"domain": "sigma-laser.com",
+"co_source": "wikidata",
+"city": "Hanau, Germany"
+},
+{
+"email": "mail@padberg-projektbau.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:53:52",
+"name": "Padberg Projektbau GmbH",
+"domain": "padberg-projektbau.de",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "info@bikeexchange.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:53:53",
+"name": "BikeExchange DE Vertriebs GmbH",
+"domain": "bikeexchange.de",
+"co_source": "wikidata",
+"city": "W\u00fcrzburg, Germany"
+},
+{
+"email": "careers@nena-celeste.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:53:55",
+"name": "Nena Celeste UG",
+"domain": "nena-celeste.com",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "careers@edenred.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:53:57",
+"name": "Edenred Germany GmbH",
+"domain": "edenred.de",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "blog@alh.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:54:01",
+"name": "ALH Group",
+"domain": "alh.de",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "careers@bikeexchange.at",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:54:01",
+"name": "BikeExchange DE Vertriebs GmbH",
+"domain": "bikeexchange.at",
+"co_source": "wikidata",
+"city": "W\u00fcrzburg, Germany"
+},
+{
+"email": "info@pfando.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:54:04",
+"name": "Pfando's cash & drive GmbH",
+"domain": "pfando.de",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@als-box-opening.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:54:12",
+"name": "ALS Box Opening GmbH",
+"domain": "als-box-opening.com",
+"co_source": "wikidata",
+"city": "Deidesheim, Germany"
+},
+{
+"email": "info@icespacestudios.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:54:15",
+"name": "Ice Space Studios",
+"domain": "icespacestudios.de",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "hr@bs-systeme.de",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T11:54:18",
+"name": "BS-Systeme GmbH",
+"domain": "bs-systeme.de",
+"co_source": "wikidata",
+"city": "Zorneding, Germany"
+},
+{
+"email": "babel@bs-systeme.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:54:18",
+"name": "BS-Systeme GmbH",
+"domain": "bs-systeme.de",
+"co_source": "wikidata",
+"city": "Zorneding, Germany"
+},
+{
+"email": "careers@kopierpapier.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:54:25",
+"name": "Kopierpapier DE GmbH",
+"domain": "kopierpapier.de",
+"co_source": "wikidata",
+"city": "Lindau, Germany"
+},
+{
+"email": "careers@bzt-shop.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:54:36",
+"name": "BZT Maschinenbau GmbH",
+"domain": "bzt-shop.de",
+"co_source": "wikidata",
+"city": "Leopoldsh\u00f6he, Germany"
+},
+{
+"email": "info@malo7.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:54:38",
+"name": "Malo 7 GmbH",
+"domain": "malo7.com",
+"co_source": "wikidata",
+"city": "Schwetzingen, Germany"
+},
+{
+"email": "careers@nexuswelt.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:54:53",
+"name": "Nexuswelt",
+"domain": "nexuswelt.com",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "careers@techbehemoths.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:54:53",
+"name": "TechBehemoths Awards",
+"domain": "techbehemoths.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@zasta.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:54:55",
+"name": "Zasta GmbH",
+"domain": "zasta.de",
+"co_source": "wikidata",
+"city": "Rostock, Germany"
+},
+{
+"email": "careers@krups-automation.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:55:30",
+"name": "KRUPS Automation GmbH",
+"domain": "krups-automation.com",
+"co_source": "wikidata",
+"city": "Dernbach, Germany"
+},
+{
+"email": "careers@nautigo-bootsschule.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:55:34",
+"name": "Nautigo Boating School",
+"domain": "nautigo-bootsschule.de",
+"co_source": "wikidata",
+"city": "Monheim am Rhein, Germany"
+},
+{
+"email": "careers@kontist.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:55:38",
+"name": "Shine Germany GmbH",
+"domain": "kontist.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "info@selfkea.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:55:42",
+"name": "Selfkea",
+"domain": "selfkea.de",
+"co_source": "wikidata",
+"city": "Bremen, Germany"
+},
+{
+"email": "careers@express-umzugsservice.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:55:42",
+"name": "Express Umzugsservice GmbH",
+"domain": "express-umzugsservice.de",
+"co_source": "wikidata",
+"city": "Puchheim, Germany"
+},
+{
+"email": "info@gebaeudereinigungbayern-sued.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:55:56",
+"name": "Geb\u00e4udereinigung bayern S\u00fcd GmbH",
+"domain": "gebaeudereinigungbayern-sued.de",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "info@rillsoft.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:55:58",
+"name": "Rillsoft GmbH",
+"domain": "rillsoft.de",
+"co_source": "wikidata",
+"city": "Leonberg, Germany"
+},
+{
+"email": "info@bropack.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:56:04",
+"name": "BROPACK Bronner Packmittel GmbH",
+"domain": "bropack.de",
+"co_source": "wikidata",
+"city": "Dornhan, Germany"
+},
+{
+"email": "info@aabbus-bildung.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:56:05",
+"name": "AABBUS GmbH",
+"domain": "aabbus-bildung.de",
+"co_source": "wikidata",
+"city": "Leverkusen, Germany"
+},
+{
+"email": "info@curativo-pflegedienst.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:56:07",
+"name": "Curativo GmbH",
+"domain": "curativo-pflegedienst.de",
+"co_source": "wikidata",
+"city": "Leipzig, Germany"
+},
+{
+"email": "jobs@headfound.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T11:56:08",
+"name": "HEADFOUND GmbH",
+"domain": "headfound.com",
+"co_source": "wikidata",
+"city": "Cologne, Germany"
+},
+{
+"email": "hi@headfound.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:56:08",
+"name": "HEADFOUND GmbH",
+"domain": "headfound.com",
+"co_source": "wikidata",
+"city": "Cologne, Germany"
+},
+{
+"email": "job@navelrobotics.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T11:56:21",
+"name": "navel robotics",
+"domain": "navelrobotics.com",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "info@navelrobotics.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:56:21",
+"name": "navel robotics",
+"domain": "navelrobotics.com",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "handel@ananda.gmbh",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T11:56:48",
+"name": "Ananda GmbH",
+"domain": "ananda.gmbh",
+"co_source": "wikidata",
+"city": "Karlsruhe, Germany"
+},
+{
+"email": "bewerbung@ananda.gmbh",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T11:56:48",
+"name": "Ananda GmbH",
+"domain": "ananda.gmbh",
+"co_source": "wikidata",
+"city": "Karlsruhe, Germany"
+},
+{
+"email": "kontakt@hustled.gg",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T11:56:52",
+"name": "Hustled",
+"domain": "hustled.gg",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "pamabu@hustled.gg",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T11:56:52",
+"name": "Hustled",
+"domain": "hustled.gg",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "careers@solarcraft.eu",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:07",
+"name": "SOLARCRAFT GmbH",
+"domain": "solarcraft.eu",
+"co_source": "wikidata",
+"city": "Karlsruhe, Germany"
+},
+{
+"email": "careers@ekstatischmedia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:09",
+"name": "Ekstatisch Media",
+"domain": "ekstatischmedia.com",
+"co_source": "wikidata",
+"city": "Mannheim, Germany"
+},
+{
+"email": "careers@inno-one.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:14",
+"name": "Inno ONE",
+"domain": "inno-one.de",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "ir@mountain-alliance.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:44",
+"name": "Mountain Alliance AG",
+"domain": "mountain-alliance.de",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "info@fundation.one",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:47",
+"name": "Fundation GmbH",
+"domain": "fundation.one",
+"co_source": "wikidata",
+"city": "Cologne, Germany"
+},
+{
+"email": "careers@floricore.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:49",
+"name": "FloriCore Software UG",
+"domain": "floricore.de",
+"co_source": "wikidata",
+"city": "Eggolsheim, Germany"
+},
+{
+"email": "info@hagemeister.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:49",
+"name": "Hagemeister",
+"domain": "hagemeister.de",
+"co_source": "wikidata",
+"city": "Nottuln, Germany"
+},
+{
+"email": "produktberatung@hagemeister.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:49",
+"name": "Hagemeister",
+"domain": "hagemeister.de",
+"co_source": "wikidata",
+"city": "Nottuln, Germany"
+},
+{
+"email": "info@process-science.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:51",
+"name": "Process.Science",
+"domain": "process-science.com",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "bs@process-science.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:51",
+"name": "Process.Science",
+"domain": "process-science.com",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "info@hantech.eu",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:51",
+"name": "HANTECH GmbH",
+"domain": "hantech.eu",
+"co_source": "wikidata",
+"city": "Karlsruhe, Germany"
+},
+{
+"email": "info@wertico.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:52",
+"name": "Wertico",
+"domain": "wertico.de",
+"co_source": "wikidata",
+"city": "Schwerte, Germany"
+},
+{
+"email": "contact@flustix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:52",
+"name": "flustix",
+"domain": "flustix.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "k.schaumann@flustix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:52",
+"name": "flustix",
+"domain": "flustix.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "info@actec.eu",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:55",
+"name": "AC TEC GmbH",
+"domain": "actec.eu",
+"co_source": "wikidata",
+"city": "Karlsruhe, Germany"
+},
+{
+"email": "datenschutz@actec.eu",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:57:55",
+"name": "AC TEC GmbH",
+"domain": "actec.eu",
+"co_source": "wikidata",
+"city": "Karlsruhe, Germany"
+},
+{
+"email": "projekt@wallround.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:58:02",
+"name": "Wallround",
+"domain": "wallround.de",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "l.steinhilber@wallround.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:58:02",
+"name": "Wallround",
+"domain": "wallround.de",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@shirtinator.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:58:05",
+"name": "Shirtinator AG",
+"domain": "shirtinator.de",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "jobs@osteopathiewerkstatt.de",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T11:58:16",
+"name": "OsteopathieWerkstatt",
+"domain": "osteopathiewerkstatt.de",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "info@osteopathiewerkstatt.de",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T11:58:16",
+"name": "OsteopathieWerkstatt",
+"domain": "osteopathiewerkstatt.de",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "info@easysteuern.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:58:29",
+"name": "Better Accounting Solutions GmbH",
+"domain": "easysteuern.com",
+"co_source": "wikidata",
+"city": "Mainz, Germany"
+},
+{
+"email": "careers@innovalan.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:58:48",
+"name": "innovaLAN",
+"domain": "innovalan.de",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "gbk@gbk-ingelheim.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:58:50",
+"name": "GBK GmbH Global Regulatory Compliance",
+"domain": "gbk-ingelheim.de",
+"co_source": "wikidata",
+"city": "Ingelheim am Rhein, Germany"
+},
+{
+"email": "hello@a-n-a.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:58:51",
+"name": "TRICIA JONES GmbH",
+"domain": "a-n-a.com",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "contact@ridergy.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:58:51",
+"name": "RiDERgy",
+"domain": "ridergy.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@berlin247.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:59:07",
+"name": "Berlin 24/7",
+"domain": "berlin247.net",
+"co_source": "wikidata",
+"city": "D\u00f6bbelin manor, Germany"
+},
+{
+"email": "careers@perschconsult.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:59:27",
+"name": "Persch Consult GmbH",
+"domain": "perschconsult.de",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "kontakt@on-geo.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:59:33",
+"name": "on-geo",
+"domain": "on-geo.de",
+"co_source": "wikidata",
+"city": "Erfurt, Germany"
+},
+{
+"email": "stefan.muench@on-geo.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:59:33",
+"name": "on-geo",
+"domain": "on-geo.de",
+"co_source": "wikidata",
+"city": "Erfurt, Germany"
+},
+{
+"email": "info@nova-succession.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T11:59:36",
+"name": "NOVA Succession GmbH",
+"domain": "nova-succession.de",
+"co_source": "wikidata",
+"city": "Celle, Germany"
+},
+{
+"email": "careers@infigenenergy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T11:59:38",
+"name": "Infigen Energy",
+"domain": "infigenenergy.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "recruitment@mercury.co.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T12:01:37",
+"name": "Mercury Energy",
+"domain": "mercury.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "david.higgins@ducoevents.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T12:01:38",
+"name": "Duco Events",
+"domain": "ducoevents.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "info@ducoevents.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:01:38",
+"name": "Duco Events",
+"domain": "ducoevents.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "trust@topenergy.co.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T12:01:39",
+"name": "Top Energy",
+"domain": "topenergy.co.nz",
+"co_source": "wikidata",
+"city": "Kerikeri, New Zealand"
+},
+{
+"email": "feedback@topenergy.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:01:39",
+"name": "Top Energy",
+"domain": "topenergy.co.nz",
+"co_source": "wikidata",
+"city": "Kerikeri, New Zealand"
+},
+{
+"email": "careers@panpac.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:01:56",
+"name": "Pan Pac Forest Products Ltd",
+"domain": "panpac.co.nz",
+"co_source": "wikidata",
+"city": "Napier, New Zealand"
+},
+{
+"email": "recruit@huffer.co.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:14",
+"name": "Huffer",
+"domain": "huffer.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "wholesale@huffer.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:14",
+"name": "Huffer",
+"domain": "huffer.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "wellington@bathurst.co.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:22",
+"name": "Bathurst Resources",
+"domain": "bathurst.co.nz",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "investor.relations@bathurst.co.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:22",
+"name": "Bathurst Resources",
+"domain": "bathurst.co.nz",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "careers@clearfoundation.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:33",
+"name": "ClearFoundation",
+"domain": "clearfoundation.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@mccashins.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:35",
+"name": "McCashins Brewery",
+"domain": "mccashins.co.nz",
+"co_source": "wikidata",
+"city": "Nelson, New Zealand"
+},
+{
+"email": "careers@freshchoice.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:40",
+"name": "FreshChoice",
+"domain": "freshchoice.co.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "locations@firstgas.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:41",
+"name": "First Gas",
+"domain": "firstgas.co.nz",
+"co_source": "wikidata",
+"city": "New Plymouth, New Zealand"
+},
+{
+"email": "connections@firstgas.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:41",
+"name": "First Gas",
+"domain": "firstgas.co.nz",
+"co_source": "wikidata",
+"city": "New Plymouth, New Zealand"
+},
+{
+"email": "administrator@northport.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:41",
+"name": "Northland Port",
+"domain": "northport.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "cargo@northport.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:41",
+"name": "Northland Port",
+"domain": "northport.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "taratahi@ravensdown.co.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:43",
+"name": "Ravensdown",
+"domain": "ravensdown.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "rata@ravensdown.co.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:43",
+"name": "Ravensdown",
+"domain": "ravensdown.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "info@millercreative.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:44",
+"name": "Miller Creative Group",
+"domain": "millercreative.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "dunedin@millercreative.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:44",
+"name": "Miller Creative Group",
+"domain": "millercreative.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "emma.brand@synlait.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:44",
+"name": "Synlait",
+"domain": "synlait.com",
+"co_source": "wikidata",
+"city": "Dunsandel, New Zealand"
+},
+{
+"email": "facilities@synlait.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:44",
+"name": "Synlait",
+"domain": "synlait.com",
+"co_source": "wikidata",
+"city": "Dunsandel, New Zealand"
+},
+{
+"email": "careers@2cheapcars.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:50",
+"name": "2 Cheap Cars",
+"domain": "2cheapcars.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@foursquare.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:53",
+"name": "Four Square",
+"domain": "foursquare.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@electrickiwi.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:54",
+"name": "Electric Kiwi",
+"domain": "electrickiwi.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "feedback@poal.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:55",
+"name": "Port of Auckland",
+"domain": "poal.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "customerservice@poal.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:55",
+"name": "Port of Auckland",
+"domain": "poal.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "jobs@syft.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:59",
+"name": "Syft Technologies",
+"domain": "syft.com",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "info@syft.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T12:02:59",
+"name": "Syft Technologies",
+"domain": "syft.com",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "careers@mckeown.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:03:02",
+"name": "McKeown Group",
+"domain": "mckeown.co.nz",
+"co_source": "wikidata",
+"city": "Oamaru, New Zealand"
+},
+{
+"email": "people@amisfield.co.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T12:03:02",
+"name": "Amisfield Wines",
+"domain": "amisfield.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "restaurant@amisfield.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:03:02",
+"name": "Amisfield Wines",
+"domain": "amisfield.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "kylie@runawayplay.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T12:03:21",
+"name": "Runaway Play",
+"domain": "runawayplay.com",
+"co_source": "wikidata",
+"city": "Dunedin, New Zealand"
+},
+{
+"email": "info@haumaruhousing.co.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T12:03:24",
+"name": "Haumaru Housing",
+"domain": "haumaruhousing.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "janice.sanders@haumaruhousing.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:03:24",
+"name": "Haumaru Housing",
+"domain": "haumaruhousing.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@marksandworth.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:03:24",
+"name": "Marks & Worth Lawyers",
+"domain": "marksandworth.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "hr@csli.co.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T12:03:28",
+"name": "CSL Infrastructure",
+"domain": "csli.co.nz",
+"co_source": "wikidata",
+"city": "Rosedale, New Zealand"
+},
+{
+"email": "info@csli.co.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T12:03:28",
+"name": "CSL Infrastructure",
+"domain": "csli.co.nz",
+"co_source": "wikidata",
+"city": "Rosedale, New Zealand"
+},
+{
+"email": "info@healthpost.co.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T12:03:29",
+"name": "HealthPost",
+"domain": "healthpost.co.nz",
+"co_source": "wikidata",
+"city": "Collingwood, New Zealand"
+},
+{
+"email": "swingbridge@bullergorge.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:03:37",
+"name": "Buller Gorge Swingbridge",
+"domain": "bullergorge.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@preformed.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:03:55",
+"name": "PLP New Zealand",
+"domain": "preformed.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "customerservices@dxmail.co.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T12:03:56",
+"name": "DX Mail",
+"domain": "dxmail.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "orders@goldenbay.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:04:00",
+"name": "Golden Bay Cement",
+"domain": "goldenbay.co.nz",
+"co_source": "wikidata",
+"city": "Tarakohe, New Zealand"
+},
+{
+"email": "info@goldenbay.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:04:00",
+"name": "Golden Bay Cement",
+"domain": "goldenbay.co.nz",
+"co_source": "wikidata",
+"city": "Tarakohe, New Zealand"
+},
+{
+"email": "careers@slatercoach.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:04:01",
+"name": "Slater Coach",
+"domain": "slatercoach.com",
+"co_source": "wikidata",
+"city": "Hamilton, New Zealand"
+},
+{
+"email": "franchise@nightnday.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:04:24",
+"name": "Night 'n Day",
+"domain": "nightnday.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@aquanet.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:04:29",
+"name": "Aquanet Consulting Ltd",
+"domain": "aquanet.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@teknicraft.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:04:35",
+"name": "Teknicraft Design",
+"domain": "teknicraft.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@liquigas.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:04:42",
+"name": "Liquigas",
+"domain": "liquigas.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "contact@kingsalmon.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:04:51",
+"name": "New Zealand King Salmon",
+"domain": "kingsalmon.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "monique.hatfull@kingsalmon.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:04:51",
+"name": "New Zealand King Salmon",
+"domain": "kingsalmon.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@lodestoneenergy.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:04:52",
+"name": "Lodestone Energy",
+"domain": "lodestoneenergy.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "jobs@wakatu.org",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T12:04:57",
+"name": "Wakat\u016b Incorporation",
+"domain": "wakatu.org",
+"co_source": "wikidata",
+"city": "Nelson, New Zealand"
+},
+{
+"email": "property@wakatu.org",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T12:04:57",
+"name": "Wakat\u016b Incorporation",
+"domain": "wakatu.org",
+"co_source": "wikidata",
+"city": "Nelson, New Zealand"
+},
+{
+"email": "careers@rockbags.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:05:05",
+"name": "Rock Bags (New Zealand)",
+"domain": "rockbags.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@crv4all.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:05:12",
+"name": "CRV New Zealand",
+"domain": "crv4all.co.nz",
+"co_source": "wikidata",
+"city": "Hamilton, New Zealand"
+},
+{
+"email": "daniel@vidude.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:05:16",
+"name": "Vidude",
+"domain": "vidude.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "info@wilsonandhill.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T12:05:17",
+"name": "Wilson and Hill Architects",
+"domain": "wilsonandhill.co.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "careers@eosecology.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:05:17",
+"name": "EOS Ecology",
+"domain": "eosecology.co.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "careers@openstar.tech",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:05:20",
+"name": "OpenStar",
+"domain": "openstar.tech",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@santebarley.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T12:05:25",
+"name": "Sant\u00e9",
+"domain": "santebarley.com",
+"co_source": "wikidata",
+"city": "New Zealand"
 }
 ]
 }
