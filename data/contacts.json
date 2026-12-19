@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T13:32:09",
+"updated": "2026-12-19T13:46:40",
 "stats": {
-"companies": 36680,
+"companies": 36692,
 "waiting_to_search": 0,
-"no_email": 3274,
-"with_email": 33253
+"no_email": 3279,
+"with_email": 33260
 },
 "contacts": [
 {
@@ -378476,6 +378476,106 @@
 "domain": "helm-nagel.com",
 "co_source": "wikidata",
 "city": "A\u00dflar, Germany"
+},
+{
+"email": "info@invivowines.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T13:41:09",
+"name": "Invivo Wines",
+"domain": "invivowines.com",
+"co_source": "wikidata",
+"city": "Te Kauwhata, New Zealand"
+},
+{
+"email": "rachael@invivowines.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T13:41:09",
+"name": "Invivo Wines",
+"domain": "invivowines.com",
+"co_source": "wikidata",
+"city": "Te Kauwhata, New Zealand"
+},
+{
+"email": "careers@crimsoneducation.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:41:17",
+"name": "Crimson Education",
+"domain": "crimsoneducation.org",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "hello@skuno.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:41:56",
+"name": "Skuno",
+"domain": "skuno.ai",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "spare.parts@steelbro.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:41:57",
+"name": "Steelbro",
+"domain": "steelbro.com",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "sbmservice@steelbro.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:41:57",
+"name": "Steelbro",
+"domain": "steelbro.com",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "careers@bushbuck.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:42:01",
+"name": "Bushbuck",
+"domain": "bushbuck.co.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "careers@bushbuck.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T13:42:02",
+"name": "Bushbuck",
+"domain": "bushbuck.com",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "brent@poppiesmartinborough.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:42:10",
+"name": "Poppies Martinborough",
+"domain": "poppiesmartinborough.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "office@poppiesmartinborough.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T13:42:10",
+"name": "Poppies Martinborough",
+"domain": "poppiesmartinborough.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
 }
 ]
 }
