@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T08:52:24",
+"updated": "2026-12-19T09:07:36",
 "stats": {
-"companies": 35884,
-"waiting_to_search": 360,
-"no_email": 3203,
-"with_email": 32172
+"companies": 35963,
+"waiting_to_search": 313,
+"no_email": 3206,
+"with_email": 32295
 },
 "contacts": [
 {
@@ -365514,6 +365514,1416 @@
 "created_at": "2026-12-19T08:52:08",
 "name": "Q-Sera (Australia)",
 "domain": "q-sera.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "ceo@neurala.co",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T08:53:07",
+"name": "Neurala Biosciences (Australia)",
+"domain": "neurala.co",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@inoviq.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T08:53:13",
+"name": "INOVIQ (Australia)",
+"domain": "inoviq.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@pittsh.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T08:53:25",
+"name": "Pitt & Sherry (Australia)",
+"domain": "pittsh.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@nestle.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:53:35",
+"name": "Nestl\u00e9 (Australia)",
+"domain": "nestle.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@bio-caretechnology.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:53:58",
+"name": "Bio-Care Technology (Australia)",
+"domain": "bio-caretechnology.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "enquiries@bioactivenaturalhealth.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:06",
+"name": "Bioactive Natural Health (Australia)",
+"domain": "bioactivenaturalhealth.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "admin@llsurveys.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:11",
+"name": "Linke & Linke Surveys (Australia)",
+"domain": "llsurveys.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@mx3diagnostics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:11",
+"name": "MX3 Diagnostics (Australia)",
+"domain": "mx3diagnostics.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "health.memberservices@aia.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:14",
+"name": "AIA Australia",
+"domain": "aia.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "enquiries@wiseranalysis.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:14",
+"name": "WISER Analysis (Australia)",
+"domain": "wiseranalysis.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "accounts@wiseranalysis.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:14",
+"name": "WISER Analysis (Australia)",
+"domain": "wiseranalysis.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@nyrada.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:18",
+"name": "Nyrada (Australia)",
+"domain": "nyrada.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@interk.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:20",
+"name": "InterK Peptide Therapeutics (Australia)",
+"domain": "interk.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@resources-wa.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:23",
+"name": "Resources WA (Australia)",
+"domain": "resources-wa.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@argenica.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:30",
+"name": "Argenica Therapeutics (Australia)",
+"domain": "argenica.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@buenoanalytics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:30",
+"name": "Built Environment Optimisation (Australia)",
+"domain": "buenoanalytics.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "mark.roe@fusetec.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:31",
+"name": "Fusetec 3D (Australia)",
+"domain": "fusetec.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "john.budgen@fusetec.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:31",
+"name": "Fusetec 3D (Australia)",
+"domain": "fusetec.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@gpnvaccines.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:32",
+"name": "GPN Vaccines (Australia)",
+"domain": "gpnvaccines.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@fleetspace.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:54:49",
+"name": "Fleet Space Technologies (Australia)",
+"domain": "fleetspace.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@australiansteel.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:55:06",
+"name": "Australian Steel (Australia)",
+"domain": "australiansteel.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@od6metals.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:55:16",
+"name": "OD6 Metals (Australia)",
+"domain": "od6metals.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@enviroengineers.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:55:20",
+"name": "Environmental Engineers International (Australia)",
+"domain": "enviroengineers.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@lixa.life",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:55:21",
+"name": "Lixa (Australia)",
+"domain": "lixa.life",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@r-biopharm.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T08:55:21",
+"name": "AusDiagnostics (Australia)",
+"domain": "r-biopharm.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@nojapower.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:55:29",
+"name": "NOJA Power (Australia)",
+"domain": "nojapower.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@amproinnovations.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:55:42",
+"name": "AmPro Innovations (Australia)",
+"domain": "amproinnovations.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@prestonaustralia.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:55:43",
+"name": "Preston Australia",
+"domain": "prestonaustralia.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "livestock@3dgenetics.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T08:55:57",
+"name": "3D Genetics (Australia)",
+"domain": "3dgenetics.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@regulatorautomation.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:55:59",
+"name": "Regulator Australia",
+"domain": "regulatorautomation.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@liminalvr.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:56:05",
+"name": "Liminal VR (Australia)",
+"domain": "liminalvr.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@elementzero.green",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:56:19",
+"name": "Element Zero (Australia)",
+"domain": "elementzero.green",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@srgglobal.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:56:21",
+"name": "SRG Global (Australia)",
+"domain": "srgglobal.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@gammavaccines.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:56:30",
+"name": "Gamma Vaccines (Australia)",
+"domain": "gammavaccines.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@cruz.money",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:56:33",
+"name": "Cruz Money (Australia)",
+"domain": "cruz.money",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@flawlessphotonics.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:56:41",
+"name": "Flawless Photonics (Australia)",
+"domain": "flawlessphotonics.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@newaim.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:56:58",
+"name": "New Aim (Australia)",
+"domain": "newaim.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "genesis@gsoft.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:57:03",
+"name": "Genesis Software (Australia)",
+"domain": "gsoft.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@stantec.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:57:03",
+"name": "Stantec (Australia)",
+"domain": "stantec.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@flamesecurityinternational.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:57:07",
+"name": "Flame Security International (Australia)",
+"domain": "flamesecurityinternational.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "chris.allen@sovps.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:57:13",
+"name": "Sovereign Propulsion Systems (Australia)",
+"domain": "sovps.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "enquiries@sovps.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:57:13",
+"name": "Sovereign Propulsion Systems (Australia)",
+"domain": "sovps.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@rcsaustralia.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:57:16",
+"name": "Resource Consulting Services (Australia)",
+"domain": "rcsaustralia.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "ir@morsemicro.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:57:28",
+"name": "Morse Micro (Australia)",
+"domain": "morsemicro.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@leagueofscholars.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:57:29",
+"name": "League of Scholars (Australia)",
+"domain": "leagueofscholars.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@atomiconcology.health",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:57:30",
+"name": "Atomic Oncology (Australia)",
+"domain": "atomiconcology.health",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@groundwaterimaging.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:57:41",
+"name": "Groundwater Imaging (Australia)",
+"domain": "groundwaterimaging.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "enquiries@fortlake.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:57:49",
+"name": "Fortlake Asset Management (Australia)",
+"domain": "fortlake.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@enosistherapeutics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:58:03",
+"name": "Enosis Therapeutics (Australia)",
+"domain": "enosistherapeutics.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "hello@synergenmet.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:58:10",
+"name": "Synergen Met (Australia)",
+"domain": "synergenmet.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@bondi.bio",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T08:58:15",
+"name": "Bondi Bio (Australia)",
+"domain": "bondi.bio",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@scimitaventures.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T08:58:15",
+"name": "Scimita Ventures (Australia)",
+"domain": "scimitaventures.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "ask@scimitaventures.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T08:58:15",
+"name": "Scimita Ventures (Australia)",
+"domain": "scimitaventures.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "inquiry@rozettatechnology.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T08:58:45",
+"name": "RoZetta Technology (Australia)",
+"domain": "rozettatechnology.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "sgsvic@sgsep.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T08:59:05",
+"name": "SGS Economics and Planning (Australia)",
+"domain": "sgsep.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "nblanco@sgsep.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:59:05",
+"name": "SGS Economics and Planning (Australia)",
+"domain": "sgsep.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@emmersonresources.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:59:15",
+"name": "Emmerson Resources (Australia)",
+"domain": "emmersonresources.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "admin@envinnovations.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:59:47",
+"name": "Environmental Innovations (Australia)",
+"domain": "envinnovations.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "team@alixir.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:59:47",
+"name": "Alixir Technologies (Australia)",
+"domain": "alixir.ai",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@cambrianexecutive.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T08:59:54",
+"name": "Cambrian Executive (Australia)",
+"domain": "cambrianexecutive.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@vectusbiosystems.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T08:59:57",
+"name": "Vectus Biosystems (Australia)",
+"domain": "vectusbiosystems.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "enquiries@magnetica.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:03",
+"name": "Magnetica (Australia)",
+"domain": "magnetica.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "accounts@magnetica.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:03",
+"name": "Magnetica (Australia)",
+"domain": "magnetica.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "admin@tessele.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:05",
+"name": "Tessele Consultants (Australia)",
+"domain": "tessele.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@atmobiosciences.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:06",
+"name": "Atmo Biosciences (Australia)",
+"domain": "atmobiosciences.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "cs@atmobiosciences.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:06",
+"name": "Atmo Biosciences (Australia)",
+"domain": "atmobiosciences.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@gertrudebiomed.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:06",
+"name": "Gertrude Biomedical (Australia)",
+"domain": "gertrudebiomed.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@kuraray.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:09",
+"name": "Plantic Technologies (Australia)",
+"domain": "kuraray.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@microbelabs.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:10",
+"name": "Microbiology Laboratories Australia",
+"domain": "microbelabs.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@microbialscreening.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:12",
+"name": "Microbial Screening Technologies (Australia)",
+"domain": "microbialscreening.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@carbonlink.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:15",
+"name": "CarbonLink (Australia)",
+"domain": "carbonlink.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@oncoresmedical.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:17",
+"name": "OncoRes Medical (Australia)",
+"domain": "oncoresmedical.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@boronmolecular.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:26",
+"name": "Boron Molecular (Australia)",
+"domain": "boronmolecular.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@bushrestoration.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:33",
+"name": "Bushland Restoration Services (Australia)",
+"domain": "bushrestoration.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@emvision.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:34",
+"name": "EMVision Medical Devices (Australia)",
+"domain": "emvision.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@shoalgroup.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:45",
+"name": "Shoal Group (Australia)",
+"domain": "shoalgroup.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@caninesforwildlife.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:00:51",
+"name": "Canines for Wildlife (Australia)",
+"domain": "caninesforwildlife.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@newfrontiertech.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T09:01:13",
+"name": "New Frontier Technologies (Australia)",
+"domain": "newfrontiertech.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@forgephotonics.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T09:01:13",
+"name": "Forge Photonics (Australia)",
+"domain": "forgephotonics.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@biomerieux.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:01:14",
+"name": "bioM\u00e9rieux (Australia)",
+"domain": "biomerieux.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@hillridge.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:01:14",
+"name": "Hillridge Technology (Australia)",
+"domain": "hillridge.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@blueoceanmts.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:01:34",
+"name": "Blue Ocean Monitoring (Australia)",
+"domain": "blueoceanmts.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@cognivus.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:01:38",
+"name": "Cognivus Research Group (Australia)",
+"domain": "cognivus.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@enarespiratory.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:01:50",
+"name": "ENA Respiratory (Australia)",
+"domain": "enarespiratory.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@everick.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:01:52",
+"name": "Everick Heritage (Australia)",
+"domain": "everick.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@endoluminalsciences.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:01:54",
+"name": "Endoluminal Sciences (Australia)",
+"domain": "endoluminalsciences.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@energys.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:04",
+"name": "Energys Australia",
+"domain": "energys.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@dimerix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:06",
+"name": "Dimerix (Australia)",
+"domain": "dimerix.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "investor@dimerix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:06",
+"name": "Dimerix (Australia)",
+"domain": "dimerix.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@sdi.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:13",
+"name": "SDI Limited (Australia)",
+"domain": "sdi.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "usa.canada@sdi.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:13",
+"name": "SDI Limited (Australia)",
+"domain": "sdi.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@mantacontrols.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:23",
+"name": "Manta Controls (Australia)",
+"domain": "mantacontrols.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@qsat.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:27",
+"name": "Quasar Satellite Technologies (Australia)",
+"domain": "qsat.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@future-grid.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:28",
+"name": "Future Grid (Australia)",
+"domain": "future-grid.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "contact@tekcyte.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:32",
+"name": "TekCyte (Australia)",
+"domain": "tekcyte.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "austral@austral.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:34",
+"name": "Austral Fisheries (Australia)",
+"domain": "austral.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "enquiries@qbiotics.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:37",
+"name": "QBiotics Group (Australia)",
+"domain": "qbiotics.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "durham@coreadvantage.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:52",
+"name": "Core Advantage (Australia)",
+"domain": "coreadvantage.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "web@coreadvantage.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:52",
+"name": "Core Advantage (Australia)",
+"domain": "coreadvantage.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "admin@terrasearch.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:54",
+"name": "Terra Search (Australia)",
+"domain": "terrasearch.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "perth@terrasearch.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:02:54",
+"name": "Terra Search (Australia)",
+"domain": "terrasearch.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@troylab.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:03:02",
+"name": "Troy Laboratories Australia",
+"domain": "troylab.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@memko.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T09:03:04",
+"name": "Memko Systems (Australia)",
+"domain": "memko.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "ravi@memko.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T09:03:04",
+"name": "Memko Systems (Australia)",
+"domain": "memko.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@mizzengroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:03:05",
+"name": "Mizzen Group (Australia)",
+"domain": "mizzengroup.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@riverstonebio.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:03:13",
+"name": "River Stone Biotech Australia",
+"domain": "riverstonebio.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "terry@sonicessentials.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:03:45",
+"name": "Sonic Essentials (Australia)",
+"domain": "sonicessentials.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "brett@sonicessentials.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:03:45",
+"name": "Sonic Essentials (Australia)",
+"domain": "sonicessentials.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "admin@micro-x.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:03:46",
+"name": "Micro-X (Australia)",
+"domain": "micro-x.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@ridemechanic.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:04:00",
+"name": "Ride Mechanic (Australia)",
+"domain": "ridemechanic.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "recruitment@raizinvest.com.au",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T09:04:08",
+"name": "Raiz Invest (Australia)",
+"domain": "raizinvest.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "administration@tlea.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T09:04:58",
+"name": "Tianqi Lithium Energy Australia",
+"domain": "tlea.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@chemconcrete.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:05:10",
+"name": "Chem Concrete (Australia)",
+"domain": "chemconcrete.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@curvetomorrow.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:05:35",
+"name": "Curve Tomorrow (Australia)",
+"domain": "curvetomorrow.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@ecologicalhorizons.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:05:37",
+"name": "Ecological Horizons (Australia)",
+"domain": "ecologicalhorizons.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@alacranenvironmental.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:05:42",
+"name": "Alacran Environmental Science (Australia)",
+"domain": "alacranenvironmental.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "erich@alacranenvironmental.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:05:42",
+"name": "Alacran Environmental Science (Australia)",
+"domain": "alacranenvironmental.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@cobalthealth.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:05:43",
+"name": "Cobalt Health (Australia)",
+"domain": "cobalthealth.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "hallie.lin@btimaging.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:05:44",
+"name": "BT Imaging (Australia)",
+"domain": "btimaging.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@btimaging.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:05:44",
+"name": "BT Imaging (Australia)",
+"domain": "btimaging.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@raymax.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:05:47",
+"name": "Raymax Applications (Australia)",
+"domain": "raymax.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@pv-lab.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:05:50",
+"name": "PV Lab Australia",
+"domain": "pv-lab.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "hello@mosaica.app",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:05:50",
+"name": "Mosaica",
+"domain": "mosaica.app",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@caveurban.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:05:51",
+"name": "Cave Urban (Australia)",
+"domain": "caveurban.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@phycohealth.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:05:53",
+"name": "Venus Shell Systems (Australia)",
+"domain": "phycohealth.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@carbonrev.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:05:55",
+"name": "Carbon Revolution (Australia)",
+"domain": "carbonrev.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@activatedcarbon.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:06:00",
+"name": "Activated Carbon Technologies (Australia)",
+"domain": "activatedcarbon.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "info@streamlinemovers.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:06:01",
+"name": "Streamline Movers Sydney",
+"domain": "streamlinemovers.com.au",
+"co_source": "wikidata",
+"city": "North Sydney, Australia"
+},
+{
+"email": "karen@streamlinemovers.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:06:01",
+"name": "Streamline Movers Sydney",
+"domain": "streamlinemovers.com.au",
+"co_source": "wikidata",
+"city": "North Sydney, Australia"
+},
+{
+"email": "info@lyro.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:06:03",
+"name": "Lyro Robotics (Australia)",
+"domain": "lyro.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "hello@portable.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T09:06:22",
+"name": "Portable (Australia)",
+"domain": "portable.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@ppbtechnology.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:06:51",
+"name": "PPB Technology (Australia)",
+"domain": "ppbtechnology.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@sra.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:06:51",
+"name": "SRA Information Technology (Australia)",
+"domain": "sra.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@sunriseem.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:07:09",
+"name": "Sunrise Energy Metals (Australia)",
+"domain": "sunriseem.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "jon@endeavourvet.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:07:18",
+"name": "Endeavour Veterinary Ecology (Australia)",
+"domain": "endeavourvet.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "jo@endeavourvet.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:07:18",
+"name": "Endeavour Veterinary Ecology (Australia)",
+"domain": "endeavourvet.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "enquiries@phytex.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:07:21",
+"name": "Phytex Australia",
+"domain": "phytex.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@vastbioscience.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:07:23",
+"name": "Vast Bioscience (Australia)",
+"domain": "vastbioscience.com",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "acoutts@biofoulingsolutions.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:07:24",
+"name": "Biofouling Solutions (Australia)",
+"domain": "biofoulingsolutions.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "admin@biofoulingsolutions.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T09:07:24",
+"name": "Biofouling Solutions (Australia)",
+"domain": "biofoulingsolutions.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "careers@clearvuepv.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T09:07:35",
+"name": "ClearVue Technologies (Australia)",
+"domain": "clearvuepv.com",
 "co_source": "wikidata",
 "city": "Australia"
 }
