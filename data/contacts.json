@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T13:46:40",
+"updated": "2026-12-19T14:01:54",
 "stats": {
-"companies": 36692,
-"waiting_to_search": 0,
-"no_email": 3279,
-"with_email": 33260
+"companies": 36827,
+"waiting_to_search": 126,
+"no_email": 3281,
+"with_email": 33267
 },
 "contacts": [
 {
@@ -378576,6 +378576,106 @@
 "domain": "poppiesmartinborough.co.nz",
 "co_source": "wikidata",
 "city": "New Zealand"
+},
+{
+"email": "ecp.career@tatamotors.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T14:00:38",
+"name": "Tata Motors Limited",
+"domain": "tatamotors.com",
+"co_source": "wikidata",
+"city": "Bombay House, India"
+},
+{
+"email": "careers@ashokleyland.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T14:00:39",
+"name": "Ashok Leyland",
+"domain": "ashokleyland.com",
+"co_source": "wikidata",
+"city": "Chennai, India"
+},
+{
+"email": "reachus@ashokleyland.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T14:00:39",
+"name": "Ashok Leyland",
+"domain": "ashokleyland.com",
+"co_source": "wikidata",
+"city": "Chennai, India"
+},
+{
+"email": "infodesk@larsentoubro.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T14:01:02",
+"name": "Larsen & Toubro",
+"domain": "larsentoubro.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "lda@larsentoubro.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T14:01:02",
+"name": "Larsen & Toubro",
+"domain": "larsentoubro.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "brand.protection@tatasteel.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T14:01:09",
+"name": "Tata Steel",
+"domain": "tatasteel.com",
+"co_source": "wikidata",
+"city": "Bombay House, India"
+},
+{
+"email": "son@tatasteel.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T14:01:09",
+"name": "Tata Steel",
+"domain": "tatasteel.com",
+"co_source": "wikidata",
+"city": "Bombay House, India"
+},
+{
+"email": "careers@coalindia.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T14:01:20",
+"name": "Coal India",
+"domain": "coalindia.in",
+"co_source": "wikidata",
+"city": "Kolkata, India"
+},
+{
+"email": "careers@spicejet.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T14:01:22",
+"name": "SpiceJet",
+"domain": "spicejet.com",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "careers@sail.co.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T14:01:45",
+"name": "Steel Authority of India Limited",
+"domain": "sail.co.in",
+"co_source": "wikidata",
+"city": "India, India"
 }
 ]
 }
