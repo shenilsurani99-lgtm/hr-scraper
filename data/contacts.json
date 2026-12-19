@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T16:58:39",
+"updated": "2026-12-19T17:13:02",
 "stats": {
-"companies": 37605,
+"companies": 37611,
 "waiting_to_search": 0,
 "no_email": 3359,
-"with_email": 34093
+"with_email": 34099
 },
 "contacts": [
 {
@@ -388496,6 +388496,66 @@
 "domain": "mynaric.com",
 "co_source": "wikidata",
 "city": "Munich, Germany"
+},
+{
+"email": "jobs@keaaerospace.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T17:02:12",
+"name": "Kea Aerospace",
+"domain": "keaaerospace.com",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "careers@dawnaerospace.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T17:03:35",
+"name": "Dawn Aerospace",
+"domain": "dawnaerospace.com",
+"co_source": "wikidata",
+"city": "Delft, New Zealand"
+},
+{
+"email": "hello@mccrae.tech",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:03:38",
+"name": "McCrae Tech",
+"domain": "mccrae.tech",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "hello@graphresearchlabs.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:03:43",
+"name": "Graph Research Labs",
+"domain": "graphresearchlabs.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "info@goskills.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:03:45",
+"name": "GoSkills",
+"domain": "goskills.com",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "team@1000minds.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T17:03:46",
+"name": "1000minds",
+"domain": "1000minds.com",
+"co_source": "wikidata",
+"city": "Dunedin, New Zealand"
 }
 ]
 }
