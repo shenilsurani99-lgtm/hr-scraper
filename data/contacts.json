@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T16:15:30",
+"updated": "2026-12-19T16:29:58",
 "stats": {
-"companies": 37593,
+"companies": 37605,
 "waiting_to_search": 0,
 "no_email": 3359,
-"with_email": 34081
+"with_email": 34093
 },
 "contacts": [
 {
@@ -388326,6 +388326,176 @@
 "domain": "lonsys.co.uk",
 "co_source": "wikidata",
 "city": "United Kingdom"
+},
+{
+"email": "jobs@dbaservices.de",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T16:22:14",
+"name": "dbaservices GmbH",
+"domain": "dbaservices.de",
+"co_source": "wikidata",
+"city": "Neu-Isenburg, Germany"
+},
+{
+"email": "info@dbaservices.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:22:14",
+"name": "dbaservices GmbH",
+"domain": "dbaservices.de",
+"co_source": "wikidata",
+"city": "Neu-Isenburg, Germany"
+},
+{
+"email": "info@pupil-labs.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T16:22:37",
+"name": "Pupil Labs",
+"domain": "pupil-labs.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "moritz@pupil-labs.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:22:37",
+"name": "Pupil Labs",
+"domain": "pupil-labs.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "hr@logiball.de",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T16:22:39",
+"name": "Logiball",
+"domain": "logiball.de",
+"co_source": "wikidata",
+"city": "Herne, Germany"
+},
+{
+"email": "info@logiball.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:22:39",
+"name": "Logiball",
+"domain": "logiball.de",
+"co_source": "wikidata",
+"city": "Herne, Germany"
+},
+{
+"email": "hello@minespider.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T16:22:45",
+"name": "Minespider",
+"domain": "minespider.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@kontextwork.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:23:08",
+"name": "kontext work",
+"domain": "kontextwork.de",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "careers@medion.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:23:40",
+"name": "Medion",
+"domain": "medion.com",
+"co_source": "wikidata",
+"city": "Gustav-Heinemann-Kaserne, Germany"
+},
+{
+"email": "hi@plateaucandy.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:23:42",
+"name": "Plateau Candy",
+"domain": "plateaucandy.de",
+"co_source": "wikidata",
+"city": "Cologne, Germany"
+},
+{
+"email": "careers@molecule.xyz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T16:23:47",
+"name": "Molecule GmbH",
+"domain": "molecule.xyz",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "contact@instinctools.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:23:49",
+"name": "Instinctools",
+"domain": "instinctools.com",
+"co_source": "wikidata",
+"city": "Potomac, Germany"
+},
+{
+"email": "info@instinctools.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:23:49",
+"name": "Instinctools",
+"domain": "instinctools.com",
+"co_source": "wikidata",
+"city": "Potomac, Germany"
+},
+{
+"email": "hello@borderless-technologies.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:23:52",
+"name": "Borderless Technologies GmbH",
+"domain": "borderless-technologies.com",
+"co_source": "wikidata",
+"city": "Dortmund, Germany"
+},
+{
+"email": "info@borderless-technologies.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:23:52",
+"name": "Borderless Technologies GmbH",
+"domain": "borderless-technologies.com",
+"co_source": "wikidata",
+"city": "Dortmund, Germany"
+},
+{
+"email": "info@ionos.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:23:55",
+"name": "Ionos",
+"domain": "ionos.com",
+"co_source": "wikidata",
+"city": "Montabaur, Germany"
+},
+{
+"email": "info@mynaric.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T16:24:43",
+"name": "Mynaric",
+"domain": "mynaric.com",
+"co_source": "wikidata",
+"city": "Munich, Germany"
 }
 ]
 }
