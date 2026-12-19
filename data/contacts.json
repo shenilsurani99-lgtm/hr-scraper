@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T19:11:19",
+"updated": "2026-12-19T19:26:29",
 "stats": {
-"companies": 38253,
-"waiting_to_search": 45,
-"no_email": 3406,
-"with_email": 34649
+"companies": 38757,
+"waiting_to_search": 464,
+"no_email": 3414,
+"with_email": 34725
 },
 "contacts": [
 {
@@ -394198,16 +394198,6 @@
 "city": "Bengaluru, India"
 },
 {
-"email": "careers@karnataka.gov.in",
-"confidence": 55,
-"source": "crawl",
-"created_at": "2026-12-19T19:06:02",
-"name": "Karnataka Soaps and Detergents Limited",
-"domain": "karnataka.gov.in",
-"co_source": "wikidata",
-"city": "Rajajinagar, India"
-},
-{
 "email": "careers@apollopharmacy.in",
 "confidence": 55,
 "source": "crawl",
@@ -394776,6 +394766,896 @@
 "domain": "draconic.ai",
 "co_source": "wikidata",
 "city": "Bengaluru, India"
+},
+{
+"email": "hr@laxconsteels.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T19:11:24",
+"name": "Laxcon Steels Limited",
+"domain": "laxconsteels.com",
+"co_source": "wikidata",
+"city": "Ahmedabad, India"
+},
+{
+"email": "info@laxconsteels.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:11:24",
+"name": "Laxcon Steels Limited",
+"domain": "laxconsteels.com",
+"co_source": "wikidata",
+"city": "Ahmedabad, India"
+},
+{
+"email": "careers@idevsec.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T19:11:33",
+"name": "IDevSec",
+"domain": "idevsec.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "talent@idevsec.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T19:11:33",
+"name": "IDevSec",
+"domain": "idevsec.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@4080studio.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T19:11:40",
+"name": "4080 Studio",
+"domain": "4080studio.com",
+"co_source": "wikidata",
+"city": "Uttarakhand, India"
+},
+{
+"email": "hello@4080studio.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T19:11:40",
+"name": "4080 Studio",
+"domain": "4080studio.com",
+"co_source": "wikidata",
+"city": "Uttarakhand, India"
+},
+{
+"email": "hr@nexios.in",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T19:11:46",
+"name": "Nexios Technologies LLP",
+"domain": "nexios.in",
+"co_source": "wikidata",
+"city": "Surat, India"
+},
+{
+"email": "info@nexios.in",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T19:11:46",
+"name": "Nexios Technologies LLP",
+"domain": "nexios.in",
+"co_source": "wikidata",
+"city": "Surat, India"
+},
+{
+"email": "careers@tummyandmummy.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T19:11:48",
+"name": "Tummy & Mummy",
+"domain": "tummyandmummy.com",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "care@tummyandmummy.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:11:48",
+"name": "Tummy & Mummy",
+"domain": "tummyandmummy.com",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "careers@tiktiktalk.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:12:27",
+"name": "TikTikTalk",
+"domain": "tiktiktalk.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@hashcodex.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:12:51",
+"name": "Hashcodex",
+"domain": "hashcodex.com",
+"co_source": "wikidata",
+"city": "Madurai, India"
+},
+{
+"email": "info@balajilabels.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:12:57",
+"name": "Balaji Enterprise",
+"domain": "balajilabels.com",
+"co_source": "wikidata",
+"city": "Ahmedabad, India"
+},
+{
+"email": "careers@hdgelabs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:02",
+"name": "HDGElabs",
+"domain": "hdgelabs.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "info@rkecom.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:03",
+"name": "RKeCom Services",
+"domain": "rkecom.in",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "info@realvalueportfolio.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:03",
+"name": "Real Value Portfolio Management & Marketing",
+"domain": "realvalueportfolio.com",
+"co_source": "wikidata",
+"city": "Bharuch, India"
+},
+{
+"email": "orders@sweetduet.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:08",
+"name": "Sweet Duet",
+"domain": "sweetduet.in",
+"co_source": "wikidata",
+"city": "Hyderabad district, India"
+},
+{
+"email": "careers@salesvora.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:08",
+"name": "Salesvora",
+"domain": "salesvora.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@bludipbrush.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:12",
+"name": "Bludip Industries Private Limited",
+"domain": "bludipbrush.com",
+"co_source": "wikidata",
+"city": "Jaipur, India"
+},
+{
+"email": "enterprise@nyayaveda.co.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:12",
+"name": "NyayaVeda AI",
+"domain": "nyayaveda.co.in",
+"co_source": "wikidata",
+"city": "Lucknow, India"
+},
+{
+"email": "careers@indiaipo.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:13",
+"name": "India IPO",
+"domain": "indiaipo.in",
+"co_source": "wikidata",
+"city": "Delhi, India"
+},
+{
+"email": "hr@budli.in",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:16",
+"name": "Budli",
+"domain": "budli.in",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "hello@budli.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:16",
+"name": "Budli",
+"domain": "budli.in",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "info@urbanedecor.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:19",
+"name": "Urbane Decor",
+"domain": "urbanedecor.in",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@intangles.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:21",
+"name": "Intangles",
+"domain": "intangles.ai",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "careers@prodoc.ai",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:25",
+"name": "Prodoc AI",
+"domain": "prodoc.ai",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@perfumedock.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:26",
+"name": "PerfumeDock",
+"domain": "perfumedock.com",
+"co_source": "wikidata",
+"city": "Kozhikode, India"
+},
+{
+"email": "info@ahmadwebsolutions.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:28",
+"name": "Ahmad Web Solutions",
+"domain": "ahmadwebsolutions.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "contact@1619.studio",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:34",
+"name": "1619 Studio",
+"domain": "1619.studio",
+"co_source": "wikidata",
+"city": "Nashik, India"
+},
+{
+"email": "business@withrovrr.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:50",
+"name": "Rovrr",
+"domain": "withrovrr.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "help@withrovrr.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:13:50",
+"name": "Rovrr",
+"domain": "withrovrr.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@onlineautoservices.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:14:21",
+"name": "Online Auto Services",
+"domain": "onlineautoservices.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@wowsmm.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:14:33",
+"name": "WowSMM",
+"domain": "wowsmm.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "info@aayuvika.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:14:35",
+"name": "Aayuvika Wellness",
+"domain": "aayuvika.in",
+"co_source": "wikidata",
+"city": "Bhinmal, India"
+},
+{
+"email": "info@techvisionindia.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:14:37",
+"name": "Techvision India",
+"domain": "techvisionindia.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "admin@nivaraone.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:14:38",
+"name": "Nivara One Technologies Private Limited",
+"domain": "nivaraone.in",
+"co_source": "wikidata",
+"city": "Delhi, India"
+},
+{
+"email": "careers@yesmalwa.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:14:42",
+"name": "Yes Malwa",
+"domain": "yesmalwa.in",
+"co_source": "wikidata",
+"city": "Nabha, India"
+},
+{
+"email": "careers@dunime.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:14:48",
+"name": "Dunime Technologies",
+"domain": "dunime.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@makphalt.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:14:50",
+"name": "Makphalt",
+"domain": "makphalt.com",
+"co_source": "wikidata",
+"city": "Faridabad, India"
+},
+{
+"email": "contact@directiv.co.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:14:51",
+"name": "DiRECTIV",
+"domain": "directiv.co.in",
+"co_source": "wikidata",
+"city": "Haldwani, India"
+},
+{
+"email": "hello@bookmyrishikesh.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:14:54",
+"name": "Book My Rishikesh",
+"domain": "bookmyrishikesh.com",
+"co_source": "wikidata",
+"city": "Rishikesh, India"
+},
+{
+"email": "hello@teakandtidesourcing.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:15:00",
+"name": "Teak & Tide Sourcing",
+"domain": "teakandtidesourcing.com",
+"co_source": "wikidata",
+"city": "Delhi, India"
+},
+{
+"email": "info@technodhaam.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:15:03",
+"name": "TechnoDhaam Web Solutions",
+"domain": "technodhaam.com",
+"co_source": "wikidata",
+"city": "Bhinmal, India"
+},
+{
+"email": "info@sandookgroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:15:05",
+"name": "Sandook Group",
+"domain": "sandookgroup.com",
+"co_source": "wikidata",
+"city": "Ludhiana, India"
+},
+{
+"email": "info@tghclinic.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:15:07",
+"name": "TGHC - The Good Health Clinic",
+"domain": "tghclinic.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@curtainsnmore.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:15:13",
+"name": "Curtains N More",
+"domain": "curtainsnmore.in",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "recruitmentenquiries@arm.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T19:22:32",
+"name": "Arm Holdings",
+"domain": "arm.com",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "globalrecruitmentenquiries@arm.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T19:22:32",
+"name": "Arm Holdings",
+"domain": "arm.com",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "careers@mercedes-amg-hpp.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T19:22:37",
+"name": "Mercedes AMG High Performance Powertrains",
+"domain": "mercedes-amg-hpp.com",
+"co_source": "wikidata",
+"city": "Brixworth, United Kingdom"
+},
+{
+"email": "students@mercedes-amg-hpp.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T19:22:37",
+"name": "Mercedes AMG High Performance Powertrains",
+"domain": "mercedes-amg-hpp.com",
+"co_source": "wikidata",
+"city": "Brixworth, United Kingdom"
+},
+{
+"email": "jobs@bac-mono.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T19:22:42",
+"name": "Briggs Automotive Company",
+"domain": "bac-mono.com",
+"co_source": "wikidata",
+"city": "Speke, United Kingdom"
+},
+{
+"email": "jobs@sstl.co.uk",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T19:23:06",
+"name": "Surrey Satellite Technology",
+"domain": "sstl.co.uk",
+"co_source": "wikidata",
+"city": "Guildford, United Kingdom"
+},
+{
+"email": "info@sstl.co.uk",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T19:23:06",
+"name": "Surrey Satellite Technology",
+"domain": "sstl.co.uk",
+"co_source": "wikidata",
+"city": "Guildford, United Kingdom"
+},
+{
+"email": "careers@aberdeen-asset.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:23:25",
+"name": "Aberdeen Asset Management",
+"domain": "aberdeen-asset.com",
+"co_source": "wikidata",
+"city": "Aberdeen, United Kingdom"
+},
+{
+"email": "careers@carphonewarehouse.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:23:31",
+"name": "Carphone Warehouse",
+"domain": "carphonewarehouse.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@gibsontech.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:23:47",
+"name": "Gibson Technology",
+"domain": "gibsontech.co.uk",
+"co_source": "wikidata",
+"city": "Repton, United Kingdom"
+},
+{
+"email": "careers@bowerswilkins.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:00",
+"name": "Bowers & Wilkins",
+"domain": "bowerswilkins.com",
+"co_source": "wikidata",
+"city": "Worthing, United Kingdom"
+},
+{
+"email": "careers@barbour.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:08",
+"name": "J. Barbour and Sons",
+"domain": "barbour.com",
+"co_source": "wikidata",
+"city": "South Shields, United Kingdom"
+},
+{
+"email": "careers@northernandshell.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:09",
+"name": "Northern & Shell",
+"domain": "northernandshell.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@aquascutum.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:09",
+"name": "Aquascutum",
+"domain": "aquascutum.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@mclaren.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:13",
+"name": "McLaren Technology Group",
+"domain": "mclaren.com",
+"co_source": "wikidata",
+"city": "Woking, United Kingdom"
+},
+{
+"email": "help@virginmusic.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:15",
+"name": "Virgin Records",
+"domain": "virginmusic.com",
+"co_source": "wikidata",
+"city": "Los Angeles, United Kingdom"
+},
+{
+"email": "careers@applerecords.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:15",
+"name": "Apple Records",
+"domain": "applerecords.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@rbs.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:18",
+"name": "The Royal Bank of Scotland",
+"domain": "rbs.co.uk",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "publicrelations@audible.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:18",
+"name": "Audible, Inc.",
+"domain": "audible.com",
+"co_source": "wikidata",
+"city": "Newark, United Kingdom"
+},
+{
+"email": "careers@transearch.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:19",
+"name": "Transearch International",
+"domain": "transearch.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@arielmotor.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:19",
+"name": "Ariel Motor Company",
+"domain": "arielmotor.co.uk",
+"co_source": "wikidata",
+"city": "Crewkerne, United Kingdom"
+},
+{
+"email": "careers@standardlife.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:25",
+"name": "Standard Life",
+"domain": "standardlife.co.uk",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@intu.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:32",
+"name": "Intu Properties",
+"domain": "intu.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "clrecruit@cosworth.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:33",
+"name": "Cosworth",
+"domain": "cosworth.com",
+"co_source": "wikidata",
+"city": "Northampton, United Kingdom"
+},
+{
+"email": "careers@intugroup.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:35",
+"name": "Intu Properties",
+"domain": "intugroup.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "recruitment@apax.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:39",
+"name": "Apax Partners",
+"domain": "apax.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "investorrelations@apax.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:39",
+"name": "Apax Partners",
+"domain": "apax.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@xmos.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:49",
+"name": "XMOS",
+"domain": "xmos.com",
+"co_source": "wikidata",
+"city": "Bristol, United Kingdom"
+},
+{
+"email": "contactus@virgin.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:24:51",
+"name": "Virgin Group",
+"domain": "virgin.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@royalmail.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:25:20",
+"name": "Royal Mail",
+"domain": "royalmail.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@avianca.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:25:31",
+"name": "Avianca Group",
+"domain": "avianca.com",
+"co_source": "wikidata",
+"city": "San Salvador, United Kingdom"
+},
+{
+"email": "careers@tradeturquoise.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:25:32",
+"name": "Turquoise",
+"domain": "tradeturquoise.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "marketing@caterhamcars.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-19T19:25:44",
+"name": "Caterham Cars",
+"domain": "caterhamcars.com",
+"co_source": "wikidata",
+"city": "Crawley, United Kingdom"
+},
+{
+"email": "careers@diageo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:25:47",
+"name": "Diageo",
+"domain": "diageo.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@ginettacars.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:25:49",
+"name": "Ginetta Cars",
+"domain": "ginettacars.co.uk",
+"co_source": "wikidata",
+"city": "Leeds, United Kingdom"
+},
+{
+"email": "communications@angeltrains.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:25:54",
+"name": "Angel Trains",
+"domain": "angeltrains.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "investor.relations@permira.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:25:56",
+"name": "Permira",
+"domain": "permira.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "human.resources@permira.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:25:56",
+"name": "Permira",
+"domain": "permira.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@marshall.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:26:02",
+"name": "Marshall Amplification",
+"domain": "marshall.com",
+"co_source": "wikidata",
+"city": "United Kingdom, United Kingdom"
+},
+{
+"email": "careers@orangeamps.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:26:06",
+"name": "Orange Music Electronic Company",
+"domain": "orangeamps.com",
+"co_source": "wikidata",
+"city": "Borehamwood, United Kingdom"
+},
+{
+"email": "careers@fredolsencruises.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:26:16",
+"name": "Fred. Olsen Cruise Lines",
+"domain": "fredolsencruises.com",
+"co_source": "wikidata",
+"city": "Ipswich, United Kingdom"
+},
+{
+"email": "careers@avon-protection.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-19T19:26:17",
+"name": "Avon Rubber",
+"domain": "avon-protection.com",
+"co_source": "wikidata",
+"city": "Melksham, United Kingdom"
+},
+{
+"email": "enquiries@pilkington.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-19T19:26:26",
+"name": "Pilkington",
+"domain": "pilkington.com",
+"co_source": "wikidata",
+"city": "St Helens, United Kingdom"
 }
 ]
 }
