@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-20T13:20:25",
+"updated": "2026-12-20T13:35:31",
 "stats": {
 "companies": 54805,
-"waiting_to_search": 6698,
-"no_email": 4275,
-"with_email": 43611
+"waiting_to_search": 6570,
+"no_email": 4287,
+"with_email": 43727
 },
 "contacts": [
 {
@@ -499826,6 +499826,1316 @@
 "domain": "anker.de",
 "co_source": "wikidata",
 "city": "Dortmund, Germany"
+},
+{
+"email": "recruitingghr.deushared@heidelbergmaterials.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T13:20:56",
+"name": "Heidelberg Materials",
+"domain": "heidelbergmaterials.com",
+"co_source": "wikidata",
+"city": "Heidelberg, Germany"
+},
+{
+"email": "careers@arburg.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:21:33",
+"name": "Arburg",
+"domain": "arburg.com",
+"co_source": "wikidata",
+"city": "Lo\u00dfburg, Germany"
+},
+{
+"email": "careers@miles-and-more.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:21:53",
+"name": "Miles & More",
+"domain": "miles-and-more.com",
+"co_source": "wikidata",
+"city": "Frankfurt-Flughafen, Germany"
+},
+{
+"email": "careers@bsh-group.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:12",
+"name": "BSH Hausger\u00e4te GmbH",
+"domain": "bsh-group.com",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "careers@ford.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:15",
+"name": "Ford Germany",
+"domain": "ford.de",
+"co_source": "wikidata",
+"city": "Cologne, Germany"
+},
+{
+"email": "karriere@dfs.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:15",
+"name": "Deutsche Flugsicherung",
+"domain": "dfs.de",
+"co_source": "wikidata",
+"city": "Langen, Germany"
+},
+{
+"email": "mail@upjers.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:16",
+"name": "Upjers",
+"domain": "upjers.com",
+"co_source": "wikidata",
+"city": "Bamberg, Germany"
+},
+{
+"email": "info@reclam.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:16",
+"name": "Reclam",
+"domain": "reclam.de",
+"co_source": "wikidata",
+"city": "Ditzingen, Germany"
+},
+{
+"email": "info@arena-one.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:16",
+"name": "Arena One",
+"domain": "arena-one.com",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "careers@tuv.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:18",
+"name": "T\u00dcV Rheinland",
+"domain": "tuv.com",
+"co_source": "wikidata",
+"city": "Cologne, Germany"
+},
+{
+"email": "info@arenberg-meppen.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:19",
+"name": "Arenberg-Meppen GmbH",
+"domain": "arenberg-meppen.de",
+"co_source": "wikidata",
+"city": "Meppen, Germany"
+},
+{
+"email": "blogger@arena-verlag.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:23",
+"name": "Arena",
+"domain": "arena-verlag.de",
+"co_source": "wikidata",
+"city": "W\u00fcrzburg, Germany"
+},
+{
+"email": "careers@lamy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:24",
+"name": "Lamy",
+"domain": "lamy.com",
+"co_source": "wikidata",
+"city": "Heidelberg, Germany"
+},
+{
+"email": "info@mtm-online.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:25",
+"name": "MTM - Motoren Technik Mayer",
+"domain": "mtm-online.de",
+"co_source": "wikidata",
+"city": "Wettstetten, Germany"
+},
+{
+"email": "krug@mtm-online.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:25",
+"name": "MTM - Motoren Technik Mayer",
+"domain": "mtm-online.de",
+"co_source": "wikidata",
+"city": "Wettstetten, Germany"
+},
+{
+"email": "careers@gutmann.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:30",
+"name": "Gutmann",
+"domain": "gutmann.de",
+"co_source": "wikidata",
+"city": "Wei\u00dfenburg in Bayern, Germany"
+},
+{
+"email": "careers@singulus.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:38",
+"name": "Singulus Technologies",
+"domain": "singulus.de",
+"co_source": "wikidata",
+"city": "Kahl am Main, Germany"
+},
+{
+"email": "careers@fp-francotyp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:39",
+"name": "Francotyp Postalia",
+"domain": "fp-francotyp.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@linhof.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:22:59",
+"name": "Linhof",
+"domain": "linhof.de",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "breach-notification2026@kempinski.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T13:23:03",
+"name": "Kempinski",
+"domain": "kempinski.com",
+"co_source": "wikidata",
+"city": "Geneva, Germany"
+},
+{
+"email": "info.development@kempinski.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T13:23:03",
+"name": "Kempinski",
+"domain": "kempinski.com",
+"co_source": "wikidata",
+"city": "Geneva, Germany"
+},
+{
+"email": "careers@anwr-group.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:23:14",
+"name": "ANWR GROUP",
+"domain": "anwr-group.com",
+"co_source": "wikidata",
+"city": "Mainhausen, Germany"
+},
+{
+"email": "careers@miele.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:23:26",
+"name": "Miele",
+"domain": "miele.com",
+"co_source": "wikidata",
+"city": "G\u00fctersloh, Germany"
+},
+{
+"email": "services@heller.biz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T13:23:43",
+"name": "Gebr. Heller",
+"domain": "heller.biz",
+"co_source": "wikidata",
+"city": "N\u00fcrtingen, Germany"
+},
+{
+"email": "info@heller.biz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:23:43",
+"name": "Gebr. Heller",
+"domain": "heller.biz",
+"co_source": "wikidata",
+"city": "N\u00fcrtingen, Germany"
+},
+{
+"email": "info@keengames.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:23:56",
+"name": "Keen Games",
+"domain": "keengames.com",
+"co_source": "wikidata",
+"city": "Frankfurt, Germany"
+},
+{
+"email": "service@docmorris.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:23:57",
+"name": "DocMorris",
+"domain": "docmorris.de",
+"co_source": "wikidata",
+"city": "Heerlen, Germany"
+},
+{
+"email": "rezeptservice@docmorris.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:23:57",
+"name": "DocMorris",
+"domain": "docmorris.de",
+"co_source": "wikidata",
+"city": "Heerlen, Germany"
+},
+{
+"email": "careers@krombacher.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:01",
+"name": "Krombacher Brauerei",
+"domain": "krombacher.com",
+"co_source": "wikidata",
+"city": "Kreuztal, Germany"
+},
+{
+"email": "careers@bionade.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:05",
+"name": "Bionade",
+"domain": "bionade.de",
+"co_source": "wikidata",
+"city": "Ostheim vor der Rh\u00f6n, Germany"
+},
+{
+"email": "enquiries@wiesmann.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:06",
+"name": "Wiesmann",
+"domain": "wiesmann.com",
+"co_source": "wikidata",
+"city": "D\u00fclmen, Germany"
+},
+{
+"email": "careers@spv.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:06",
+"name": "SPV GmbH",
+"domain": "spv.de",
+"co_source": "wikidata",
+"city": "Hanover, Germany"
+},
+{
+"email": "info@gemballa.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:07",
+"name": "Gemballa",
+"domain": "gemballa.com",
+"co_source": "wikidata",
+"city": "Leonberg, Germany"
+},
+{
+"email": "o.eigner@gemballa.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:07",
+"name": "Gemballa",
+"domain": "gemballa.com",
+"co_source": "wikidata",
+"city": "Leonberg, Germany"
+},
+{
+"email": "careers@arko.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:08",
+"name": "Arko",
+"domain": "arko.de",
+"co_source": "wikidata",
+"city": "Wahlstedt, Germany"
+},
+{
+"email": "careers@arnold-andre.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:13",
+"name": "Arnold Andr\u00e9",
+"domain": "arnold-andre.de",
+"co_source": "wikidata",
+"city": "B\u00fcnde, Germany"
+},
+{
+"email": "info@arnold-glas.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:13",
+"name": "Arnold Glaswerke",
+"domain": "arnold-glas.de",
+"co_source": "wikidata",
+"city": "Remshalden, Germany"
+},
+{
+"email": "service@bsr.de",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:14",
+"name": "Berliner Stadtreinigungsbetriebe",
+"domain": "bsr.de",
+"co_source": "wikidata",
+"city": "Ringbahnstra\u00dfe, Germany"
+},
+{
+"email": "app@bsr.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:14",
+"name": "Berliner Stadtreinigungsbetriebe",
+"domain": "bsr.de",
+"co_source": "wikidata",
+"city": "Ringbahnstra\u00dfe, Germany"
+},
+{
+"email": "careers@rollei.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:17",
+"name": "Rollei",
+"domain": "rollei.com",
+"co_source": "wikidata",
+"city": "Norderstedt, Germany"
+},
+{
+"email": "careers@aschendorff.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:24",
+"name": "Aschendorff",
+"domain": "aschendorff.de",
+"co_source": "wikidata",
+"city": "M\u00fcnster, Germany"
+},
+{
+"email": "careers@delton.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:48",
+"name": "Delton AG",
+"domain": "delton.de",
+"co_source": "wikidata",
+"city": "Bad Homburg vor der H\u00f6he, Germany"
+},
+{
+"email": "sophie.mandoki@bechtle.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:50",
+"name": "Bechtle",
+"domain": "bechtle.com",
+"co_source": "wikidata",
+"city": "Neckarsulm, Germany"
+},
+{
+"email": "veronika.gaensbauer@bechtle.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:24:50",
+"name": "Bechtle",
+"domain": "bechtle.com",
+"co_source": "wikidata",
+"city": "Neckarsulm, Germany"
+},
+{
+"email": "careers@al-lighting.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:25:11",
+"name": "Marelli Automotive Lighting",
+"domain": "al-lighting.com",
+"co_source": "wikidata",
+"city": "Reutlingen, Germany"
+},
+{
+"email": "careers@aws-waerme.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:25:16",
+"name": "Aws W\u00e4rme Service",
+"domain": "aws-waerme.de",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "careers@afs.aero",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:25:17",
+"name": "Aviation Fuel Services",
+"domain": "afs.aero",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "careers@assaabloy.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:25:34",
+"name": "Assa Abloy Sicherheitstechnik",
+"domain": "assaabloy.de",
+"co_source": "wikidata",
+"city": "Albstadt, Germany"
+},
+{
+"email": "careers@atu.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:25:46",
+"name": "ATU",
+"domain": "atu.de",
+"co_source": "wikidata",
+"city": "Weiden in der Oberpfalz, Germany"
+},
+{
+"email": "careers@gira.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:25:47",
+"name": "Gira",
+"domain": "gira.de",
+"co_source": "wikidata",
+"city": "Radevormwald, Germany"
+},
+{
+"email": "infoline@docuware.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:25:49",
+"name": "DocuWare",
+"domain": "docuware.com",
+"co_source": "wikidata",
+"city": "Germering, Germany"
+},
+{
+"email": "docuware@docuware.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:25:49",
+"name": "DocuWare",
+"domain": "docuware.com",
+"co_source": "wikidata",
+"city": "Germering, Germany"
+},
+{
+"email": "careers@steinel.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:25:57",
+"name": "STEINEL",
+"domain": "steinel.de",
+"co_source": "wikidata",
+"city": "Herzebrock-Clarholz, Germany"
+},
+{
+"email": "careers@avery-zweckform.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:25:57",
+"name": "Avery Zweckform",
+"domain": "avery-zweckform.com",
+"co_source": "wikidata",
+"city": "Valley, Germany"
+},
+{
+"email": "careers@autoweller.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:25:58",
+"name": "Auto Weller",
+"domain": "autoweller.de",
+"co_source": "wikidata",
+"city": "Osnabr\u00fcck, Germany"
+},
+{
+"email": "info@big-gruppe.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:25:59",
+"name": "B.i.g. - Gruppe",
+"domain": "big-gruppe.com",
+"co_source": "wikidata",
+"city": "Karlsruhe, Germany"
+},
+{
+"email": "engineering@big-gruppe.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:25:59",
+"name": "B.i.g. - Gruppe",
+"domain": "big-gruppe.com",
+"co_source": "wikidata",
+"city": "Karlsruhe, Germany"
+},
+{
+"email": "info@atp-papenburg.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:26:13",
+"name": "Automotive Testing Papenburg",
+"domain": "atp-papenburg.de",
+"co_source": "wikidata",
+"city": "Papenburg, Germany"
+},
+{
+"email": "careers@bad-gmbh.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:26:15",
+"name": "BAD Gesundheitsvorsorge und Sicherheitstechnik",
+"domain": "bad-gmbh.de",
+"co_source": "wikidata",
+"city": "Bonn, Germany"
+},
+{
+"email": "careers@autoflug.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:26:29",
+"name": "Autoflug",
+"domain": "autoflug.com",
+"co_source": "wikidata",
+"city": "Rellingen, Germany"
+},
+{
+"email": "hr@bae-berlin.de",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T13:26:33",
+"name": "BAE Batterien",
+"domain": "bae-berlin.de",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "info@bae-berlin.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:26:33",
+"name": "BAE Batterien",
+"domain": "bae-berlin.de",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "interviewer@ifd-allensbach.de",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T13:27:14",
+"name": "Allensbach Institute",
+"domain": "ifd-allensbach.de",
+"co_source": "wikidata",
+"city": "Allensbach, Germany"
+},
+{
+"email": "careers@bard-offshore.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:27:34",
+"name": "BARD Holding",
+"domain": "bard-offshore.de",
+"co_source": "wikidata",
+"city": "Emden, Germany"
+},
+{
+"email": "careers@bag-service.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:27:34",
+"name": "BAG Buchh\u00e4ndler-Abrechnungs-Gesellschaft",
+"domain": "bag-service.de",
+"co_source": "wikidata",
+"city": "Frankfurt, Germany"
+},
+{
+"email": "careers@steinmetz.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:27:35",
+"name": "Steinmetz Opel Tuning",
+"domain": "steinmetz.de",
+"co_source": "wikidata",
+"city": "Aachen, Germany"
+},
+{
+"email": "careers@bam-deutschland.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:27:45",
+"name": "BAM Deutschland",
+"domain": "bam-deutschland.de",
+"co_source": "wikidata",
+"city": "Stuttgart, Germany"
+},
+{
+"email": "careers@fressnapf.hu",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:28:00",
+"name": "Fressnapf",
+"domain": "fressnapf.hu",
+"co_source": "wikidata",
+"city": "Krefeld, Germany"
+},
+{
+"email": "career.us@bito.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T13:28:06",
+"name": "Bito-Lagertechnik",
+"domain": "bito.com",
+"co_source": "wikidata",
+"city": "Meisenheim, Germany"
+},
+{
+"email": "careers@hamm.eu",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:28:08",
+"name": "Hamm AG",
+"domain": "hamm.eu",
+"co_source": "wikidata",
+"city": "Tirschenreuth, Germany"
+},
+{
+"email": "careers@lorenz-snackworld.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:28:10",
+"name": "Lorenz Snack-World",
+"domain": "lorenz-snackworld.de",
+"co_source": "wikidata",
+"city": "Neu-Isenburg, Germany"
+},
+{
+"email": "careers@verbio.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:28:11",
+"name": "Verbio",
+"domain": "verbio.de",
+"co_source": "wikidata",
+"city": "Z\u00f6rbig, Germany"
+},
+{
+"email": "info@alnatura.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:28:18",
+"name": "Alnatura",
+"domain": "alnatura.de",
+"co_source": "wikidata",
+"city": "Darmstadt, Germany"
+},
+{
+"email": "mein.alnatura@alnatura.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:28:18",
+"name": "Alnatura",
+"domain": "alnatura.de",
+"co_source": "wikidata",
+"city": "Darmstadt, Germany"
+},
+{
+"email": "careers@luk.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:28:20",
+"name": "LuK",
+"domain": "luk.de",
+"co_source": "wikidata",
+"city": "B\u00fchl, Germany"
+},
+{
+"email": "careers@fressnapf.at",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:28:24",
+"name": "Fressnapf",
+"domain": "fressnapf.at",
+"co_source": "wikidata",
+"city": "Krefeld, Germany"
+},
+{
+"email": "careers@fressnapf.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:28:24",
+"name": "Fressnapf",
+"domain": "fressnapf.de",
+"co_source": "wikidata",
+"city": "Krefeld, Germany"
+},
+{
+"email": "info@noch.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:28:30",
+"name": "Noch",
+"domain": "noch.com",
+"co_source": "wikidata",
+"city": "Wangen im Allg\u00e4u, Germany"
+},
+{
+"email": "careers@viscom.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:28:37",
+"name": "Viscom",
+"domain": "viscom.de",
+"co_source": "wikidata",
+"city": "Hanover, Germany"
+},
+{
+"email": "careers@desitin.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:28:41",
+"name": "Desitin Arzneimittel GmbH",
+"domain": "desitin.de",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "careers@magura.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:29:07",
+"name": "Magura GmbH",
+"domain": "magura.com",
+"co_source": "wikidata",
+"city": "Bad Urach, Germany"
+},
+{
+"email": "careers@simba-dickie-group.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:29:16",
+"name": "Simba Dickie Group",
+"domain": "simba-dickie-group.com",
+"co_source": "wikidata",
+"city": "F\u00fcrth, Germany"
+},
+{
+"email": "careers@netto-online.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:29:19",
+"name": "Netto Marken-Discount",
+"domain": "netto-online.de",
+"co_source": "wikidata",
+"city": "Maxh\u00fctte-Haidhof, Germany"
+},
+{
+"email": "info@schuke-berlin.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:29:23",
+"name": "Karl Schuke organs",
+"domain": "schuke-berlin.de",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@bitmarck.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:29:23",
+"name": "Bitmarck",
+"domain": "bitmarck.de",
+"co_source": "wikidata",
+"city": "Essen, Germany"
+},
+{
+"email": "careers@orgelbau-link.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:29:27",
+"name": "Orgelbau Link",
+"domain": "orgelbau-link.de",
+"co_source": "wikidata",
+"city": "Giengen an der Brenz, Germany"
+},
+{
+"email": "careers@bizerba.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:29:57",
+"name": "Bizerba",
+"domain": "bizerba.de",
+"co_source": "wikidata",
+"city": "Balingen, Germany"
+},
+{
+"email": "meike.eylmanns@m-w.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:29:58",
+"name": "M\u00e4urer & Wirtz",
+"domain": "m-w.de",
+"co_source": "wikidata",
+"city": "Stolberg, Germany"
+},
+{
+"email": "info@m-w.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:29:58",
+"name": "M\u00e4urer & Wirtz",
+"domain": "m-w.de",
+"co_source": "wikidata",
+"city": "Stolberg, Germany"
+},
+{
+"email": "careers@terratec.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:30:02",
+"name": "TerraTec",
+"domain": "terratec.de",
+"co_source": "wikidata",
+"city": "Nettetal, Germany"
+},
+{
+"email": "helpdesk@khs.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:30:02",
+"name": "KHS",
+"domain": "khs.com",
+"co_source": "wikidata",
+"city": "Dortmund, Germany"
+},
+{
+"email": "info@verpoorten.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:30:10",
+"name": "Verpoorten",
+"domain": "verpoorten.de",
+"co_source": "wikidata",
+"city": "Bonn, Germany"
+},
+{
+"email": "service@bogner.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:30:11",
+"name": "Bogner",
+"domain": "bogner.com",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "careers@dillinger.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:30:15",
+"name": "Dillinger H\u00fctte",
+"domain": "dillinger.de",
+"co_source": "wikidata",
+"city": "Dillingen, Germany"
+},
+{
+"email": "info@lange-aviation.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:30:19",
+"name": "Lange Aviation",
+"domain": "lange-aviation.com",
+"co_source": "wikidata",
+"city": "Zweibr\u00fccken, Germany"
+},
+{
+"email": "careers@harting.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:30:28",
+"name": "Harting",
+"domain": "harting.de",
+"co_source": "wikidata",
+"city": "Harting Vertriebsgeb\u00e4ude, Germany"
+},
+{
+"email": "careers@rhein-sieg-eisenbahn.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:30:31",
+"name": "Rhein-Sieg-Eisenbahn",
+"domain": "rhein-sieg-eisenbahn.de",
+"co_source": "wikidata",
+"city": "Bonn, Germany"
+},
+{
+"email": "jobs@iph-hannover.de",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T13:30:35",
+"name": "Institut f\u00fcr Integrierte Produktion Hannover",
+"domain": "iph-hannover.de",
+"co_source": "wikidata",
+"city": "Hanover, Germany"
+},
+{
+"email": "info@iph-hannover.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:30:35",
+"name": "Institut f\u00fcr Integrierte Produktion Hannover",
+"domain": "iph-hannover.de",
+"co_source": "wikidata",
+"city": "Hanover, Germany"
+},
+{
+"email": "careers@bpro-solutions.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:30:38",
+"name": "B.PRO GmbH",
+"domain": "bpro-solutions.com",
+"co_source": "wikidata",
+"city": "Oberderdingen, Germany"
+},
+{
+"email": "careers@thyssenkrupp-rasselstein.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:30:50",
+"name": "ThyssenKrupp Rasselstein",
+"domain": "thyssenkrupp-rasselstein.com",
+"co_source": "wikidata",
+"city": "Andernach, Germany"
+},
+{
+"email": "careers@multiplex-rc.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:30:58",
+"name": "Multiplex Modellsport",
+"domain": "multiplex-rc.de",
+"co_source": "wikidata",
+"city": "Bretten, Germany"
+},
+{
+"email": "careers@cinemaxx.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:31:01",
+"name": "CinemaxX",
+"domain": "cinemaxx.de",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "store@blaser.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:31:13",
+"name": "Blaser",
+"domain": "blaser.de",
+"co_source": "wikidata",
+"city": "Isny im Allg\u00e4u, Germany"
+},
+{
+"email": "careers@rowenta.cz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:31:40",
+"name": "Rowenta",
+"domain": "rowenta.cz",
+"co_source": "wikidata",
+"city": "Erbach, Germany"
+},
+{
+"email": "careers@hdw.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:31:41",
+"name": "Howaldtswerke-Deutsche Werft",
+"domain": "hdw.de",
+"co_source": "wikidata",
+"city": "Kiel, Germany"
+},
+{
+"email": "careers@rowenta.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:31:42",
+"name": "Rowenta",
+"domain": "rowenta.de",
+"co_source": "wikidata",
+"city": "Erbach, Germany"
+},
+{
+"email": "careers@rowenta.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:31:54",
+"name": "Rowenta",
+"domain": "rowenta.com",
+"co_source": "wikidata",
+"city": "Erbach, Germany"
+},
+{
+"email": "careers@rowenta.be",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:32:02",
+"name": "Rowenta",
+"domain": "rowenta.be",
+"co_source": "wikidata",
+"city": "Erbach, Germany"
+},
+{
+"email": "careers@rowenta.fr",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:32:03",
+"name": "Rowenta",
+"domain": "rowenta.fr",
+"co_source": "wikidata",
+"city": "Erbach, Germany"
+},
+{
+"email": "david.arellano@vossloh.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:32:05",
+"name": "Vossloh",
+"domain": "vossloh.com",
+"co_source": "wikidata",
+"city": "Werdohl, Germany"
+},
+{
+"email": "ariel.nisperos@vossloh.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:32:05",
+"name": "Vossloh",
+"domain": "vossloh.com",
+"co_source": "wikidata",
+"city": "Werdohl, Germany"
+},
+{
+"email": "careers@staedtler.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:32:05",
+"name": "Staedtler",
+"domain": "staedtler.com",
+"co_source": "wikidata",
+"city": "Nuremberg, Germany"
+},
+{
+"email": "service@ergo.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:33:01",
+"name": "Ergo Lebensversicherung",
+"domain": "ergo.de",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "careers@eurofighter.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:34:04",
+"name": "Eurofighter Jagdflugzeug GmbH",
+"domain": "eurofighter.com",
+"co_source": "wikidata",
+"city": "Hallbergmoos, Germany"
+},
+{
+"email": "careers@fleischmann.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:34:06",
+"name": "Fleischmann",
+"domain": "fleischmann.de",
+"co_source": "wikidata",
+"city": "Heilsbronn, Germany"
+},
+{
+"email": "careers@artega.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:34:46",
+"name": "Artega Automobile",
+"domain": "artega.de",
+"co_source": "wikidata",
+"city": "Delbr\u00fcck, Germany"
+},
+{
+"email": "careers@viessmann.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:34:47",
+"name": "Viessmann",
+"domain": "viessmann.de",
+"co_source": "wikidata",
+"city": "Allendorf (Eder), Germany"
+},
+{
+"email": "info@chessbase.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:34:48",
+"name": "ChessBase",
+"domain": "chessbase.com",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "picture@chessbase.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:34:48",
+"name": "ChessBase",
+"domain": "chessbase.com",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "info@sinalco.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:34:48",
+"name": "Sinalco",
+"domain": "sinalco.com",
+"co_source": "wikidata",
+"city": "Detmold, Germany"
+},
+{
+"email": "service@newyorker.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:34:48",
+"name": "New Yorker",
+"domain": "newyorker.de",
+"co_source": "wikidata",
+"city": "Brunswick, Germany"
+},
+{
+"email": "careers@schunk-group.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:34:49",
+"name": "Schunk Group",
+"domain": "schunk-group.com",
+"co_source": "wikidata",
+"city": "Heuchelheim an der Lahn, Germany"
+},
+{
+"email": "careers@gaggenau.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:34:50",
+"name": "Gaggenau Hausger\u00e4te",
+"domain": "gaggenau.com",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "careers@auhagen.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:34:52",
+"name": "Auhagen GmbH",
+"domain": "auhagen.de",
+"co_source": "wikidata",
+"city": "Marienberg, Germany"
+},
+{
+"email": "contact.consumerproducts@arvato.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:34:55",
+"name": "Arvato Infoscore",
+"domain": "arvato.com",
+"co_source": "wikidata",
+"city": "Baden-Baden, Germany"
+},
+{
+"email": "careers@meinlpercussion.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:34:56",
+"name": "Meinl Percussion",
+"domain": "meinlpercussion.com",
+"co_source": "wikidata",
+"city": "Gutenstetten, Germany"
+},
+{
+"email": "careers@gruppe.schwarz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:34:58",
+"name": "Schwarz Group",
+"domain": "gruppe.schwarz",
+"co_source": "wikidata",
+"city": "Neckarsulm, Germany"
+},
+{
+"email": "careers@claas.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:35:04",
+"name": "Claas",
+"domain": "claas.com",
+"co_source": "wikidata",
+"city": "Harsewinkel, Germany"
+},
+{
+"email": "careers@jobo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T13:35:07",
+"name": "Jobo",
+"domain": "jobo.com",
+"co_source": "wikidata",
+"city": "Gummersbach, Germany"
+},
+{
+"email": "info@trocellen.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T13:35:24",
+"name": "Trocellen",
+"domain": "trocellen.com",
+"co_source": "wikidata",
+"city": "Troisdorf, Germany"
 }
 ]
 }
