@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-20T04:28:46",
+"updated": "2026-12-20T04:44:10",
 "stats": {
 "companies": 47571,
-"waiting_to_search": 4873,
-"no_email": 3775,
-"with_email": 38709
+"waiting_to_search": 4712,
+"no_email": 3794,
+"with_email": 38851
 },
 "contacts": [
 {
@@ -442924,6 +442924,1636 @@
 "created_at": "2026-12-20T04:28:42",
 "name": "Fremantle",
 "domain": "fremantle.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "jobs@mubi.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T04:29:13",
+"name": "Mubi",
+"domain": "mubi.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@burnsguitars.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:30:13",
+"name": "Burns London",
+"domain": "burnsguitars.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "sourcing@c-and-a.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:30:44",
+"name": "C&A",
+"domain": "c-and-a.com",
+"co_source": "wikidata",
+"city": "Vilvoorde, United Kingdom"
+},
+{
+"email": "careers@johnlobb.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:30:48",
+"name": "John Lobb Bootmaker",
+"domain": "johnlobb.com",
+"co_source": "wikidata",
+"city": "Paris, United Kingdom"
+},
+{
+"email": "careers@rakuten.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:30:50",
+"name": "Rakuten.co.uk",
+"domain": "rakuten.co.uk",
+"co_source": "wikidata",
+"city": "Jersey, United Kingdom"
+},
+{
+"email": "careers@caffenero.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:30:52",
+"name": "Caff\u00e8 Nero",
+"domain": "caffenero.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@claytonequip.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:30:55",
+"name": "Clayton Equipment Company",
+"domain": "claytonequip.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@thorntons.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:30:58",
+"name": "Thorntons",
+"domain": "thorntons.co.uk",
+"co_source": "wikidata",
+"city": "Alfreton, United Kingdom"
+},
+{
+"email": "careers@wedgwood.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:30:58",
+"name": "Wedgwood",
+"domain": "wedgwood.com",
+"co_source": "wikidata",
+"city": "Stoke-on-Trent, United Kingdom"
+},
+{
+"email": "careers@mathmos.se",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:30:59",
+"name": "Mathmos",
+"domain": "mathmos.se",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "onlineshop@wellcome.com.hk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:31:00",
+"name": "Wellcome",
+"domain": "wellcome.com.hk",
+"co_source": "wikidata",
+"city": "Hong Kong, United Kingdom"
+},
+{
+"email": "admin@mvm-films.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:31:02",
+"name": "MVM Films",
+"domain": "mvm-films.com",
+"co_source": "wikidata",
+"city": "Chepstow, United Kingdom"
+},
+{
+"email": "careers@liebig.fr",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:31:03",
+"name": "Liebig's Extract of Meat Company",
+"domain": "liebig.fr",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@iceland.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:31:03",
+"name": "Iceland",
+"domain": "iceland.co.uk",
+"co_source": "wikidata",
+"city": "Deeside, United Kingdom"
+},
+{
+"email": "internetuk@mathmos.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:31:05",
+"name": "Mathmos",
+"domain": "mathmos.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@mathmos.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:31:10",
+"name": "Mathmos",
+"domain": "mathmos.de",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@cunard.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:31:17",
+"name": "Cunard Line",
+"domain": "cunard.com",
+"co_source": "wikidata",
+"city": "Southampton, United Kingdom"
+},
+{
+"email": "careers@lr.org",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T04:31:24",
+"name": "Lloyd's Register",
+"domain": "lr.org",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "southamptongtc.reception@lr.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:31:24",
+"name": "Lloyd's Register",
+"domain": "lr.org",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "info@airstudios.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T04:31:25",
+"name": "Associated Independent Recording",
+"domain": "airstudios.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "bookings@airstudios.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:31:25",
+"name": "Associated Independent Recording",
+"domain": "airstudios.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@balticexchange.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:31:57",
+"name": "Baltic Exchange",
+"domain": "balticexchange.com",
+"co_source": "wikidata",
+"city": "Baltic Exchange, United Kingdom"
+},
+{
+"email": "careers@bakertillyinternational.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:04",
+"name": "Baker Tilly International",
+"domain": "bakertillyinternational.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@gola.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:05",
+"name": "Gola",
+"domain": "gola.co.uk",
+"co_source": "wikidata",
+"city": "Rawtenstall, United Kingdom"
+},
+{
+"email": "careers@delcam.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:19",
+"name": "Delcam",
+"domain": "delcam.com",
+"co_source": "wikidata",
+"city": "Birmingham, United Kingdom"
+},
+{
+"email": "careers@costa.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:30",
+"name": "Costa Coffee",
+"domain": "costa.co.uk",
+"co_source": "wikidata",
+"city": "Dunstable, United Kingdom"
+},
+{
+"email": "careers@banijay.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:32",
+"name": "Banijay Entertainment",
+"domain": "banijay.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "s.eve@wessexarch.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:34",
+"name": "Wessex Archaeology",
+"domain": "wessexarch.co.uk",
+"co_source": "wikidata",
+"city": "Salisbury, United Kingdom"
+},
+{
+"email": "c.budd@wessexarch.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:34",
+"name": "Wessex Archaeology",
+"domain": "wessexarch.co.uk",
+"co_source": "wikidata",
+"city": "Salisbury, United Kingdom"
+},
+{
+"email": "careers@amcnetworks.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:39",
+"name": "AMC Networks International",
+"domain": "amcnetworks.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "hr@cheynecapital.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:40",
+"name": "Cheyne Capital Management",
+"domain": "cheynecapital.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "info@cheynecapital.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:40",
+"name": "Cheyne Capital Management",
+"domain": "cheynecapital.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "vc@hooky.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:45",
+"name": "Hook Norton Brewery",
+"domain": "hooky.co.uk",
+"co_source": "wikidata",
+"city": "Hook Norton, United Kingdom"
+},
+{
+"email": "enquiries@hooky.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:45",
+"name": "Hook Norton Brewery",
+"domain": "hooky.co.uk",
+"co_source": "wikidata",
+"city": "Hook Norton, United Kingdom"
+},
+{
+"email": "careers@derwentart.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:45",
+"name": "Derwent Cumberland Pencil Company",
+"domain": "derwentart.com",
+"co_source": "wikidata",
+"city": "Cumberland, United Kingdom"
+},
+{
+"email": "careers@berghaus.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:46",
+"name": "Berghaus",
+"domain": "berghaus.com",
+"co_source": "wikidata",
+"city": "Sunderland, United Kingdom"
+},
+{
+"email": "careers@hovertravel.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:52",
+"name": "Hovertravel",
+"domain": "hovertravel.co.uk",
+"co_source": "wikidata",
+"city": "Southsea, United Kingdom"
+},
+{
+"email": "careers@brooksengland.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:56",
+"name": "Brooks England",
+"domain": "brooksengland.com",
+"co_source": "wikidata",
+"city": "Smethwick, United Kingdom"
+},
+{
+"email": "talent@qs.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T04:32:59",
+"name": "Quacquarelli Symonds",
+"domain": "qs.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@glgpartners.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:33:05",
+"name": "GLG Partners",
+"domain": "glgpartners.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "gameon@jaqueslondon.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:33:05",
+"name": "Jaques of London",
+"domain": "jaqueslondon.co.uk",
+"co_source": "wikidata",
+"city": "Edenbridge, United Kingdom"
+},
+{
+"email": "mail@roughguides.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:33:08",
+"name": "Rough Guides",
+"domain": "roughguides.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "customercare@kwik-fit.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:33:09",
+"name": "Kwik Fit",
+"domain": "kwik-fit.com",
+"co_source": "wikidata",
+"city": "Harderwijk, United Kingdom"
+},
+{
+"email": "fleetinfo@kwik-fit.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:33:09",
+"name": "Kwik Fit",
+"domain": "kwik-fit.com",
+"co_source": "wikidata",
+"city": "Harderwijk, United Kingdom"
+},
+{
+"email": "careers@camelotgroup.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:33:21",
+"name": "Camelot Group",
+"domain": "camelotgroup.co.uk",
+"co_source": "wikidata",
+"city": "Watford, United Kingdom"
+},
+{
+"email": "careers@drmartens.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:33:35",
+"name": "Dr. Martens",
+"domain": "drmartens.com",
+"co_source": "wikidata",
+"city": "Wollaston, United Kingdom"
+},
+{
+"email": "oscar@motionpic.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:33:44",
+"name": "Motion Pictures, S.A.",
+"domain": "motionpic.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "tony@motionpic.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:33:44",
+"name": "Motion Pictures, S.A.",
+"domain": "motionpic.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "klanten@kwik-fit.nl",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:33:52",
+"name": "Kwik Fit",
+"domain": "kwik-fit.nl",
+"co_source": "wikidata",
+"city": "Harderwijk, United Kingdom"
+},
+{
+"email": "careers@dunfermline.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:34:05",
+"name": "Dunfermline Building Society",
+"domain": "dunfermline.com",
+"co_source": "wikidata",
+"city": "Dunfermline, United Kingdom"
+},
+{
+"email": "london@eiu.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:34:12",
+"name": "Economist Intelligence Unit",
+"domain": "eiu.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "americas@eiu.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:34:12",
+"name": "Economist Intelligence Unit",
+"domain": "eiu.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@carltonsports.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:34:24",
+"name": "Carlton Sports",
+"domain": "carltonsports.com",
+"co_source": "wikidata",
+"city": "England, United Kingdom"
+},
+{
+"email": "yusuke.abe@cliffordchance.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:34:29",
+"name": "Clifford Chance",
+"domain": "cliffordchance.com",
+"co_source": "wikidata",
+"city": "10 Upper Bank Street, United Kingdom"
+},
+{
+"email": "robin.abraham@cliffordchance.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:34:29",
+"name": "Clifford Chance",
+"domain": "cliffordchance.com",
+"co_source": "wikidata",
+"city": "10 Upper Bank Street, United Kingdom"
+},
+{
+"email": "careers@topman.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:34:32",
+"name": "Topman",
+"domain": "topman.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "pr@news.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:34:32",
+"name": "News UK",
+"domain": "news.co.uk",
+"co_source": "wikidata",
+"city": "The News Building, United Kingdom"
+},
+{
+"email": "careers@hackett.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:34:36",
+"name": "Hackett",
+"domain": "hackett.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@craghoppers.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:34:41",
+"name": "Craghoppers",
+"domain": "craghoppers.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@virginmedia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:34:43",
+"name": "Virgin Media",
+"domain": "virginmedia.com",
+"co_source": "wikidata",
+"city": "New York City, United Kingdom"
+},
+{
+"email": "easyfamilyofbrands@easy.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:34:44",
+"name": "easyGroup",
+"domain": "easy.com",
+"co_source": "wikidata",
+"city": "Kensington, United Kingdom"
+},
+{
+"email": "careers@skyscanner.ae",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:15",
+"name": "Skyscanner",
+"domain": "skyscanner.ae",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:17",
+"name": "Skyscanner",
+"domain": "skyscanner.ie",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:17",
+"name": "Skyscanner",
+"domain": "skyscanner.de",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.it",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:18",
+"name": "Skyscanner",
+"domain": "skyscanner.it",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.jp",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:18",
+"name": "Skyscanner",
+"domain": "skyscanner.jp",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.ch",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:18",
+"name": "Skyscanner",
+"domain": "skyscanner.ch",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.dk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:19",
+"name": "Skyscanner",
+"domain": "skyscanner.dk",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.fr",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:19",
+"name": "Skyscanner",
+"domain": "skyscanner.fr",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.fi",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:20",
+"name": "Skyscanner",
+"domain": "skyscanner.fi",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:20",
+"name": "Skyscanner",
+"domain": "skyscanner.com.au",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:20",
+"name": "Skyscanner",
+"domain": "skyscanner.com",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:20",
+"name": "Skyscanner",
+"domain": "skyscanner.net",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.es",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:21",
+"name": "Skyscanner",
+"domain": "skyscanner.es",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@moore-global.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:28",
+"name": "Moore Global",
+"domain": "moore-global.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@biletbayi.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:28",
+"name": "Skyscanner",
+"domain": "biletbayi.com",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.co.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:29",
+"name": "Skyscanner",
+"domain": "skyscanner.co.in",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "recruitment@maginternational.org",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:53",
+"name": "Mines Advisory Group",
+"domain": "maginternational.org",
+"co_source": "wikidata",
+"city": "Manchester, United Kingdom"
+},
+{
+"email": "info@maginternational.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:36:53",
+"name": "Mines Advisory Group",
+"domain": "maginternational.org",
+"co_source": "wikidata",
+"city": "Manchester, United Kingdom"
+},
+{
+"email": "recruitment.operations@paconsulting.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T04:37:07",
+"name": "PA Consulting Group",
+"domain": "paconsulting.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "digitalmarketing@paconsulting.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T04:37:07",
+"name": "PA Consulting Group",
+"domain": "paconsulting.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@emerald.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:37:16",
+"name": "Emerald Publishing Limited",
+"domain": "emerald.com",
+"co_source": "wikidata",
+"city": "Bingley, United Kingdom"
+},
+{
+"email": "careers@turna.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:37:20",
+"name": "Skyscanner",
+"domain": "turna.com",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.nl",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:37:45",
+"name": "Skyscanner",
+"domain": "skyscanner.nl",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.no",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:37:51",
+"name": "Skyscanner",
+"domain": "skyscanner.no",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.ru",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:37:52",
+"name": "Skyscanner",
+"domain": "skyscanner.ru",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@skyscanner.se",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:37:54",
+"name": "Skyscanner",
+"domain": "skyscanner.se",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "mhortaecosta@phillips.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T04:37:57",
+"name": "Phillips",
+"domain": "phillips.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "dbatista@phillips.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T04:37:57",
+"name": "Phillips",
+"domain": "phillips.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@skyscanner.pl",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:37:59",
+"name": "Skyscanner",
+"domain": "skyscanner.pl",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "tammy.obrien@tattersalls.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T04:37:59",
+"name": "Tattersalls",
+"domain": "tattersalls.com",
+"co_source": "wikidata",
+"city": "Newmarket, United Kingdom"
+},
+{
+"email": "tattersallsonline@tattersalls.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T04:37:59",
+"name": "Tattersalls",
+"domain": "tattersalls.com",
+"co_source": "wikidata",
+"city": "Newmarket, United Kingdom"
+},
+{
+"email": "careers@tianxun.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:38:01",
+"name": "Skyscanner",
+"domain": "tianxun.com",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "hr_services@aero.bombardier.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T04:38:02",
+"name": "Short Brothers",
+"domain": "bombardier.com",
+"co_source": "wikidata",
+"city": "Belfast, United Kingdom"
+},
+{
+"email": "careers@helptheaged.org.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:38:05",
+"name": "Help the Aged",
+"domain": "helptheaged.org.uk",
+"co_source": "wikidata",
+"city": "United Kingdom, United Kingdom"
+},
+{
+"email": "enquiries@laing.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:38:07",
+"name": "John Laing plc",
+"domain": "laing.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "companysecretary@laing.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:38:07",
+"name": "John Laing plc",
+"domain": "laing.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "online@garrard.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:38:09",
+"name": "Garrard & Co",
+"domain": "garrard.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@tcifund.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:38:10",
+"name": "The Children's Investment Fund Management",
+"domain": "tcifund.com",
+"co_source": "wikidata",
+"city": "Clifford Street, United Kingdom"
+},
+{
+"email": "careers@selfridges.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:38:14",
+"name": "Selfridges",
+"domain": "selfridges.com",
+"co_source": "wikidata",
+"city": "Selfridges, United Kingdom"
+},
+{
+"email": "lloydsbrokerrelations@lloyds.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:38:21",
+"name": "Lloyd's of London",
+"domain": "lloyds.com",
+"co_source": "wikidata",
+"city": "Lloyd's building, United Kingdom"
+},
+{
+"email": "coverholders@lloyds.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:38:21",
+"name": "Lloyd's of London",
+"domain": "lloyds.com",
+"co_source": "wikidata",
+"city": "Lloyd's building, United Kingdom"
+},
+{
+"email": "talentacquisition@postoffice.co.uk",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T04:38:29",
+"name": "Post Office Limited",
+"domain": "postoffice.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@marlinsportscars.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:38:30",
+"name": "Marlin",
+"domain": "marlinsportscars.co.uk",
+"co_source": "wikidata",
+"city": "Crediton, United Kingdom"
+},
+{
+"email": "careers@lauraashley.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:38:39",
+"name": "Laura Ashley plc",
+"domain": "lauraashley.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@lauraashleyusa.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:38:57",
+"name": "Laura Ashley plc",
+"domain": "lauraashleyusa.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "msprange@mongoosepublishing.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:02",
+"name": "Mongoose Publishing",
+"domain": "mongoosepublishing.com",
+"co_source": "wikidata",
+"city": "Swindon, United Kingdom"
+},
+{
+"email": "itreccanichinelli@mongoosepublishing.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:02",
+"name": "Mongoose Publishing",
+"domain": "mongoosepublishing.com",
+"co_source": "wikidata",
+"city": "Swindon, United Kingdom"
+},
+{
+"email": "careers@pocruises.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:02",
+"name": "P&O Cruises",
+"domain": "pocruises.com",
+"co_source": "wikidata",
+"city": "Southampton, United Kingdom"
+},
+{
+"email": "careers@whyteandmackay.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:17",
+"name": "Whyte and Mackay",
+"domain": "whyteandmackay.co.uk",
+"co_source": "wikidata",
+"city": "Glasgow, United Kingdom"
+},
+{
+"email": "megan.keech@radicalmotorsport.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:25",
+"name": "Radical Sportscars",
+"domain": "radicalmotorsport.com",
+"co_source": "wikidata",
+"city": "Peterborough, United Kingdom"
+},
+{
+"email": "chris.pruden@radicalmotorsport.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:25",
+"name": "Radical Sportscars",
+"domain": "radicalmotorsport.com",
+"co_source": "wikidata",
+"city": "Peterborough, United Kingdom"
+},
+{
+"email": "careers@wychwood.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:29",
+"name": "Wychwood Brewery",
+"domain": "wychwood.co.uk",
+"co_source": "wikidata",
+"city": "Witney, United Kingdom"
+},
+{
+"email": "careers@introversion.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:35",
+"name": "Introversion Software",
+"domain": "introversion.co.uk",
+"co_source": "wikidata",
+"city": "Walton-on-Thames, United Kingdom"
+},
+{
+"email": "contact@jjwhotels.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:36",
+"name": "JJW Hotels & Resorts",
+"domain": "jjwhotels.com",
+"co_source": "wikidata",
+"city": "Paris, United Kingdom"
+},
+{
+"email": "headoffice@jjwhotels.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:36",
+"name": "JJW Hotels & Resorts",
+"domain": "jjwhotels.com",
+"co_source": "wikidata",
+"city": "Paris, United Kingdom"
+},
+{
+"email": "careers@letraset.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:40",
+"name": "Letraset",
+"domain": "letraset.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@imocarwash.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:42",
+"name": "IMO Car Wash",
+"domain": "imocarwash.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@lch.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:49",
+"name": "LCH Ltd",
+"domain": "lch.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@sheffieldforgemasters.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:55",
+"name": "Sheffield Forgemasters",
+"domain": "sheffieldforgemasters.com",
+"co_source": "wikidata",
+"city": "Sheffield, United Kingdom"
+},
+{
+"email": "careers@qinetiq.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:56",
+"name": "QinetiQ",
+"domain": "qinetiq.com",
+"co_source": "wikidata",
+"city": "Farnborough, United Kingdom"
+},
+{
+"email": "careers@lppm.org.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:39:59",
+"name": "London Platinum And Palladium Market",
+"domain": "lppm.org.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@topshop.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:40:21",
+"name": "Topshop",
+"domain": "topshop.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@minimax.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:40:22",
+"name": "Minimax",
+"domain": "minimax.de",
+"co_source": "wikidata",
+"city": "Bad Oldesloe, United Kingdom"
+},
+{
+"email": "help@turnbullandasser.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T04:41:01",
+"name": "Turnbull & Asser",
+"domain": "turnbullandasser.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@officialcharts.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:41:23",
+"name": "Official Charts Company",
+"domain": "officialcharts.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@delta-motorsport.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:41:23",
+"name": "Delta Motorsport",
+"domain": "delta-motorsport.com",
+"co_source": "wikidata",
+"city": "Silverstone, United Kingdom"
+},
+{
+"email": "careers@specsavers.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:41:24",
+"name": "Specsavers",
+"domain": "specsavers.com",
+"co_source": "wikidata",
+"city": "United Kingdom, United Kingdom"
+},
+{
+"email": "careers@premierinn.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:41:50",
+"name": "Premier Inn",
+"domain": "premierinn.de",
+"co_source": "wikidata",
+"city": "Dunstable, United Kingdom"
+},
+{
+"email": "careers@premierinn.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:41:51",
+"name": "Premier Inn",
+"domain": "premierinn.com",
+"co_source": "wikidata",
+"city": "Dunstable, United Kingdom"
+},
+{
+"email": "careers@ism.golf",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:42:01",
+"name": "International Sports Management",
+"domain": "ism.golf",
+"co_source": "wikidata",
+"city": "Cheshire, United Kingdom"
+},
+{
+"email": "retail.help@freesat.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:42:01",
+"name": "Freesat",
+"domain": "freesat.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom, United Kingdom"
+},
+{
+"email": "careers@royaldoulton.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:42:03",
+"name": "Royal Doulton",
+"domain": "royaldoulton.com",
+"co_source": "wikidata",
+"city": "Stoke-on-Trent, United Kingdom"
+},
+{
+"email": "careers@matrixgames.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:42:04",
+"name": "Matrix Games",
+"domain": "matrixgames.com",
+"co_source": "wikidata",
+"city": "Epsom, United Kingdom"
+},
+{
+"email": "careers@swanhunter.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:42:08",
+"name": "Swan Hunter",
+"domain": "swanhunter.com",
+"co_source": "wikidata",
+"city": "River Tyne, United Kingdom"
+},
+{
+"email": "parts@westfield-sportscars.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:42:11",
+"name": "Westfield Sportscars",
+"domain": "westfield-sportscars.co.uk",
+"co_source": "wikidata",
+"city": "Kingswinford, United Kingdom"
+},
+{
+"email": "careers@insightguides.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:42:13",
+"name": "Insight Guides",
+"domain": "insightguides.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "enquiries@royalcrownderby.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:42:13",
+"name": "Royal Crown Derby",
+"domain": "royalcrownderby.co.uk",
+"co_source": "wikidata",
+"city": "City of Derby, United Kingdom"
+},
+{
+"email": "membership.ops@campingandcaravanningclub.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:42:14",
+"name": "Camping and Caravanning Club",
+"domain": "campingandcaravanningclub.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@novationmusic.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:42:14",
+"name": "Novation Digital Music Systems",
+"domain": "novationmusic.com",
+"co_source": "wikidata",
+"city": "High Wycombe, United Kingdom"
+},
+{
+"email": "people@vitsoe.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T04:42:35",
+"name": "Vits\u0153",
+"domain": "vitsoe.com",
+"co_source": "wikidata",
+"city": "Leamington Spa, United Kingdom"
+},
+{
+"email": "careers@pobjoy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:42:42",
+"name": "Pobjoy Mint",
+"domain": "pobjoy.com",
+"co_source": "wikidata",
+"city": "Tadworth, United Kingdom"
+},
+{
+"email": "careers@faberge.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:42:59",
+"name": "House of Faberg\u00e9",
+"domain": "faberge.com",
+"co_source": "wikidata",
+"city": "Saint Petersburg, United Kingdom"
+},
+{
+"email": "reservation.klia2@tunehotels.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:02",
+"name": "Tune Hotels",
+"domain": "tunehotels.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "enquiry@tunehotels.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:02",
+"name": "Tune Hotels",
+"domain": "tunehotels.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@travelex.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:03",
+"name": "Travelex",
+"domain": "travelex.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "retailcsc@travelex.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:09",
+"name": "Travelex",
+"domain": "travelex.com.au",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "wholesalebanknotes@travelex.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:09",
+"name": "Travelex",
+"domain": "travelex.com.au",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "infocomercial@travelexbank.com.br",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:13",
+"name": "Travelex",
+"domain": "travelexbank.com.br",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@sycoentertainment.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:16",
+"name": "Syco Entertainment",
+"domain": "sycoentertainment.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@lioncapital.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:29",
+"name": "Lion Capital LLP",
+"domain": "lioncapital.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@bettys.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:32",
+"name": "Bettys and Taylors of Harrogate",
+"domain": "bettys.co.uk",
+"co_source": "wikidata",
+"city": "Harrogate, United Kingdom"
+},
+{
+"email": "careers@tetley.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:41",
+"name": "Tetley",
+"domain": "tetley.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@daltonmaag.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:49",
+"name": "Dalton Maag",
+"domain": "daltonmaag.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "newbusiness@daltonmaag.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:49",
+"name": "Dalton Maag",
+"domain": "daltonmaag.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@canterbury.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:51",
+"name": "Canterbury of New Zealand",
+"domain": "canterbury.com",
+"co_source": "wikidata",
+"city": "Auckland, United Kingdom"
+},
+{
+"email": "report.phishing@virginmoney.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:52",
+"name": "Virgin Money UK",
+"domain": "virginmoney.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@ulsterbank.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:54",
+"name": "Ulster Bank",
+"domain": "ulsterbank.ie",
+"co_source": "wikidata",
+"city": "Dublin, United Kingdom"
+},
+{
+"email": "careers@natwest.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:43:58",
+"name": "National Westminster Bank",
+"domain": "natwest.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@mercers.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:44:01",
+"name": "Worshipful Company of Mercers",
+"domain": "mercers.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@slazenger.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:44:02",
+"name": "Slazenger",
+"domain": "slazenger.com",
+"co_source": "wikidata",
+"city": "Shirebrook, United Kingdom"
+},
+{
+"email": "careers@blackstaramps.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:44:05",
+"name": "Blackstar Amplification",
+"domain": "blackstaramps.com",
+"co_source": "wikidata",
+"city": "Northampton, United Kingdom"
+},
+{
+"email": "careers@broadcastingpressguild.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T04:44:06",
+"name": "Broadcasting Press Guild",
+"domain": "broadcastingpressguild.org",
 "co_source": "wikidata",
 "city": "London, United Kingdom"
 }
