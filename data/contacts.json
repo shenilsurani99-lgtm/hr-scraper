@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-20T07:46:20",
+"updated": "2026-12-20T08:01:31",
 "stats": {
 "companies": 47571,
-"waiting_to_search": 2807,
-"no_email": 4022,
-"with_email": 40528
+"waiting_to_search": 2641,
+"no_email": 4047,
+"with_email": 40669
 },
 "contacts": [
 {
@@ -464136,6 +464136,1696 @@
 "domain": "lallemand.com",
 "co_source": "wikidata",
 "city": "Gloucester, United Kingdom"
+},
+{
+"email": "careers@iproov.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T07:46:40",
+"name": "iProov (United Kingdom)",
+"domain": "iproov.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "contact@iproov.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T07:46:40",
+"name": "iProov (United Kingdom)",
+"domain": "iproov.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "info@amphenol-invotec.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T07:47:05",
+"name": "Amphenol Invotec",
+"domain": "amphenol-invotec.com",
+"co_source": "wikidata",
+"city": "Tamworth, United Kingdom"
+},
+{
+"email": "design.intro@amphenol-invotec.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:47:05",
+"name": "Amphenol Invotec",
+"domain": "amphenol-invotec.com",
+"co_source": "wikidata",
+"city": "Tamworth, United Kingdom"
+},
+{
+"email": "info@midlandsaerospace.org.uk",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T07:47:07",
+"name": "Midlands Aerospace Alliance",
+"domain": "midlandsaerospace.org.uk",
+"co_source": "wikidata",
+"city": "Coventry, United Kingdom"
+},
+{
+"email": "careers@asymptote.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:47:28",
+"name": "Asymptote (United Kingdom)",
+"domain": "asymptote.co.uk",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "careers@ist.org.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:47:31",
+"name": "Institute of Spring Technology",
+"domain": "ist.org.uk",
+"co_source": "wikidata",
+"city": "Sheffield, United Kingdom"
+},
+{
+"email": "careers@optocap.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:47:35",
+"name": "Optocap (United Kingdom)",
+"domain": "optocap.com",
+"co_source": "wikidata",
+"city": "Livingston, United Kingdom"
+},
+{
+"email": "careers@orthox.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:47:42",
+"name": "Orthox (United Kingdom)",
+"domain": "orthox.co.uk",
+"co_source": "wikidata",
+"city": "Abingdon-on-Thames, United Kingdom"
+},
+{
+"email": "careers@lightpointmedical.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:00",
+"name": "Lightpoint Medical (United Kingdom)",
+"domain": "lightpointmedical.com",
+"co_source": "wikidata",
+"city": "Rickmansworth, United Kingdom"
+},
+{
+"email": "careers@vantia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:02",
+"name": "Vantia (United Kingdom)",
+"domain": "vantia.com",
+"co_source": "wikidata",
+"city": "Southampton, United Kingdom"
+},
+{
+"email": "careers@ttr-ltd.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:05",
+"name": "Transport & Travel Research (United Kingdom)",
+"domain": "ttr-ltd.com",
+"co_source": "wikidata",
+"city": "Nottingham, United Kingdom"
+},
+{
+"email": "careers@takedacam.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:05",
+"name": "Takeda (United Kingdom)",
+"domain": "takedacam.com",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "ccs@ccsglobalgroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:06",
+"name": "CCS Global Group",
+"domain": "ccsglobalgroup.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@tscis.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:11",
+"name": "Technical Software Consulting",
+"domain": "tscis.com",
+"co_source": "wikidata",
+"city": "Milton Keynes, United Kingdom"
+},
+{
+"email": "careers@trust-itservices.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:14",
+"name": "Trust IT Services",
+"domain": "trust-itservices.com",
+"co_source": "wikidata",
+"city": "Enfield, United Kingdom"
+},
+{
+"email": "careers@biocatalysts.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:16",
+"name": "Biocatalysts (United Kingdom)",
+"domain": "biocatalysts.com",
+"co_source": "wikidata",
+"city": "Cardiff, United Kingdom"
+},
+{
+"email": "careers@westofenglandlep.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:18",
+"name": "West of England Local Enterprise Partnership (United Kingdom)",
+"domain": "westofenglandlep.co.uk",
+"co_source": "wikidata",
+"city": "Bristol, United Kingdom"
+},
+{
+"email": "careers@k-int.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:27",
+"name": "Knowledge Integration (United Kingdom)",
+"domain": "k-int.com",
+"co_source": "wikidata",
+"city": "Sheffield, United Kingdom"
+},
+{
+"email": "info.at@technopolis-group.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:34",
+"name": "Technopolis",
+"domain": "technopolis-group.com",
+"co_source": "wikidata",
+"city": "Brighton, United Kingdom"
+},
+{
+"email": "info.be@technopolis-group.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:34",
+"name": "Technopolis",
+"domain": "technopolis-group.com",
+"co_source": "wikidata",
+"city": "Brighton, United Kingdom"
+},
+{
+"email": "careers@vectos.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:35",
+"name": "Vectos (United Kingdom)",
+"domain": "vectos.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "mta@pbltechnology.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:40",
+"name": "Plant Bioscience Limited (United Kingdom)",
+"domain": "pbltechnology.com",
+"co_source": "wikidata",
+"city": "Norwich, United Kingdom"
+},
+{
+"email": "info@pbltechnology.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:40",
+"name": "Plant Bioscience Limited (United Kingdom)",
+"domain": "pbltechnology.com",
+"co_source": "wikidata",
+"city": "Norwich, United Kingdom"
+},
+{
+"email": "careers@alcontrol.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:45",
+"name": "ALcontrol Laboratories",
+"domain": "alcontrol.com",
+"co_source": "wikidata",
+"city": "Hawarden, United Kingdom"
+},
+{
+"email": "futuretalent@ridge.co.uk",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T07:48:48",
+"name": "Ridge and Partners",
+"domain": "ridge.co.uk",
+"co_source": "wikidata",
+"city": "Woodstock, United Kingdom"
+},
+{
+"email": "careers@nonwovens-innovation.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:09",
+"name": "Nonwovens Innovation & Research Institute",
+"domain": "nonwovens-innovation.com",
+"co_source": "wikidata",
+"city": "Leeds, United Kingdom"
+},
+{
+"email": "careers@barduk.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:13",
+"name": "Bard (United Kingdom)",
+"domain": "barduk.com",
+"co_source": "wikidata",
+"city": "Crawley, United Kingdom"
+},
+{
+"email": "careers@novactabio.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:14",
+"name": "Novacta (United Kingdom)",
+"domain": "novactabio.com",
+"co_source": "wikidata",
+"city": "Welwyn Garden City, United Kingdom"
+},
+{
+"email": "careers@onteca.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:16",
+"name": "Onteca (United Kingdom)",
+"domain": "onteca.com",
+"co_source": "wikidata",
+"city": "Liverpool, United Kingdom"
+},
+{
+"email": "careers@pragmaticprinting.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:17",
+"name": "PragmatIC (United Kingdom)",
+"domain": "pragmaticprinting.com",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "sustainability@ytl.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:27",
+"name": "YTL (United Kingdom)",
+"domain": "ytl.com",
+"co_source": "wikidata",
+"city": "Bath, United Kingdom"
+},
+{
+"email": "office@rinicom.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:27",
+"name": "Rinicom (United Kingdom)",
+"domain": "rinicom.com",
+"co_source": "wikidata",
+"city": "Lancaster, United Kingdom"
+},
+{
+"email": "careers@pontydysgu.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:29",
+"name": "Pontydysgu",
+"domain": "pontydysgu.org",
+"co_source": "wikidata",
+"city": "Pontypridd, United Kingdom"
+},
+{
+"email": "marketing@mirada-medical.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:40",
+"name": "Mirada Medical (United Kingdom)",
+"domain": "mirada-medical.com",
+"co_source": "wikidata",
+"city": "Oxford, United Kingdom"
+},
+{
+"email": "info@mirada-medical.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:40",
+"name": "Mirada Medical (United Kingdom)",
+"domain": "mirada-medical.com",
+"co_source": "wikidata",
+"city": "Oxford, United Kingdom"
+},
+{
+"email": "patients@oruk.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:42",
+"name": "Orthopaedic Research",
+"domain": "oruk.org",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@oruk.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:42",
+"name": "Orthopaedic Research",
+"domain": "oruk.org",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@omnisense.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:52",
+"name": "Omnisense (United Kingdom)",
+"domain": "omnisense.co.uk",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "careers@smithers.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:54",
+"name": "Smithers Group (United Kingdom)",
+"domain": "smithers.com",
+"co_source": "wikidata",
+"city": "Shawbury, United Kingdom"
+},
+{
+"email": "careers@ocrobotics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:49:57",
+"name": "Oliver Crispin Robotics (United Kingdom)",
+"domain": "ocrobotics.com",
+"co_source": "wikidata",
+"city": "Bristol, United Kingdom"
+},
+{
+"email": "careers@specto-natura.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:50:08",
+"name": "Specto Natura",
+"domain": "specto-natura.co.uk",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "info@releasemobile.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:50:14",
+"name": "Release Mobile (United Kingdom)",
+"domain": "releasemobile.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@sauf.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:50:18",
+"name": "Sauf Consulting",
+"domain": "sauf.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@spreendt.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:50:21",
+"name": "Spree NDT",
+"domain": "spreendt.co.uk",
+"co_source": "wikidata",
+"city": "Sittingbourne, United Kingdom"
+},
+{
+"email": "careers@tinsleybridge.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:50:28",
+"name": "Tinsley Bridge Group",
+"domain": "tinsleybridge.co.uk",
+"co_source": "wikidata",
+"city": "Sheffield, United Kingdom"
+},
+{
+"email": "careers@tokamakenergy.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:50:29",
+"name": "Tokamak Energy",
+"domain": "tokamakenergy.co.uk",
+"co_source": "wikidata",
+"city": "Abingdon-on-Thames, United Kingdom"
+},
+{
+"email": "info@spacesyntax.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:50:36",
+"name": "Space Syntax (United Kingdom)",
+"domain": "spacesyntax.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "london@spacesyntax.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:50:36",
+"name": "Space Syntax (United Kingdom)",
+"domain": "spacesyntax.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@thermacore-europe.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:50:50",
+"name": "Thermacore (United Kingdom)",
+"domain": "thermacore-europe.com",
+"co_source": "wikidata",
+"city": "Ashington, United Kingdom"
+},
+{
+"email": "careers@ubisense.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:50:53",
+"name": "Ubisense",
+"domain": "ubisense.net",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "enquiries@the-mtc.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:50:55",
+"name": "Manufacturing Technology Centre",
+"domain": "the-mtc.org",
+"co_source": "wikidata",
+"city": "Coventry, United Kingdom"
+},
+{
+"email": "joyce.yip@the-mtc.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:50:55",
+"name": "Manufacturing Technology Centre",
+"domain": "the-mtc.org",
+"co_source": "wikidata",
+"city": "Coventry, United Kingdom"
+},
+{
+"email": "info@cohortplc.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:51:05",
+"name": "Cohort plc",
+"domain": "cohortplc.com",
+"co_source": "wikidata",
+"city": "Theale, United Kingdom"
+},
+{
+"email": "marketing@cohortplc.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:51:05",
+"name": "Cohort plc",
+"domain": "cohortplc.com",
+"co_source": "wikidata",
+"city": "Theale, United Kingdom"
+},
+{
+"email": "careers@ddinternational.org.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:51:07",
+"name": "Development Delivery International",
+"domain": "ddinternational.org.uk",
+"co_source": "wikidata",
+"city": "Aylesford, United Kingdom"
+},
+{
+"email": "ashford@tonygee.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:51:14",
+"name": "Tony Gee and Partners",
+"domain": "tonygee.com",
+"co_source": "wikidata",
+"city": "Esher, United Kingdom"
+},
+{
+"email": "birmingham@tonygee.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:51:14",
+"name": "Tony Gee and Partners",
+"domain": "tonygee.com",
+"co_source": "wikidata",
+"city": "Esher, United Kingdom"
+},
+{
+"email": "careers@veolia.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:51:17",
+"name": "Veolia UK",
+"domain": "veolia.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "info@tisics.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:51:19",
+"name": "TISICS (United Kingdom)",
+"domain": "tisics.co.uk",
+"co_source": "wikidata",
+"city": "Farnborough, United Kingdom"
+},
+{
+"email": "space@tisics.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:51:19",
+"name": "TISICS (United Kingdom)",
+"domain": "tisics.co.uk",
+"co_source": "wikidata",
+"city": "Farnborough, United Kingdom"
+},
+{
+"email": "nshorter@velcourt.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:51:52",
+"name": "Velcourt (United Kingdom)",
+"domain": "velcourt.co.uk",
+"co_source": "wikidata",
+"city": "Ledbury, United Kingdom"
+},
+{
+"email": "headoffice@velcourt.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:51:52",
+"name": "Velcourt (United Kingdom)",
+"domain": "velcourt.co.uk",
+"co_source": "wikidata",
+"city": "Ledbury, United Kingdom"
+},
+{
+"email": "careers@tunstall.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:51:53",
+"name": "Tunstall Healthcare",
+"domain": "tunstall.co.uk",
+"co_source": "wikidata",
+"city": "Whitley Bay, United Kingdom"
+},
+{
+"email": "sara@wowbaggerproductions.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:51:58",
+"name": "Wowbagger Productions",
+"domain": "wowbaggerproductions.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@sms-plc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:51:59",
+"name": "SMS plc",
+"domain": "sms-plc.com",
+"co_source": "wikidata",
+"city": "Glasgow, United Kingdom"
+},
+{
+"email": "careers@grenson.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:52:09",
+"name": "Grenson",
+"domain": "grenson.com",
+"co_source": "wikidata",
+"city": "Rushden, United Kingdom"
+},
+{
+"email": "careers@fiosgenomics.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T07:52:32",
+"name": "Fios Genomics (United Kingdom)",
+"domain": "fiosgenomics.com",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "info@fiosgenomics.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T07:52:32",
+"name": "Fios Genomics (United Kingdom)",
+"domain": "fiosgenomics.com",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "info@clsdiagnostics.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T07:52:49",
+"name": "Cambridge Life Sciences (United Kingdom)",
+"domain": "clsdiagnostics.com",
+"co_source": "wikidata",
+"city": "Ely, United Kingdom"
+},
+{
+"email": "general enquiries: info@clsdiagnostics.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T07:52:49",
+"name": "Cambridge Life Sciences (United Kingdom)",
+"domain": "clsdiagnostics.com",
+"co_source": "wikidata",
+"city": "Ely, United Kingdom"
+},
+{
+"email": "careers@airfuelsynthesis.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:12",
+"name": "Air Fuel Synthesis (United Kingdom)",
+"domain": "airfuelsynthesis.com",
+"co_source": "wikidata",
+"city": "Darlington, United Kingdom"
+},
+{
+"email": "careers@badrilla.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:14",
+"name": "Badrilla (United Kingdom)",
+"domain": "badrilla.com",
+"co_source": "wikidata",
+"city": "Leeds, United Kingdom"
+},
+{
+"email": "careers@xeroscleaning.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:17",
+"name": "Xeros (United Kingdom)",
+"domain": "xeroscleaning.com",
+"co_source": "wikidata",
+"city": "Rotherham, United Kingdom"
+},
+{
+"email": "careers@cad-scan.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:36",
+"name": "CadScan (United Kingdom)",
+"domain": "cad-scan.co.uk",
+"co_source": "wikidata",
+"city": "Chester, United Kingdom"
+},
+{
+"email": "careers@f6s.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:39",
+"name": "F6S",
+"domain": "f6s.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@intelligentfingerprinting.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:44",
+"name": "Intelligent Fingerprinting (United Kingdom)",
+"domain": "intelligentfingerprinting.com",
+"co_source": "wikidata",
+"city": "Norwich, United Kingdom"
+},
+{
+"email": "info@intelligentfingerprinting.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:44",
+"name": "Intelligent Fingerprinting (United Kingdom)",
+"domain": "intelligentfingerprinting.com",
+"co_source": "wikidata",
+"city": "Norwich, United Kingdom"
+},
+{
+"email": "careers@devicesfordignity.org.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:45",
+"name": "Devices for Dignity",
+"domain": "devicesfordignity.org.uk",
+"co_source": "wikidata",
+"city": "Sheffield, United Kingdom"
+},
+{
+"email": "careers@autoline.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:48",
+"name": "Autoline Insurance (United Kingdom)",
+"domain": "autoline.co.uk",
+"co_source": "wikidata",
+"city": "Newry, United Kingdom"
+},
+{
+"email": "careers@araliasystems.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:48",
+"name": "Aralia Systems (United Kingdom)",
+"domain": "araliasystems.com",
+"co_source": "wikidata",
+"city": "Horsham, United Kingdom"
+},
+{
+"email": "careers@bbsr.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:48",
+"name": "Blue Bear (United Kingdom)",
+"domain": "bbsr.co.uk",
+"co_source": "wikidata",
+"city": "Bedford, United Kingdom"
+},
+{
+"email": "careers@dsuk.biz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:51",
+"name": "Digital Scientific (United Kingdom)",
+"domain": "dsuk.biz",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "careers@cambridgecognition.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:52",
+"name": "Cambridge Cognition (United Kingdom)",
+"domain": "cambridgecognition.com",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "katerina.liapis@borregaard.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:53",
+"name": "Borregaard (United Kingdom)",
+"domain": "borregaard.com",
+"co_source": "wikidata",
+"city": "Warrington, United Kingdom"
+},
+{
+"email": "careers@biomertechnology.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:55",
+"name": "Biomer Technology (United Kingdom)",
+"domain": "biomertechnology.co.uk",
+"co_source": "wikidata",
+"city": "Runcorn, United Kingdom"
+},
+{
+"email": "info@adelan.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:53:56",
+"name": "Adelan (United Kingdom)",
+"domain": "adelan.co.uk",
+"co_source": "wikidata",
+"city": "Birmingham, United Kingdom"
+},
+{
+"email": "jobs@biolinscientific.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T07:54:07",
+"name": "Biolin Scientific (United Kingdom)",
+"domain": "biolinscientific.com",
+"co_source": "wikidata",
+"city": "Stockport, United Kingdom"
+},
+{
+"email": "andreas.petermann@biolinscientific.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:54:07",
+"name": "Biolin Scientific (United Kingdom)",
+"domain": "biolinscientific.com",
+"co_source": "wikidata",
+"city": "Stockport, United Kingdom"
+},
+{
+"email": "info@genefirst.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:54:13",
+"name": "GeneFirst (United Kingdom)",
+"domain": "genefirst.com",
+"co_source": "wikidata",
+"city": "Abingdon-on-Thames, United Kingdom"
+},
+{
+"email": "careers@imanova.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:54:20",
+"name": "Imanova (United Kingdom)",
+"domain": "imanova.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@grainseed.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:54:24",
+"name": "Grainseed (United Kingdom)",
+"domain": "grainseed.co.uk",
+"co_source": "wikidata",
+"city": "Eye, United Kingdom"
+},
+{
+"email": "enquiries@systematic-reviews.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T07:54:34",
+"name": "Kleijnen Systematic Reviews (United Kingdom)",
+"domain": "systematic-reviews.com",
+"co_source": "wikidata",
+"city": "York, United Kingdom"
+},
+{
+"email": "robert@systematic-reviews.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:54:34",
+"name": "Kleijnen Systematic Reviews (United Kingdom)",
+"domain": "systematic-reviews.com",
+"co_source": "wikidata",
+"city": "York, United Kingdom"
+},
+{
+"email": "careers@hardypictures.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:54:41",
+"name": "Hardy Pictures (United Kingdom)",
+"domain": "hardypictures.com",
+"co_source": "wikidata",
+"city": "Antrim, United Kingdom"
+},
+{
+"email": "careers@highview-power.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:54:50",
+"name": "Highview Power Storage (United Kingdom)",
+"domain": "highview-power.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@linkmicrotek.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:54:52",
+"name": "Link Microtek (United Kingdom)",
+"domain": "linkmicrotek.com",
+"co_source": "wikidata",
+"city": "Basingstoke, United Kingdom"
+},
+{
+"email": "careers@howden.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:54:53",
+"name": "Howden (United Kingdom)",
+"domain": "howden.com",
+"co_source": "wikidata",
+"city": "Renfrew, United Kingdom"
+},
+{
+"email": "careers@rpc-group.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:55:15",
+"name": "RPC Bebo (United Kingdom)",
+"domain": "rpc-group.com",
+"co_source": "wikidata",
+"city": "Corby, United Kingdom"
+},
+{
+"email": "careers@geoinformationgroup.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:55:17",
+"name": "GeoInformation (United Kingdom)",
+"domain": "geoinformationgroup.co.uk",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "careers@monitorcoatings.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:55:17",
+"name": "Monitor Coatings (United Kingdom)",
+"domain": "monitorcoatings.com",
+"co_source": "wikidata",
+"city": "North Shields, United Kingdom"
+},
+{
+"email": "quality@heat-trace.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:55:19",
+"name": "Heat Trace (United Kingdom)",
+"domain": "heat-trace.com",
+"co_source": "wikidata",
+"city": "Helsby, United Kingdom"
+},
+{
+"email": "careers@sosei.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:55:21",
+"name": "Sosei Group Corporation (United Kingdom)",
+"domain": "sosei.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "hello@redninja.co.uk",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T07:55:25",
+"name": "Red Ninja (United Kingdom)",
+"domain": "redninja.co.uk",
+"co_source": "wikidata",
+"city": "Liverpool, United Kingdom"
+},
+{
+"email": "careers@ortelio.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:55:26",
+"name": "Ortelio (United Kingdom)",
+"domain": "ortelio.co.uk",
+"co_source": "wikidata",
+"city": "Coventry, United Kingdom"
+},
+{
+"email": "naservice@lesker.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:55:28",
+"name": "Kurt J. Lesker (United Kingdom)",
+"domain": "lesker.com",
+"co_source": "wikidata",
+"city": "Hastings, United Kingdom"
+},
+{
+"email": "emeiaservice@lesker.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:55:28",
+"name": "Kurt J. Lesker (United Kingdom)",
+"domain": "lesker.com",
+"co_source": "wikidata",
+"city": "Hastings, United Kingdom"
+},
+{
+"email": "careers@mediwise.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:55:32",
+"name": "MediWiSe (United Kingdom)",
+"domain": "mediwise.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "emergingtalent@sea.co.uk",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T07:55:38",
+"name": "Systems Engineering and Assessment",
+"domain": "sea.co.uk",
+"co_source": "wikidata",
+"city": "Frome, United Kingdom"
+},
+{
+"email": "sea.exhibitions@sea.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:55:38",
+"name": "Systems Engineering and Assessment",
+"domain": "sea.co.uk",
+"co_source": "wikidata",
+"city": "Frome, United Kingdom"
+},
+{
+"email": "careers@nquiringminds.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:55:49",
+"name": "NquiringMinds (United Kingdom)",
+"domain": "nquiringminds.com",
+"co_source": "wikidata",
+"city": "Southampton, United Kingdom"
+},
+{
+"email": "careers@magellium.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:55:53",
+"name": "Magellium (United Kingdom)",
+"domain": "magellium.com",
+"co_source": "wikidata",
+"city": "Harwell, United Kingdom"
+},
+{
+"email": "careers@rainfordprecision.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:04",
+"name": "Rainford Precision (United Kingdom)",
+"domain": "rainfordprecision.com",
+"co_source": "wikidata",
+"city": "Rainford, United Kingdom"
+},
+{
+"email": "careers@oxfordpv.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:12",
+"name": "Oxford Photovoltaics (United Kingdom)",
+"domain": "oxfordpv.com",
+"co_source": "wikidata",
+"city": "Oxford, United Kingdom"
+},
+{
+"email": "careers@replify.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:18",
+"name": "Replify (United Kingdom)",
+"domain": "replify.com",
+"co_source": "wikidata",
+"city": "Belfast, United Kingdom"
+},
+{
+"email": "careers@relay.ie",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:20",
+"name": "Relay Software (United Kingdom)",
+"domain": "relay.ie",
+"co_source": "wikidata",
+"city": "Belfast, United Kingdom"
+},
+{
+"email": "careers@surginno.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:22",
+"name": "Surgical Innovations (United Kingdom)",
+"domain": "surginno.com",
+"co_source": "wikidata",
+"city": "Leeds, United Kingdom"
+},
+{
+"email": "careers@wearesnook.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:27",
+"name": "Snook (United Kingdom)",
+"domain": "wearesnook.com",
+"co_source": "wikidata",
+"city": "Glasgow, United Kingdom"
+},
+{
+"email": "careers@teratechcomponents.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:29",
+"name": "Teratech Components (United Kingdom)",
+"domain": "teratechcomponents.com",
+"co_source": "wikidata",
+"city": "Didcot, United Kingdom"
+},
+{
+"email": "hello@redbite.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:30",
+"name": "RedBite (United Kingdom)",
+"domain": "redbite.com",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "info.europe@redbite.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:30",
+"name": "RedBite (United Kingdom)",
+"domain": "redbite.com",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "careers@dnvgl.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:34",
+"name": "DNV GL (United Kingdom)",
+"domain": "dnvgl.com",
+"co_source": "wikidata",
+"city": "Glasgow, United Kingdom"
+},
+{
+"email": "max@rotite.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:41",
+"name": "Rotite Technologies (United Kingdom)",
+"domain": "rotite.com",
+"co_source": "wikidata",
+"city": "Manchester, United Kingdom"
+},
+{
+"email": "enquiries@soundapproach.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:49",
+"name": "Sound Approach (United Kingdom)",
+"domain": "soundapproach.co.uk",
+"co_source": "wikidata",
+"city": "Poole, United Kingdom"
+},
+{
+"email": "careers@plos.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:50",
+"name": "Public Library of Science",
+"domain": "plos.org",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "info@pvohpolymers.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:54",
+"name": "PVOH Polymers (United Kingdom)",
+"domain": "pvohpolymers.co.uk",
+"co_source": "wikidata",
+"city": "Cirencester, United Kingdom"
+},
+{
+"email": "careers@perkinelmer.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:56:56",
+"name": "PerkinElmer (United Kingdom)",
+"domain": "perkinelmer.co.uk",
+"co_source": "wikidata",
+"city": "Beaconsfield, United Kingdom"
+},
+{
+"email": "info@digital-science.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T07:57:11",
+"name": "Digital Science",
+"domain": "digital-science.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "catalyst@digital-science.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:57:11",
+"name": "Digital Science",
+"domain": "digital-science.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@nec.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:57:13",
+"name": "NEC (United Kingdom)",
+"domain": "nec.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@ansys.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:57:53",
+"name": "Ansys (United Kingdom)",
+"domain": "ansys.com",
+"co_source": "wikidata",
+"city": "Sheffield, United Kingdom"
+},
+{
+"email": "career@avl.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T07:58:00",
+"name": "Anstalt f\u00fcr Verbrennungskraftmaschinen List",
+"domain": "avl.com",
+"co_source": "wikidata",
+"city": "Basildon, United Kingdom"
+},
+{
+"email": "trainees@avl.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:58:00",
+"name": "Anstalt f\u00fcr Verbrennungskraftmaschinen List",
+"domain": "avl.com",
+"co_source": "wikidata",
+"city": "Basildon, United Kingdom"
+},
+{
+"email": "p@thorntonross.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T07:58:38",
+"name": "Thornton & Ross",
+"domain": "thorntonross.com",
+"co_source": "wikidata",
+"city": "Huddersfield, United Kingdom"
+},
+{
+"email": "c&amp;p@thorntonross.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T07:58:38",
+"name": "Thornton & Ross",
+"domain": "thorntonross.com",
+"co_source": "wikidata",
+"city": "Huddersfield, United Kingdom"
+},
+{
+"email": "careers@rockwellcollins.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:58:54",
+"name": "Rockwell Collins (United Kingdom)",
+"domain": "rockwellcollins.com",
+"co_source": "wikidata",
+"city": "Winnersh, United Kingdom"
+},
+{
+"email": "careers@tuv-sud.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:58:55",
+"name": "T\u00dcV S\u00dcD (United Kingdom)",
+"domain": "tuv-sud.co.uk",
+"co_source": "wikidata",
+"city": "Fareham, United Kingdom"
+},
+{
+"email": "careers@pulsant.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:08",
+"name": "Pulsant",
+"domain": "pulsant.com",
+"co_source": "wikidata",
+"city": "Reading, United Kingdom"
+},
+{
+"email": "info@pulsant.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:08",
+"name": "Pulsant",
+"domain": "pulsant.com",
+"co_source": "wikidata",
+"city": "Reading, United Kingdom"
+},
+{
+"email": "iwanttowork@atombank.co.uk",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:12",
+"name": "Atom Bank",
+"domain": "atombank.co.uk",
+"co_source": "wikidata",
+"city": "Durham, United Kingdom"
+},
+{
+"email": "dataprotection@atombank.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:12",
+"name": "Atom Bank",
+"domain": "atombank.co.uk",
+"co_source": "wikidata",
+"city": "Durham, United Kingdom"
+},
+{
+"email": "jobs@wykefarms.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:20",
+"name": "Wyke Farms",
+"domain": "wykefarms.com",
+"co_source": "wikidata",
+"city": "Somerset, United Kingdom"
+},
+{
+"email": "info@wykefarms.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:20",
+"name": "Wyke Farms",
+"domain": "wykefarms.com",
+"co_source": "wikidata",
+"city": "Somerset, United Kingdom"
+},
+{
+"email": "careers@kano.me",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:28",
+"name": "Kano",
+"domain": "kano.me",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@pierre-fabre.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:36",
+"name": "Pierre Fabre (United Kingdom)",
+"domain": "pierre-fabre.com",
+"co_source": "wikidata",
+"city": "Winchester, United Kingdom"
+},
+{
+"email": "careers@husqvarna.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:39",
+"name": "Husqvarna (United Kingdom)",
+"domain": "husqvarna.com",
+"co_source": "wikidata",
+"city": "Newton Aycliffe, United Kingdom"
+},
+{
+"email": "careers@johnsonsbaby.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:39",
+"name": "Johnson & Johnson (United Kingdom)",
+"domain": "johnsonsbaby.co.uk",
+"co_source": "wikidata",
+"city": "Edinburgh, United Kingdom"
+},
+{
+"email": "careers@hra-pharma.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:40",
+"name": "HRA Pharma (United Kingdom)",
+"domain": "hra-pharma.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@octapharma.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:42",
+"name": "Octapharma (United Kingdom)",
+"domain": "octapharma.co.uk",
+"co_source": "wikidata",
+"city": "Manchester, United Kingdom"
+},
+{
+"email": "careers@assaabloy.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:43",
+"name": "Assa Abloy (United Kingdom)",
+"domain": "assaabloy.co.uk",
+"co_source": "wikidata",
+"city": "Willenhall, United Kingdom"
+},
+{
+"email": "careers@lgc.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:43",
+"name": "LGC Group",
+"domain": "lgc.co.uk",
+"co_source": "wikidata",
+"city": "Teddington, United Kingdom"
+},
+{
+"email": "vale.ri@vale.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:45",
+"name": "Vale (United Kingdom)",
+"domain": "vale.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "vessels.lineup@vale.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:45",
+"name": "Vale (United Kingdom)",
+"domain": "vale.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@servier.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:47",
+"name": "Servier (United Kingdom)",
+"domain": "servier.com",
+"co_source": "wikidata",
+"city": "Slough, United Kingdom"
+},
+{
+"email": "careers@pepsico.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T07:59:57",
+"name": "PepsiCo Holdings",
+"domain": "pepsico.co.uk",
+"co_source": "wikidata",
+"city": "Leicester, United Kingdom"
+},
+{
+"email": "careers@brembo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:00:01",
+"name": "Brembo (United Kingdom)",
+"domain": "brembo.com",
+"co_source": "wikidata",
+"city": "Coventry, United Kingdom"
+},
+{
+"email": "careers@mylan.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:00:02",
+"name": "Mylan (United Kingdom)",
+"domain": "mylan.co.uk",
+"co_source": "wikidata",
+"city": "Hatfield, United Kingdom"
+},
+{
+"email": "info.trc@lgcgroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:00:11",
+"name": "LGC Group",
+"domain": "lgcgroup.com",
+"co_source": "wikidata",
+"city": "Teddington, United Kingdom"
+},
+{
+"email": "careers@cadentgas.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:00:13",
+"name": "Cadent",
+"domain": "cadentgas.com",
+"co_source": "wikidata",
+"city": "Combe Fields, United Kingdom"
+},
+{
+"email": "careers@sceptica.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:00:43",
+"name": "Sceptica Scientific",
+"domain": "sceptica.co.uk",
+"co_source": "wikidata",
+"city": "Stockport, United Kingdom"
+},
+{
+"email": "careers@herbert-johnson.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:00:45",
+"name": "Herbert Johnson",
+"domain": "herbert-johnson.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@elysiumhealthcare.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:00:57",
+"name": "Elysium Healthcare",
+"domain": "elysiumhealthcare.co.uk",
+"co_source": "wikidata",
+"city": "Borehamwood, United Kingdom"
+},
+{
+"email": "careers@ladbible.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:01:01",
+"name": "LADbible",
+"domain": "ladbible.com",
+"co_source": "wikidata",
+"city": "Manchester, United Kingdom"
+},
+{
+"email": "careers@zeal.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:01:01",
+"name": "Zeal (United Kingdom)",
+"domain": "zeal.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "printing@brand88.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:01:04",
+"name": "Brand88",
+"domain": "brand88.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "leavers@brand88.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:01:04",
+"name": "Brand88",
+"domain": "brand88.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@tireewhiskycompany.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:01:12",
+"name": "Tiree Whisky Company",
+"domain": "tireewhiskycompany.com",
+"co_source": "wikidata",
+"city": "Argyll and Bute, United Kingdom"
+},
+{
+"email": "careers@sheffieldcutlery.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:01:17",
+"name": "Yates Brothers",
+"domain": "sheffieldcutlery.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@utc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:01:27",
+"name": "United Technologies (United Kingdom)",
+"domain": "utc.com",
+"co_source": "wikidata",
+"city": "Haywards Heath, United Kingdom"
 }
 ]
 }
