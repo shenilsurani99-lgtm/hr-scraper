@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-20T01:56:55",
+"updated": "2026-12-20T02:12:04",
 "stats": {
-"companies": 40971,
-"waiting_to_search": 0,
-"no_email": 3556,
-"with_email": 37258
+"companies": 42624,
+"waiting_to_search": 1538,
+"no_email": 3577,
+"with_email": 37352
 },
 "contacts": [
 {
@@ -425736,6 +425736,1046 @@
 "domain": "parkroadpost.co.nz",
 "co_source": "wikidata",
 "city": "New Zealand"
+},
+{
+"email": "hrd@tatacoffee.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T02:01:51",
+"name": "Tata Coffee",
+"domain": "tatacoffee.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@evalueserve.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T02:01:55",
+"name": "Evalueserve",
+"domain": "evalueserve.com",
+"co_source": "wikidata",
+"city": "Schaffhausen, India"
+},
+{
+"email": "careers@bharatbenz.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T02:02:07",
+"name": "BharatBenz",
+"domain": "bharatbenz.com",
+"co_source": "wikidata",
+"city": "Chennai, India"
+},
+{
+"email": "careers@irclass.org",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T02:02:21",
+"name": "Indian Register of Shipping",
+"domain": "irclass.org",
+"co_source": "wikidata",
+"city": "Powai, India"
+},
+{
+"email": "hiring.projectstaff@iiit.ac.in",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T02:02:25",
+"name": "International Institute of Information Technology, Hyderabad",
+"domain": "iiit.ac.in",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "ihub-data@iiit.ac.in",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T02:02:25",
+"name": "International Institute of Information Technology, Hyderabad",
+"domain": "iiit.ac.in",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "contact@reliancegroupindia.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T02:02:39",
+"name": "Reliance Anil Dhirubhai Ambani Group",
+"domain": "reliancegroupindia.com",
+"co_source": "wikidata",
+"city": "Navi Mumbai, India"
+},
+{
+"email": "careers@sahara.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:02:47",
+"name": "Sahara India Pariwar",
+"domain": "sahara.in",
+"co_source": "wikidata",
+"city": "Samastipur, India"
+},
+{
+"email": "careers@bccl.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:02:48",
+"name": "The Times Group",
+"domain": "bccl.in",
+"co_source": "wikidata",
+"city": "Maharashtra, India"
+},
+{
+"email": "careers@iyogi.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:02:49",
+"name": "iYogi",
+"domain": "iyogi.com",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "careers@bharatpetroleum.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:02:49",
+"name": "Bharat Petroleum",
+"domain": "bharatpetroleum.in",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@rites.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:02:54",
+"name": "RITES",
+"domain": "rites.com",
+"co_source": "wikidata",
+"city": "India, India"
+},
+{
+"email": "contact@em-lyon.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T02:03:08",
+"name": "Emlyon Business School",
+"domain": "em-lyon.com",
+"co_source": "wikidata",
+"city": "Lyon, India"
+},
+{
+"email": "%20relations-employeurs@em-lyon.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T02:03:08",
+"name": "Emlyon Business School",
+"domain": "em-lyon.com",
+"co_source": "wikidata",
+"city": "Lyon, India"
+},
+{
+"email": "careers@bsnl.co.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:03:19",
+"name": "Bharat Sanchar Nigam Limited",
+"domain": "bsnl.co.in",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@em-lyon.com.cn",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:03:25",
+"name": "Emlyon Business School",
+"domain": "em-lyon.com.cn",
+"co_source": "wikidata",
+"city": "Lyon, India"
+},
+{
+"email": "mlbd@mlbd.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:03:26",
+"name": "Motilal Banarsidass",
+"domain": "mlbd.com",
+"co_source": "wikidata",
+"city": "Delhi, India"
+},
+{
+"email": "careers@scclmines.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:03:32",
+"name": "Singareni Collieries Company",
+"domain": "scclmines.com",
+"co_source": "wikidata",
+"city": "Kothagudem, India"
+},
+{
+"email": "customercare@bpl.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:03:33",
+"name": "BPL Group",
+"domain": "bpl.in",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@bembos.com.pe",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:03:34",
+"name": "Bembos",
+"domain": "bembos.com.pe",
+"co_source": "wikidata",
+"city": "Lima, India"
+},
+{
+"email": "careers@dulux.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:03:35",
+"name": "Dulux",
+"domain": "dulux.co.uk",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@flipkart.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:03:39",
+"name": "Flipkart",
+"domain": "flipkart.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "corporatecommunications@forcemotors.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:03:59",
+"name": "Force Motors",
+"domain": "forcemotors.com",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "work@redchillies.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T02:04:03",
+"name": "Red Chillies Entertainment",
+"domain": "redchillies.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "business@redchillies.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:04:03",
+"name": "Red Chillies Entertainment",
+"domain": "redchillies.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@ntpc.co.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:04:15",
+"name": "NTPC Limited",
+"domain": "ntpc.co.in",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@tataindicom.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:04:30",
+"name": "Tata Teleservices",
+"domain": "tataindicom.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@akpfilms.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:04:32",
+"name": "Aamir Khan Productions",
+"domain": "akpfilms.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@irctc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:04:33",
+"name": "Indian Railway Catering and Tourism Corporation",
+"domain": "irctc.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "chjoshi@tatachemicals.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:04:35",
+"name": "Tata Chemicals",
+"domain": "tatachemicals.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@amul.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:04:36",
+"name": "Amul",
+"domain": "amul.com",
+"co_source": "wikidata",
+"city": "Anand, India"
+},
+{
+"email": "careers@powergridindia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:04:39",
+"name": "Power Grid Corporation of India",
+"domain": "powergridindia.com",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "careers@royalenfield.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:04:42",
+"name": "Royal Enfield India",
+"domain": "royalenfield.com",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "mail@rajshri.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:04:51",
+"name": "Rajshri Productions",
+"domain": "rajshri.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@virginmobile.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:05:07",
+"name": "Virgin Mobile India",
+"domain": "virginmobile.in",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@reynolds-pens.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:05:11",
+"name": "Reynolds Pens India Pvt. Ltd.",
+"domain": "reynolds-pens.com",
+"co_source": "wikidata",
+"city": "Andheri, India"
+},
+{
+"email": "careers@manjulindia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:05:11",
+"name": "Manjul Publishing House Pvt. Ltd.",
+"domain": "manjulindia.com",
+"co_source": "wikidata",
+"city": "Bhopal, India"
+},
+{
+"email": "careers@ksrtc.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:05:13",
+"name": "Karnataka State Road Transport Corporation",
+"domain": "ksrtc.in",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@seruminstitute.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:05:21",
+"name": "Serum Institute of India",
+"domain": "seruminstitute.com",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "careers@indiapost.gov.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:05:56",
+"name": "India Post",
+"domain": "indiapost.gov.in",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "help@tataplay.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:06:00",
+"name": "Tata Play",
+"domain": "tataplay.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@raymond.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:06:04",
+"name": "Raymond Group",
+"domain": "raymond.in",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@disney.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:06:11",
+"name": "Disney India",
+"domain": "disney.in",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@vizagsteel.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:06:13",
+"name": "Vizag Steel",
+"domain": "vizagsteel.com",
+"co_source": "wikidata",
+"city": "Visakhapatnam, India"
+},
+{
+"email": "careers@hslvizag.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:06:13",
+"name": "Hindustan Shipyard",
+"domain": "hslvizag.in",
+"co_source": "wikidata",
+"city": "Visakhapatnam, India"
+},
+{
+"email": "careers@avm.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:06:14",
+"name": "AVM Productions",
+"domain": "avm.in",
+"co_source": "wikidata",
+"city": "Vadapalani, India"
+},
+{
+"email": "info@tips.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:06:16",
+"name": "Tips Industries",
+"domain": "tips.in",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@airtel.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:06:20",
+"name": "Tata DoCoMo",
+"domain": "airtel.in",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@fci.gov.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:06:36",
+"name": "Food Corporation of India",
+"domain": "fci.gov.in",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@nipponpaint.co.th",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:06:45",
+"name": "Nippon Paint",
+"domain": "nipponpaint.co.th",
+"co_source": "wikidata",
+"city": "Kita-ku, India"
+},
+{
+"email": "careers@delhi.gov.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:06:48",
+"name": "Delhi Transport Corporation",
+"domain": "delhi.gov.in",
+"co_source": "wikidata",
+"city": "Delhi, India"
+},
+{
+"email": "careers@kirloskar.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:06:54",
+"name": "Kirloskar Group",
+"domain": "kirloskar.com",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "careers@nipponpaint.co.jp",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:06:57",
+"name": "Nippon Paint",
+"domain": "nipponpaint.co.jp",
+"co_source": "wikidata",
+"city": "Kita-ku, India"
+},
+{
+"email": "careers@maharashtra.gov.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:07:06",
+"name": "Maharashtra State Road Transport Corporation",
+"domain": "maharashtra.gov.in",
+"co_source": "wikidata",
+"city": "Mumbai Central railway station, India"
+},
+{
+"email": "careers@cesc.co.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:07:50",
+"name": "CESC Limited",
+"domain": "cesc.co.in",
+"co_source": "wikidata",
+"city": "Kolkata, India"
+},
+{
+"email": "resume@alokind.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T02:08:00",
+"name": "Alok Industries",
+"domain": "alokind.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "info@alokind.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:08:00",
+"name": "Alok Industries",
+"domain": "alokind.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "info@agastya.org",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T02:08:29",
+"name": "Agastya International Foundation",
+"domain": "agastya.org",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@ascionline.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:08:51",
+"name": "Advertising Standards Council of India",
+"domain": "ascionline.org",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@ahwheeler.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:08:52",
+"name": "A. H. Wheeler & Co",
+"domain": "ahwheeler.com",
+"co_source": "wikidata",
+"city": "Prayagraj, India"
+},
+{
+"email": "careers@mycfo.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:08:55",
+"name": "Harris myCFO",
+"domain": "mycfo.in",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@amwmotors.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:08:56",
+"name": "Asia MotorWorks",
+"domain": "amwmotors.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@bgse.co.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:09:04",
+"name": "Bangalore Stock Exchange Ltd",
+"domain": "bgse.co.in",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@indianrailways.gov.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:09:14",
+"name": "Central Organisation for Railway Electrification",
+"domain": "indianrailways.gov.in",
+"co_source": "wikidata",
+"city": "Prayagraj, India"
+},
+{
+"email": "hello@aashirvadcinemas.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:09:26",
+"name": "Aashirvad Cinemas",
+"domain": "aashirvadcinemas.com",
+"co_source": "wikidata",
+"city": "Kochi, India"
+},
+{
+"email": "careers@9xmedia.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:09:30",
+"name": "9X Media",
+"domain": "9xmedia.in",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@araiindia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:09:31",
+"name": "Automotive Research Association of India",
+"domain": "araiindia.com",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "careers@assocham.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:09:32",
+"name": "ASSOCHAM",
+"domain": "assocham.org",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@godrej.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:09:34",
+"name": "Godrej Group",
+"domain": "godrej.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "abc@auditbureau.org",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:09:35",
+"name": "Audit Bureau of Circulations",
+"domain": "auditbureau.org",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@aphb.gov.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:09:38",
+"name": "Andhra Pradesh Housing Board",
+"domain": "aphb.gov.in",
+"co_source": "wikidata",
+"city": "Hyderabad, India"
+},
+{
+"email": "careers@amigoscreations.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:09:39",
+"name": "Amigos Creations",
+"domain": "amigoscreations.com",
+"co_source": "wikidata",
+"city": "Hyderabad, India"
+},
+{
+"email": "careers@tikona.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:09:47",
+"name": "Tikona Digital Networks",
+"domain": "tikona.in",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@avanthagroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:09:51",
+"name": "Avantha Group",
+"domain": "avanthagroup.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "investor.relations@apollohospitals.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:09:56",
+"name": "Apollo Hospitals",
+"domain": "apollohospitals.com",
+"co_source": "wikidata",
+"city": "Chennai, India"
+},
+{
+"email": "info@apollohospitals.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:09:56",
+"name": "Apollo Hospitals",
+"domain": "apollohospitals.com",
+"co_source": "wikidata",
+"city": "Chennai, India"
+},
+{
+"email": "romon.sl@balmerlawrie.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T02:10:20",
+"name": "Balmer Lawrie",
+"domain": "balmerlawrie.com",
+"co_source": "wikidata",
+"city": "Balmer Lawrie Headquarters building, India"
+},
+{
+"email": "ghosh.ab@balmerlawrie.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T02:10:20",
+"name": "Balmer Lawrie",
+"domain": "balmerlawrie.com",
+"co_source": "wikidata",
+"city": "Balmer Lawrie Headquarters building, India"
+},
+{
+"email": "recruitment@carwale.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T02:10:33",
+"name": "CarWale",
+"domain": "carwale.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "contact@carwale.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:10:33",
+"name": "CarWale",
+"domain": "carwale.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@bannari.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:10:33",
+"name": "Bannari Amman Group",
+"domain": "bannari.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@biltpaper.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:10:33",
+"name": "Ballarpur Industries Limited",
+"domain": "biltpaper.in",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "info@avesthagen.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:10:48",
+"name": "Avesthagen",
+"domain": "avesthagen.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@bmw.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:10:53",
+"name": "BMW India",
+"domain": "bmw.in",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "investor.complaints@bajajhindusthan.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:10:53",
+"name": "Bajaj Hindusthan Limited",
+"domain": "bajajhindusthan.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "investor.feedback@bajajhindusthan.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:10:53",
+"name": "Bajaj Hindusthan Limited",
+"domain": "bajajhindusthan.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "parag@bigflix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:10:55",
+"name": "BIGFlix",
+"domain": "bigflix.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@ktdc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:00",
+"name": "Kerala Tourism Development Corporation",
+"domain": "ktdc.com",
+"co_source": "wikidata",
+"city": "Thiruvananthapuram, India"
+},
+{
+"email": "careers@cafecoffeeday.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:00",
+"name": "Caf\u00e9 Coffee Day",
+"domain": "cafecoffeeday.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@balajitelefilms.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:02",
+"name": "Balaji Telefilms",
+"domain": "balajitelefilms.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "feedback@barbequenation.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:15",
+"name": "Barbeque Nation",
+"domain": "barbequenation.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@bharatpumps.co.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:15",
+"name": "Bharat Pumps & Compressors",
+"domain": "bharatpumps.co.in",
+"co_source": "wikidata",
+"city": "Prayagraj, India"
+},
+{
+"email": "careers@biologicale.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:19",
+"name": "Biological E. Limited",
+"domain": "biologicale.com",
+"co_source": "wikidata",
+"city": "Hyderabad, India"
+},
+{
+"email": "careers@brplindia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:23",
+"name": "Bongaigaon Refinery and Petrochemicals Limited",
+"domain": "brplindia.com",
+"co_source": "wikidata",
+"city": "Bongaigaon, India"
+},
+{
+"email": "dubai@bharatmatrimony.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:25",
+"name": "BharatMatrimony",
+"domain": "bharatmatrimony.com",
+"co_source": "wikidata",
+"city": "Chennai, India"
+},
+{
+"email": "partnership@bharatmatrimony.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:25",
+"name": "BharatMatrimony",
+"domain": "bharatmatrimony.com",
+"co_source": "wikidata",
+"city": "Chennai, India"
+},
+{
+"email": "careers@cholainsurance.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:35",
+"name": "Cholamandalam MS General Insurance",
+"domain": "cholainsurance.com",
+"co_source": "wikidata",
+"city": "Chennai, India"
+},
+{
+"email": "careers@mtnl.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:39",
+"name": "Centre for Excellence in Telecom Technology and Management",
+"domain": "mtnl.in",
+"co_source": "wikidata",
+"city": "Powai, India"
+},
+{
+"email": "holidays@coxandkings.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:47",
+"name": "Cox & Kings",
+"domain": "coxandkings.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "customercare.shahalam@columbiaasia.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:48",
+"name": "Columbia Asia",
+"domain": "columbiaasia.com",
+"co_source": "wikidata",
+"city": "Kuala Lumpur, India"
+},
+{
+"email": "customercare.batukawan@columbiaasia.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:48",
+"name": "Columbia Asia",
+"domain": "columbiaasia.com",
+"co_source": "wikidata",
+"city": "Kuala Lumpur, India"
+},
+{
+"email": "careers@cochinshipyard.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:55",
+"name": "Cochin Shipyard",
+"domain": "cochinshipyard.com",
+"co_source": "wikidata",
+"city": "Thevara, India"
+},
+{
+"email": "careers@comat.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:11:57",
+"name": "Comat Technologies",
+"domain": "comat.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@cementcorporation.co.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T02:12:03",
+"name": "Cement Corporation of India",
+"domain": "cementcorporation.co.in",
+"co_source": "wikidata",
+"city": "New Delhi, India"
 }
 ]
 }
