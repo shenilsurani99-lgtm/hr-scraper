@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-20T00:58:41",
+"updated": "2026-12-20T01:13:03",
 "stats": {
-"companies": 40940,
+"companies": 40969,
 "waiting_to_search": 0,
-"no_email": 3555,
-"with_email": 37228
+"no_email": 3556,
+"with_email": 37256
 },
 "contacts": [
 {
@@ -425376,6 +425376,336 @@
 "domain": "finroyal.com",
 "co_source": "wikidata",
 "city": "London, United Kingdom"
+},
+{
+"email": "germany@eu.schroth.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T01:02:19",
+"name": "Schroth Safety Products",
+"domain": "schroth.com",
+"co_source": "wikidata",
+"city": "Arnsberg, Germany"
+},
+{
+"email": "rfq@us.schroth.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T01:02:19",
+"name": "Schroth Safety Products",
+"domain": "schroth.com",
+"co_source": "wikidata",
+"city": "Arnsberg, Germany"
+},
+{
+"email": "info@borbet.de",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T01:02:32",
+"name": "Borbet",
+"domain": "borbet.de",
+"co_source": "wikidata",
+"city": "Hesborn, Germany"
+},
+{
+"email": "careers@helios-gesundheit.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:02:35",
+"name": "Helios Kliniken",
+"domain": "helios-gesundheit.de",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "careers@kaufland.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:02:39",
+"name": "Kaufland",
+"domain": "kaufland.de",
+"co_source": "wikidata",
+"city": "Neckarsulm, Germany"
+},
+{
+"email": "careers@doll-oppenau.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:02:42",
+"name": "Doll Fahrzeugbau",
+"domain": "doll-oppenau.com",
+"co_source": "wikidata",
+"city": "Oppenau, Germany"
+},
+{
+"email": "compliance@kiongroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T01:03:14",
+"name": "KION Group",
+"domain": "kiongroup.com",
+"co_source": "wikidata",
+"city": "Gateway Gardens, Germany"
+},
+{
+"email": "matthias.sieber@kiongroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T01:03:14",
+"name": "KION Group",
+"domain": "kiongroup.com",
+"co_source": "wikidata",
+"city": "Gateway Gardens, Germany"
+},
+{
+"email": "karriere@kombiverkehr.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T01:03:17",
+"name": "Kombiverkehr",
+"domain": "kombiverkehr.de",
+"co_source": "wikidata",
+"city": "Main Triangel, Germany"
+},
+{
+"email": "dmilia@kombiverkehr.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T01:03:17",
+"name": "Kombiverkehr",
+"domain": "kombiverkehr.de",
+"co_source": "wikidata",
+"city": "Main Triangel, Germany"
+},
+{
+"email": "servicelounge@althoffhotels.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T01:03:18",
+"name": "Althoff Hotels",
+"domain": "althoffhotels.com",
+"co_source": "wikidata",
+"city": "Cologne, Germany"
+},
+{
+"email": "careers@zeg.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:03:19",
+"name": "Zweirad-Einkaufs-Genossenschaft",
+"domain": "zeg.de",
+"co_source": "wikidata",
+"city": "Cologne, Germany"
+},
+{
+"email": "careers@ringfeder.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:03:22",
+"name": "Ringfeder",
+"domain": "ringfeder.de",
+"co_source": "wikidata",
+"city": "Krefeld, Germany"
+},
+{
+"email": "careers@infineon.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:03:25",
+"name": "Infineon Technologies",
+"domain": "infineon.com",
+"co_source": "wikidata",
+"city": "Neubiberg, Germany"
+},
+{
+"email": "careers@krone-trailer.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:03:27",
+"name": "Fahrzeugwerk Bernard Krone",
+"domain": "krone-trailer.com",
+"co_source": "wikidata",
+"city": "Werlte, Germany"
+},
+{
+"email": "careers@cariad.technology",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T01:03:28",
+"name": "CARIAD",
+"domain": "cariad.technology",
+"co_source": "wikidata",
+"city": "Wolfsburg, Germany"
+},
+{
+"email": "careers@stevensbikes.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:03:30",
+"name": "Stevens Bikes",
+"domain": "stevensbikes.de",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "careers@mubea.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:03:31",
+"name": "Muhr und Bender",
+"domain": "mubea.com",
+"co_source": "wikidata",
+"city": "Attendorn, Germany"
+},
+{
+"email": "careers@infineon.cn",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:03:40",
+"name": "Infineon Technologies",
+"domain": "infineon.cn",
+"co_source": "wikidata",
+"city": "Neubiberg, Germany"
+},
+{
+"email": "careers@vgp.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:04:02",
+"name": "Verlagsgruppe Passau",
+"domain": "vgp.de",
+"co_source": "wikidata",
+"city": "Passau, Germany"
+},
+{
+"email": "corina.ehinger@saycarbonyachts.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T01:04:02",
+"name": "SAY Carbon Yachts",
+"domain": "saycarbonyachts.com",
+"co_source": "wikidata",
+"city": "Wangen im Allg\u00e4u, Germany"
+},
+{
+"email": "info@saycarbonyachts.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T01:04:02",
+"name": "SAY Carbon Yachts",
+"domain": "saycarbonyachts.com",
+"co_source": "wikidata",
+"city": "Wangen im Allg\u00e4u, Germany"
+},
+{
+"email": "urlaub@e-domizil.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T01:04:10",
+"name": "E-domizil",
+"domain": "e-domizil.de",
+"co_source": "wikidata",
+"city": "Frankfurt, Germany"
+},
+{
+"email": "info@roedl.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T01:04:12",
+"name": "R\u00f6dl & Partner",
+"domain": "roedl.com",
+"co_source": "wikidata",
+"city": "Nuremberg, Germany"
+},
+{
+"email": "careers@fitreisen.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:04:19",
+"name": "Fit Reisen",
+"domain": "fitreisen.de",
+"co_source": "wikidata",
+"city": "Frankfurt, Germany"
+},
+{
+"email": "careers@we-share.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:04:21",
+"name": "Urban Mobility International",
+"domain": "we-share.io",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "careers@clevershuttle.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:04:24",
+"name": "Clevershuttle",
+"domain": "clevershuttle.de",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "contact@radicalfishgames.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T01:04:28",
+"name": "Radical Fish Games",
+"domain": "radicalfishgames.com",
+"co_source": "wikidata",
+"city": "Saarbr\u00fccken, Germany"
+},
+{
+"email": "careers@kadewe.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:04:30",
+"name": "KaDeWe Group",
+"domain": "kadewe.de",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "careers@tremonia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:04:36",
+"name": "Mercedes-Benz Minibus",
+"domain": "tremonia.com",
+"co_source": "wikidata",
+"city": "Dortmund, Germany"
+},
+{
+"email": "bremen@avangard-malz.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T01:05:03",
+"name": "Avangard Malz",
+"domain": "avangard-malz.de",
+"co_source": "wikidata",
+"city": "Gelsenkirchen, Germany"
+},
+{
+"email": "gelsenkirchen@avangard-malz.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T01:05:03",
+"name": "Avangard Malz",
+"domain": "avangard-malz.de",
+"co_source": "wikidata",
+"city": "Gelsenkirchen, Germany"
+},
+{
+"email": "careers@titan-bags.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T01:05:03",
+"name": "Titan",
+"domain": "titan-bags.com",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
 }
 ]
 }
