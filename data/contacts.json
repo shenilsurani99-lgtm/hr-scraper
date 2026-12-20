@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-20T00:29:49",
+"updated": "2026-12-20T00:44:19",
 "stats": {
-"companies": 40924,
+"companies": 40940,
 "waiting_to_search": 0,
-"no_email": 3553,
-"with_email": 37214
+"no_email": 3555,
+"with_email": 37228
 },
 "contacts": [
 {
@@ -425206,6 +425206,176 @@
 "domain": "theatrelight.co.nz",
 "co_source": "wikidata",
 "city": "Auckland, New Zealand"
+},
+{
+"email": "careers@pimoroni.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T00:41:30",
+"name": "Pimoroni",
+"domain": "pimoroni.com",
+"co_source": "wikidata",
+"city": "Sheffield, United Kingdom"
+},
+{
+"email": "careers@lanzante.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:42:25",
+"name": "Lanzante Motorsport",
+"domain": "lanzante.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@christopherlittle.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:42:27",
+"name": "Christopher Little Literary Agency",
+"domain": "christopherlittle.net",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@laystall.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:42:28",
+"name": "Laystall Engineering",
+"domain": "laystall.co.uk",
+"co_source": "wikidata",
+"city": "Wolverhampton, United Kingdom"
+},
+{
+"email": "careers@wnvtech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:42:29",
+"name": "WN Vehicle Technologies",
+"domain": "wnvtech.com",
+"co_source": "wikidata",
+"city": "Bolton, United Kingdom"
+},
+{
+"email": "careers@collectiveinkbooks.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:42:33",
+"name": "Collective Ink",
+"domain": "collectiveinkbooks.com",
+"co_source": "wikidata",
+"city": "New Alresford, United Kingdom"
+},
+{
+"email": "careers@gulstanadvisory.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:43:04",
+"name": "Gulstan Advisory",
+"domain": "gulstanadvisory.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@resident-music.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:43:07",
+"name": "Resident",
+"domain": "resident-music.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@cubavisa.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:43:09",
+"name": "Cuba Visa UK",
+"domain": "cubavisa.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "info@plainenglish.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:43:11",
+"name": "Plain English Campaign",
+"domain": "plainenglish.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "tony.maher@plainenglish.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:43:11",
+"name": "Plain English Campaign",
+"domain": "plainenglish.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@ezbob.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:43:14",
+"name": "ezbob",
+"domain": "ezbob.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "data.protection@ezbob.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:43:14",
+"name": "ezbob",
+"domain": "ezbob.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "info@citylink.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:43:15",
+"name": "Scottish Citylink",
+"domain": "citylink.co.uk",
+"co_source": "wikidata",
+"city": "Glasgow, United Kingdom"
+},
+{
+"email": "marketing@citylink.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:43:15",
+"name": "Scottish Citylink",
+"domain": "citylink.co.uk",
+"co_source": "wikidata",
+"city": "Glasgow, United Kingdom"
+},
+{
+"email": "careers@thestudentroom.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:43:16",
+"name": "The Student Room",
+"domain": "thestudentroom.co.uk",
+"co_source": "wikidata",
+"city": "Brighton, United Kingdom"
+},
+{
+"email": "careers@finroyal.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:43:19",
+"name": "Finroyal",
+"domain": "finroyal.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
 }
 ]
 }
