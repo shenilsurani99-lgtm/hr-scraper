@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-20T01:27:25",
+"updated": "2026-12-20T01:42:29",
 "stats": {
-"companies": 40969,
-"waiting_to_search": 0,
+"companies": 40971,
+"waiting_to_search": 1,
 "no_email": 3556,
-"with_email": 37256
+"with_email": 37257
 },
 "contacts": [
 {
@@ -425706,6 +425706,26 @@
 "domain": "titan-bags.com",
 "co_source": "wikidata",
 "city": "Hamburg, Germany"
+},
+{
+"email": "talent@parkroad.co.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T01:41:32",
+"name": "Park Road Post",
+"domain": "parkroad.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "enquiries@parkroad.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T01:41:32",
+"name": "Park Road Post",
+"domain": "parkroad.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
 }
 ]
 }
