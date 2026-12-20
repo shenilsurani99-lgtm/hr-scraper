@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-20T00:15:16",
+"updated": "2026-12-20T00:29:49",
 "stats": {
 "companies": 40924,
-"waiting_to_search": 13,
+"waiting_to_search": 0,
 "no_email": 3553,
-"with_email": 37201
+"with_email": 37214
 },
 "contacts": [
 {
@@ -425044,6 +425044,166 @@
 "created_at": "2026-12-20T00:15:14",
 "name": "TenX",
 "domain": "tenx.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "tour@exploring.net.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:15:16",
+"name": "Exploring New Zealand",
+"domain": "exploring.net.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@thepromolab.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:16:27",
+"name": "The Promo Lab",
+"domain": "thepromolab.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@importifycars.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:16:59",
+"name": "Importify Cars",
+"domain": "importifycars.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "office@spaceops.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:17:00",
+"name": "Space Operations New Zealand",
+"domain": "spaceops.nz",
+"co_source": "wikidata",
+"city": "Invercargill, New Zealand"
+},
+{
+"email": "careers@numerik.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:17:02",
+"name": "Numerik",
+"domain": "numerik.io",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "info@viveaskincare.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:17:03",
+"name": "Viv\u00e9a Skincare",
+"domain": "viveaskincare.co.nz",
+"co_source": "wikidata",
+"city": "Auckland Region, New Zealand"
+},
+{
+"email": "careers@ario.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:17:05",
+"name": "Ario",
+"domain": "ario.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "info@mystenterprise.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:17:08",
+"name": "Myst Enterprise Ltd.",
+"domain": "mystenterprise.com",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "syed@mystenterprise.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:17:08",
+"name": "Myst Enterprise Ltd.",
+"domain": "mystenterprise.com",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "info@cordys.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:17:08",
+"name": "Cordy's",
+"domain": "cordys.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "enquiries@cordys.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:17:08",
+"name": "Cordy's",
+"domain": "cordys.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@barkbusters.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:17:10",
+"name": "Bark Busters New Zealand",
+"domain": "barkbusters.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "reservations@blackcat.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:17:13",
+"name": "Black Cat Cruises",
+"domain": "blackcat.co.nz",
+"co_source": "wikidata",
+"city": "Lyttelton, New Zealand"
+},
+{
+"email": "akaroa@blackcat.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T00:17:13",
+"name": "Black Cat Cruises",
+"domain": "blackcat.co.nz",
+"co_source": "wikidata",
+"city": "Lyttelton, New Zealand"
+},
+{
+"email": "careers@tiakiwai.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:17:18",
+"name": "Tiaki Wai",
+"domain": "tiakiwai.co.nz",
+"co_source": "wikidata",
+"city": "Petone, New Zealand"
+},
+{
+"email": "careers@theatrelight.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T00:17:19",
+"name": "Theatrelight New Zealand",
+"domain": "theatrelight.co.nz",
 "co_source": "wikidata",
 "city": "Auckland, New Zealand"
 }
