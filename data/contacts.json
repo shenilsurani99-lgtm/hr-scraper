@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-20T08:16:41",
+"updated": "2026-12-20T08:31:51",
 "stats": {
 "companies": 47571,
-"waiting_to_search": 2478,
-"no_email": 4074,
-"with_email": 40805
+"waiting_to_search": 2298,
+"no_email": 4108,
+"with_email": 40951
 },
 "contacts": [
 {
@@ -467364,6 +467364,1646 @@
 "created_at": "2026-12-20T08:16:29",
 "name": "Anacail (United Kingdom)",
 "domain": "anacail.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "jobs@antikor.co.uk",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:16:55",
+"name": "Antikor (United Kingdom)",
+"domain": "antikor.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@baxendale.co.uk",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:17:05",
+"name": "Baxendale (United Kingdom)",
+"domain": "baxendale.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "people@bennamann.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:17:10",
+"name": "Bennamann (United Kingdom)",
+"domain": "bennamann.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "enquiries@bennamann.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T08:17:10",
+"name": "Bennamann (United Kingdom)",
+"domain": "bennamann.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@agrimetrics.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:17:46",
+"name": "Agrimetrics",
+"domain": "agrimetrics.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@berrygardens.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:17:48",
+"name": "Berry Gardens (United Kingdom)",
+"domain": "berrygardens.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@analyticsengines.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:17:50",
+"name": "Analytics Engines (United Kingdom)",
+"domain": "analyticsengines.com",
+"co_source": "wikidata",
+"city": "Belfast, United Kingdom"
+},
+{
+"email": "careers@aqdot.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:15",
+"name": "Aqdot (United Kingdom)",
+"domain": "aqdot.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@ag-space.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:20",
+"name": "AgSpace (United Kingdom)",
+"domain": "ag-space.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "enquiries@barrnon.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:22",
+"name": "Barrnon (United Kingdom)",
+"domain": "barrnon.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "contact@aptcore.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:25",
+"name": "Aptcore (United Kingdom)",
+"domain": "aptcore.com",
+"co_source": "wikidata",
+"city": "City of Bristol, United Kingdom"
+},
+{
+"email": "info@aeirtec.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:26",
+"name": "Aeirtec (United Kingdom)",
+"domain": "aeirtec.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@bellrock.tech",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:27",
+"name": "Bellrock Technology (United Kingdom)",
+"domain": "bellrock.tech",
+"co_source": "wikidata",
+"city": "Glasgow City, United Kingdom"
+},
+{
+"email": "hr@powerroll.solar",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:36",
+"name": "Power Roll (United Kingdom)",
+"domain": "powerroll.solar",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@powerroll.solar",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:36",
+"name": "Power Roll (United Kingdom)",
+"domain": "powerroll.solar",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@adoreboard.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:38",
+"name": "Adoreboard (United Kingdom)",
+"domain": "adoreboard.com",
+"co_source": "wikidata",
+"city": "Belfast, United Kingdom"
+},
+{
+"email": "info@bmkanimalhealth.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:40",
+"name": "Benchmark Animal Health (United Kingdom)",
+"domain": "bmkanimalhealth.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "sindre.rosenlund@bmkanimalhealth.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:40",
+"name": "Benchmark Animal Health (United Kingdom)",
+"domain": "bmkanimalhealth.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "recruitment@aridhia.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:42",
+"name": "Aridhia (United Kingdom)",
+"domain": "aridhia.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "servicedesk@aridhia.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:42",
+"name": "Aridhia (United Kingdom)",
+"domain": "aridhia.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@aifactory.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:43",
+"name": "AI Factory (United Kingdom)",
+"domain": "aifactory.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@advancedmicrowavetechnologies.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:44",
+"name": "Advanced Microwave Technologies (United Kingdom)",
+"domain": "advancedmicrowavetechnologies.com",
+"co_source": "wikidata",
+"city": "Midlothian, United Kingdom"
+},
+{
+"email": "careers@airblackbox.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:47",
+"name": "Air Black Box (United Kingdom)",
+"domain": "airblackbox.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@harsco.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:47",
+"name": "Harsco (United Kingdom)",
+"domain": "harsco.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "mateusz@afimilk.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:48",
+"name": "Afimilk (United Kingdom)",
+"domain": "afimilk.com",
+"co_source": "wikidata",
+"city": "Glasgow City, United Kingdom"
+},
+{
+"email": "richard@afimilk.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:48",
+"name": "Afimilk (United Kingdom)",
+"domain": "afimilk.com",
+"co_source": "wikidata",
+"city": "Glasgow City, United Kingdom"
+},
+{
+"email": "architects@baumanlyons.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:48",
+"name": "Bauman Lyons Architects (United Kingdom)",
+"domain": "baumanlyons.co.uk",
+"co_source": "wikidata",
+"city": "Leeds, United Kingdom"
+},
+{
+"email": "careers@aieuk.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:49",
+"name": "Advanced Innovative Engineering (United Kingdom)",
+"domain": "aieuk.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "hr@alp-technologies.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:18:58",
+"name": "ALP Technologies (United Kingdom)",
+"domain": "alp-technologies.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "recruitment@jaywing.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:19:13",
+"name": "Jaywing (United Kingdom)",
+"domain": "jaywing.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "hello@jaywing.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T08:19:13",
+"name": "Jaywing (United Kingdom)",
+"domain": "jaywing.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@albatern.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:19:19",
+"name": "Albatern (United Kingdom)",
+"domain": "albatern.co.uk",
+"co_source": "wikidata",
+"city": "Midlothian, United Kingdom"
+},
+{
+"email": "admin@algaecytes.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T08:19:22",
+"name": "Algaecytes (United Kingdom)",
+"domain": "algaecytes.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@ferrovial.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:19:45",
+"name": "Ferrovial (United Kingdom)",
+"domain": "ferrovial.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@activ8rlives.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:19:46",
+"name": "Activ8rlives (United Kingdom)",
+"domain": "activ8rlives.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@bipvco.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:19:46",
+"name": "BIPVco (United Kingdom)",
+"domain": "bipvco.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "ask@youralcove.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:12",
+"name": "Alcove (United Kingdom)",
+"domain": "youralcove.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "connect@archipelagotechnology.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:12",
+"name": "Archipelago Technology (United Kingdom)",
+"domain": "archipelagotechnology.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@thermionix.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:14",
+"name": "Thermionix Energy (United Kingdom)",
+"domain": "thermionix.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@bigwhitewall.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:16",
+"name": "Big White Wall (United Kingdom)",
+"domain": "bigwhitewall.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@astonparticletechnologies.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:19",
+"name": "Aston Particle Technologies (United Kingdom)",
+"domain": "astonparticletechnologies.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@arterius.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:20",
+"name": "Arterius (United Kingdom)",
+"domain": "arterius.co.uk",
+"co_source": "wikidata",
+"city": "Leeds, United Kingdom"
+},
+{
+"email": "info@blendology.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:24",
+"name": "Blendology (United Kingdom)",
+"domain": "blendology.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@alphafoxsystems.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:25",
+"name": "AlphaFox Systems (United Kingdom)",
+"domain": "alphafoxsystems.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@tozerseeds.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:26",
+"name": "Tozer Seeds (United Kingdom)",
+"domain": "tozerseeds.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@blockdox.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:27",
+"name": "Block Dox (United Kingdom)",
+"domain": "blockdox.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@astrimmune.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:27",
+"name": "Astrimmune (United Kingdom)",
+"domain": "astrimmune.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@biometechnologiesplc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:28",
+"name": "Biome Technologies (United Kingdom)",
+"domain": "biometechnologiesplc.com",
+"co_source": "wikidata",
+"city": "Marchwood, United Kingdom"
+},
+{
+"email": "careers@atguv.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:28",
+"name": "ATG UV Technology (United Kingdom)",
+"domain": "atguv.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "recruitment@cascoda.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:38",
+"name": "Cascoda (United Kingdom)",
+"domain": "cascoda.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@canberra.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:20:49",
+"name": "Canberra (United Kingdom)",
+"domain": "canberra.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "peopleteam@catsci.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:21:01",
+"name": "CatScI (United Kingdom)",
+"domain": "catsci.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "enquiries@catsci.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:21:01",
+"name": "CatScI (United Kingdom)",
+"domain": "catsci.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@cepro.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:21:11",
+"name": "Clean Energy Prospector (United Kingdom)",
+"domain": "cepro.co.uk",
+"co_source": "wikidata",
+"city": "City of Bristol, United Kingdom"
+},
+{
+"email": "careers@cardiocity.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:21:12",
+"name": "Cardiocity (United Kingdom)",
+"domain": "cardiocity.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@citilogik.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:21:15",
+"name": "Citi Logik (United Kingdom)",
+"domain": "citilogik.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@ceva.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:21:24",
+"name": "Ceva Animal Health (United Kingdom)",
+"domain": "ceva.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@atdbio.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:21:25",
+"name": "ATDBio (United Kingdom)",
+"domain": "atdbio.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@cojac.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:21:29",
+"name": "Cojac (United Kingdom)",
+"domain": "cojac.net",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@alvant.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:21:32",
+"name": "Alvant (United Kingdom)",
+"domain": "alvant.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@chiaro.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:21:51",
+"name": "Chiaro (United Kingdom)",
+"domain": "chiaro.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@tysonfoods.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:22:06",
+"name": "Tyson Foods (United Kingdom)",
+"domain": "tysonfoods.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@chromacitylasers.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:22:07",
+"name": "Chromacity (United Kingdom)",
+"domain": "chromacitylasers.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@ccmtechnologies.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:22:11",
+"name": "CCm Technologies (United Kingdom)",
+"domain": "ccmtechnologies.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@castmetalsfederation.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:22:12",
+"name": "Cast Metals Federation (United Kingdom)",
+"domain": "castmetalsfederation.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@cav-at.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:22:28",
+"name": "CAV Advanced Technologies (United Kingdom)",
+"domain": "cav-at.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@clear-water-revival.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:23:11",
+"name": "Clear Water Revival (United Kingdom)",
+"domain": "clear-water-revival.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "jobs@cellgs.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:23:19",
+"name": "Cell Guidance Systems",
+"domain": "cellgs.com",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "order@cellgs.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:23:19",
+"name": "Cell Guidance Systems",
+"domain": "cellgs.com",
+"co_source": "wikidata",
+"city": "Cambridge, United Kingdom"
+},
+{
+"email": "careers@cn-bio.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:23:29",
+"name": "CN Bio Innovations (United Kingdom)",
+"domain": "cn-bio.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@creativeconcern.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T08:23:52",
+"name": "Creative Concern (United Kingdom)",
+"domain": "creativeconcern.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@brambleenergy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:11",
+"name": "Bramble Energy (United Kingdom)",
+"domain": "brambleenergy.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@cellulartherapeutics.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:11",
+"name": "Cellular Therapeutics (United Kingdom)",
+"domain": "cellulartherapeutics.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@chrysalisweb.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:12",
+"name": "Chrysalis Health & Beauty (United Kingdom)",
+"domain": "chrysalisweb.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@covnetics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:12",
+"name": "Covnetics (United Kingdom)",
+"domain": "covnetics.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@valirx.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:13",
+"name": "ValiRx",
+"domain": "valirx.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@c-tex.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:28",
+"name": "C-Tex (United Kingdom)",
+"domain": "c-tex.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "enquiries@cellucomp.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:47",
+"name": "Cellucomp (United Kingdom)",
+"domain": "cellucomp.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@compoundsemiconductorcentre.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:49",
+"name": "Compound Semiconductor Centre (United Kingdom)",
+"domain": "compoundsemiconductorcentre.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@coriumsolutions.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:49",
+"name": "Corium Solutions (United Kingdom)",
+"domain": "coriumsolutions.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@cmclinnovations.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:50",
+"name": "CMCL Innovations (United Kingdom)",
+"domain": "cmclinnovations.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@celbius.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:52",
+"name": "Celbius (United Kingdom)",
+"domain": "celbius.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@brainomix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:52",
+"name": "Brainomix (United Kingdom)",
+"domain": "brainomix.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "investors@brainomix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:52",
+"name": "Brainomix (United Kingdom)",
+"domain": "brainomix.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@breathingbuildings.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:56",
+"name": "Breathing Buildings (United Kingdom)",
+"domain": "breathingbuildings.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "adam.sibilski@breathingbuildings.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:56",
+"name": "Breathing Buildings (United Kingdom)",
+"domain": "breathingbuildings.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@cgasimulation.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:24:59",
+"name": "CGA Simulations (United Kingdom)",
+"domain": "cgasimulation.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@contamac.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:25:10",
+"name": "Contamac (United Kingdom)",
+"domain": "contamac.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@cryptalabs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:25:11",
+"name": "Crypta Labs (United Kingdom)",
+"domain": "cryptalabs.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@dnae.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:25:17",
+"name": "DNA Electronics (United Kingdom)",
+"domain": "dnae.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "hr-us@dnae.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:25:17",
+"name": "DNA Electronics (United Kingdom)",
+"domain": "dnae.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@crystecpharma.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:25:33",
+"name": "CrystecPharma (United Kingdom)",
+"domain": "crystecpharma.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@drisq.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:25:49",
+"name": "D-RisQ (United Kingdom)",
+"domain": "drisq.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "contact@cypralis.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:25:49",
+"name": "Cypralis (United Kingdom)",
+"domain": "cypralis.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@doncasters.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:25:50",
+"name": "Doncasters (United Kingdom)",
+"domain": "doncasters.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "contact@doncasters.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T08:25:50",
+"name": "Doncasters (United Kingdom)",
+"domain": "doncasters.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@britglass.org.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:25:53",
+"name": "British Glass",
+"domain": "britglass.org.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@cropintellect.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:26:00",
+"name": "Crop Intellect",
+"domain": "cropintellect.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@demdx.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T08:26:09",
+"name": "Dem Dx (United Kingdom)",
+"domain": "demdx.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@cwuk.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:26:14",
+"name": "Cutting & Wear (United Kingdom)",
+"domain": "cwuk.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@daden.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:26:15",
+"name": "Daden (United Kingdom)",
+"domain": "daden.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@datatalk.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:26:19",
+"name": "DataTalk (United Kingdom)",
+"domain": "datatalk.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@dcchealthandbeauty.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:26:23",
+"name": "DCC Health & Beauty Solutions",
+"domain": "dcchealthandbeauty.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@britishprecast.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:26:28",
+"name": "British Precast (United Kingdom)",
+"domain": "britishprecast.org",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@d2na.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:26:31",
+"name": "D2NA (United Kingdom)",
+"domain": "d2na.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@photofoil.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:26:36",
+"name": "Diamond Photofoil (United Kingdom)",
+"domain": "photofoil.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@dipexinternational.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:26:52",
+"name": "DIPEx International (United Kingdom)",
+"domain": "dipexinternational.org",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@c4carbides.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:26:55",
+"name": "C4 Carbides (United Kingdom)",
+"domain": "c4carbides.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@brother.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:26:55",
+"name": "Brother International (United Kingdom)",
+"domain": "brother.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@c4xdiscovery.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:26:55",
+"name": "C4X Discovery (United Kingdom)",
+"domain": "c4xdiscovery.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@di4d.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:27:02",
+"name": "Dimensional Imaging (United Kingdom)",
+"domain": "di4d.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@dycotecmaterials.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:27:11",
+"name": "Dycotec Materials (United Kingdom)",
+"domain": "dycotecmaterials.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@esi-group.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:27:14",
+"name": "ESI (United Kingdom)",
+"domain": "esi-group.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "alexander.doering@dsv-uk.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:27:38",
+"name": "DSV (United Kingdom)",
+"domain": "dsv-uk.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "sarah.hawthorne@dsv-uk.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:27:38",
+"name": "DSV (United Kingdom)",
+"domain": "dsv-uk.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@dynamicimaging.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:27:40",
+"name": "Dynamic Imaging (United Kingdom)",
+"domain": "dynamicimaging.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@cacaca.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:27:43",
+"name": "Cambridge Carbon Capture",
+"domain": "cacaca.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "hello@gridduck.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:27:44",
+"name": "GridDuck (United Kingdom)",
+"domain": "gridduck.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@drdpower.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:27:52",
+"name": "DRD Power (United Kingdom)",
+"domain": "drdpower.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@econotherm.eu",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:28:00",
+"name": "Econotherm (United Kingdom)",
+"domain": "econotherm.eu",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@camutronics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:28:04",
+"name": "Cambridge Microelectronics (United Kingdom)",
+"domain": "camutronics.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@e4tech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:28:04",
+"name": "E4tech (United Kingdom)",
+"domain": "e4tech.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@cambridgereactordesign.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:28:09",
+"name": "Cambridge Reactor Design (United Kingdom)",
+"domain": "cambridgereactordesign.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@camnano.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:28:21",
+"name": "Cambridge Nanotherm (United Kingdom)",
+"domain": "camnano.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "ian.cooper@eclipseresearch.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:28:29",
+"name": "Eclipse Research Consultants (United Kingdom)",
+"domain": "eclipseresearch.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@nanolitic.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:28:29",
+"name": "Cambridge Nanolitic (United Kingdom)",
+"domain": "nanolitic.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@ecometrica.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:28:47",
+"name": "Ecometrica (United Kingdom)",
+"domain": "ecometrica.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@farmex.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:28:50",
+"name": "Farm Energy and Control Services (United Kingdom)",
+"domain": "farmex.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "enquiries@ecountability.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:28:52",
+"name": "eCountability (United Kingdom)",
+"domain": "ecountability.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "hr@fibercore.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:29:27",
+"name": "Fibercore (United Kingdom)",
+"domain": "fibercore.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "marketing@fibercore.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:29:27",
+"name": "Fibercore (United Kingdom)",
+"domain": "fibercore.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@elgcf.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:29:50",
+"name": "ELG Carbon Fibre (United Kingdom)",
+"domain": "elgcf.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@excivion.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:29:50",
+"name": "Excivion (United Kingdom)",
+"domain": "excivion.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@edelman.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:29:54",
+"name": "Edelman (United Kingdom)",
+"domain": "edelman.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@far-uk.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:29:54",
+"name": "Far (United Kingdom)",
+"domain": "far-uk.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@exosect.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:29:55",
+"name": "Exosect Enabling Technologies",
+"domain": "exosect.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@e-learningstudios.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:29:55",
+"name": "eLearning Studios (United Kingdom)",
+"domain": "e-learningstudios.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@embecosm.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:29:57",
+"name": "Embecosm (United Kingdom)",
+"domain": "embecosm.com",
+"co_source": "wikidata",
+"city": "Lymington and Pennington, United Kingdom"
+},
+{
+"email": "careers@fiberight.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:30:17",
+"name": "Fiberight (United Kingdom)",
+"domain": "fiberight.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@firesouls.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:30:20",
+"name": "Firesouls (United Kingdom)",
+"domain": "firesouls.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@ffei.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:30:25",
+"name": "ffei (United Kingdom)",
+"domain": "ffei.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@exagenica.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:30:31",
+"name": "Exagenica (United Kingdom)",
+"domain": "exagenica.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@electrosonic.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:30:33",
+"name": "Electrosonic (United Kingdom)",
+"domain": "electrosonic.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@gaitsmart.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:30:39",
+"name": "GaitSmart (United Kingdom)",
+"domain": "gaitsmart.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@exploristics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:30:41",
+"name": "Exploristics (United Kingdom)",
+"domain": "exploristics.com",
+"co_source": "wikidata",
+"city": "Belfast, United Kingdom"
+},
+{
+"email": "careers@fanuc.eu",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:30:41",
+"name": "Fanuc (United Kingdom)",
+"domain": "fanuc.eu",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@geogreenpower.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T08:30:55",
+"name": "Geo Green Power (United Kingdom)",
+"domain": "geogreenpower.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "feedback@geogreenpower.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:30:55",
+"name": "Geo Green Power (United Kingdom)",
+"domain": "geogreenpower.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@epsltd.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:30:55",
+"name": "Environmental Process Systems (United Kingdom)",
+"domain": "epsltd.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@geolang.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:30:55",
+"name": "Geolang (United Kingdom)",
+"domain": "geolang.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@emteq.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:30:58",
+"name": "Emteq (United Kingdom)",
+"domain": "emteq.net",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@geocento.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:31:04",
+"name": "GeoCento (United Kingdom)",
+"domain": "geocento.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "jobs@helia-photonics.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:31:06",
+"name": "Helia Photonics (United Kingdom)",
+"domain": "helia-photonics.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@foliumoptics.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T08:31:06",
+"name": "Folium Optics (United Kingdom)",
+"domain": "foliumoptics.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "john.rudin@foliumoptics.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:31:06",
+"name": "Folium Optics (United Kingdom)",
+"domain": "foliumoptics.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@encirc360.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-20T08:31:08",
+"name": "Encirc",
+"domain": "encirc360.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "oliver.harry@encirc360.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T08:31:08",
+"name": "Encirc",
+"domain": "encirc360.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@getech.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:31:23",
+"name": "Getech (United Kingdom)",
+"domain": "getech.com",
+"co_source": "wikidata",
+"city": "Leeds, United Kingdom"
+},
+{
+"email": "careers@focusinnovation.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:31:29",
+"name": "Focus Innovation (United Kingdom)",
+"domain": "focusinnovation.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@eozone.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:31:29",
+"name": "Eozone Group (United Kingdom)",
+"domain": "eozone.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "contact@helgroup.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-20T08:31:40",
+"name": "HEL Group (United Kingdom)",
+"domain": "helgroup.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "service@helgroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-20T08:31:40",
+"name": "HEL Group (United Kingdom)",
+"domain": "helgroup.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@epicardio.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:31:41",
+"name": "Epicardio (United Kingdom)",
+"domain": "epicardio.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@geomaticventures.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-20T08:31:45",
+"name": "Geomatic Ventures (United Kingdom)",
+"domain": "geomaticventures.com",
 "co_source": "wikidata",
 "city": "United Kingdom"
 }
