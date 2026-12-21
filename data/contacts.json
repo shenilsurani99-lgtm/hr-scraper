@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-21T11:54:34",
+"updated": "2026-12-21T12:09:19",
 "stats": {
 "companies": 55380,
-"waiting_to_search": 29,
+"waiting_to_search": 0,
 "no_email": 4720,
-"with_email": 50409
+"with_email": 50436
 },
 "contacts": [
 {
@@ -580046,6 +580046,296 @@
 "domain": "relex.co",
 "co_source": "arbeitnow",
 "city": "London"
+},
+{
+"email": "marketing.fr@margo.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T11:55:46",
+"name": "MARGO",
+"domain": "margo.com",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "careers@bloomreach.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:05",
+"name": "Bloomreach",
+"domain": "bloomreach.com",
+"co_source": "arbeitnow",
+"city": ""
+},
+{
+"email": "careers@informationfactory.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:38",
+"name": "Information Factory",
+"domain": "informationfactory.com",
+"co_source": "arbeitnow",
+"city": "Z\u00fcrich"
+},
+{
+"email": "careers@jacquemus.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:38",
+"name": "JACQUEMUS",
+"domain": "jacquemus.co",
+"co_source": "arbeitnow",
+"city": "Boutique Montaigne, Paris, \u00cele de France"
+},
+{
+"email": "info@prima.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:40",
+"name": "Prima",
+"domain": "prima.ai",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "careers@aimsolutions.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:44",
+"name": "Aim Solutions",
+"domain": "aimsolutions.com",
+"co_source": "arbeitnow",
+"city": "Headquarter"
+},
+{
+"email": "careers@cognition.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:45",
+"name": "Cognition",
+"domain": "cognition.com",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "hello@lupapets.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:45",
+"name": "Lupa Pets",
+"domain": "lupapets.com",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "careers@theodo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:45",
+"name": "Theodo",
+"domain": "theodo.com",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "careers@centric.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:47",
+"name": "Centric",
+"domain": "centric.com",
+"co_source": "arbeitnow",
+"city": "Gouda, Zuid-Holland, Nederland"
+},
+{
+"email": "careers@mendix.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:49",
+"name": "Mendix",
+"domain": "mendix.com",
+"co_source": "arbeitnow",
+"city": "Rotterdam"
+},
+{
+"email": "careers@keyloop.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:52",
+"name": "Keyloop",
+"domain": "keyloop.com",
+"co_source": "arbeitnow",
+"city": "UK (Petersfield)"
+},
+{
+"email": "careers@insify.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:53",
+"name": "Insify",
+"domain": "insify.com",
+"co_source": "arbeitnow",
+"city": "Amsterdam"
+},
+{
+"email": "careers@dilitrust.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:55",
+"name": "DiliTrust",
+"domain": "dilitrust.com",
+"co_source": "arbeitnow",
+"city": "Paris - La D\u00e9fense"
+},
+{
+"email": "careers@vo2group.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:59",
+"name": "VO2 Group",
+"domain": "vo2group.com",
+"co_source": "arbeitnow",
+"city": "Paris, France"
+},
+{
+"email": "careers@coopers-seafood.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:56:59",
+"name": "Coopers Group AG",
+"domain": "coopers-seafood.com",
+"co_source": "arbeitnow",
+"city": "Z\u00fcrich"
+},
+{
+"email": "careers@ccs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:57:34",
+"name": "CCS Connects",
+"domain": "ccs.com",
+"co_source": "arbeitnow",
+"city": "Woerden, Utrecht, Nederland"
+},
+{
+"email": "contact@ultratendency.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T11:57:39",
+"name": "Ultratendency",
+"domain": "ultratendency.com",
+"co_source": "arbeitnow",
+"city": "Magdeburg, Saxony-Anhalt"
+},
+{
+"email": "careers@movares.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:58:01",
+"name": "Movares",
+"domain": "movares.com",
+"co_source": "arbeitnow",
+"city": "Utrecht, Utrecht, Nederland"
+},
+{
+"email": "careers@manychat.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:58:09",
+"name": "Manychat",
+"domain": "manychat.ai",
+"co_source": "arbeitnow",
+"city": "Amsterdam, Netherlands"
+},
+{
+"email": "info@skynrg.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T11:58:19",
+"name": "Skynrg",
+"domain": "skynrg.com",
+"co_source": "arbeitnow",
+"city": "Amsterdam"
+},
+{
+"email": "jez@skynrg.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T11:58:19",
+"name": "Skynrg",
+"domain": "skynrg.com",
+"co_source": "arbeitnow",
+"city": "Amsterdam"
+},
+{
+"email": "careers@kununu.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:58:20",
+"name": "Kununu",
+"domain": "kununu.co",
+"co_source": "arbeitnow",
+"city": "Hamburg"
+},
+{
+"email": "info@robinradar.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T11:58:25",
+"name": "Robin Radar",
+"domain": "robinradar.com",
+"co_source": "arbeitnow",
+"city": "Delft"
+},
+{
+"email": "info.usa@robinradar.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T11:58:25",
+"name": "Robin Radar",
+"domain": "robinradar.com",
+"co_source": "arbeitnow",
+"city": "Delft"
+},
+{
+"email": "careers@blocktech.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:58:25",
+"name": "Blocktech",
+"domain": "blocktech.co",
+"co_source": "arbeitnow",
+"city": "Amsterdam"
+},
+{
+"email": "careers@polarsteps.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T11:58:33",
+"name": "Polarsteps",
+"domain": "polarsteps.com",
+"co_source": "arbeitnow",
+"city": "Amsterdam"
+},
+{
+"email": "website@pennylane.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T11:58:35",
+"name": "Pennylane",
+"domain": "pennylane.com",
+"co_source": "arbeitnow",
+"city": "Berlin Office"
+},
+{
+"email": "info@voortman.net",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T11:58:48",
+"name": "Voortman Steel Machinery",
+"domain": "voortman.net",
+"co_source": "arbeitnow",
+"city": "Rijssen, Overijssel, Nederland"
 }
 ]
 }
