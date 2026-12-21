@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-21T13:49:56",
+"updated": "2026-12-21T14:04:22",
 "stats": {
-"companies": 55380,
+"companies": 55386,
 "waiting_to_search": 0,
 "no_email": 4720,
-"with_email": 50436
+"with_email": 50442
 },
 "contacts": [
 {
@@ -580336,6 +580336,76 @@
 "domain": "voortman.net",
 "co_source": "arbeitnow",
 "city": "Rijssen, Overijssel, Nederland"
+},
+{
+"email": "sakshi.kashyap@hono.ai",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T13:53:58",
+"name": "HONO AI",
+"domain": "hono.ai",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "abdul.khan@hono.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T13:53:58",
+"name": "HONO AI",
+"domain": "hono.ai",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@zxgaming.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T13:54:22",
+"name": "ZX Gaming Inc",
+"domain": "zxgaming.in",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@labellerr.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T13:54:55",
+"name": "Labellerr",
+"domain": "labellerr.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@chaikreativeadvisory.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T13:54:57",
+"name": "Chai Kreative and Advisory Private Limited",
+"domain": "chaikreativeadvisory.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "info@leafcraft.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T13:54:59",
+"name": "LeafCraft",
+"domain": "leafcraft.ai",
+"co_source": "wikidata",
+"city": "Hyderabad, India"
+},
+{
+"email": "info@primevaluetours.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T13:55:06",
+"name": "Prime Value Tours",
+"domain": "primevaluetours.com",
+"co_source": "wikidata",
+"city": "Varanasi, India"
 }
 ]
 }
