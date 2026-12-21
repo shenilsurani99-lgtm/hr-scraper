@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-21T03:44:18",
+"updated": "2026-12-21T03:58:47",
 "stats": {
-"companies": 55239,
+"companies": 55293,
 "waiting_to_search": 0,
-"no_email": 4713,
-"with_email": 50305
+"no_email": 4719,
+"with_email": 50353
 },
 "contacts": [
 {
@@ -578826,6 +578826,586 @@
 "domain": "thatpondguy.co.uk",
 "co_source": "wikidata",
 "city": "United Kingdom"
+},
+{
+"email": "careers@skymetweather.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T03:51:36",
+"name": "Skymet Weather Services",
+"domain": "skymetweather.com",
+"co_source": "wikidata",
+"city": "Noida, India"
+},
+{
+"email": "ads@www.skymetweather.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T03:51:36",
+"name": "Skymet Weather Services",
+"domain": "skymetweather.com",
+"co_source": "wikidata",
+"city": "Noida, India"
+},
+{
+"email": "careers@vedantu.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T03:51:39",
+"name": "Vedantu",
+"domain": "vedantu.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "vcare@vedantu.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T03:51:39",
+"name": "Vedantu",
+"domain": "vedantu.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@nykaa.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:52:25",
+"name": "Nykaa",
+"domain": "nykaa.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@milkmantra.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:52:26",
+"name": "Milk Mantra",
+"domain": "milkmantra.com",
+"co_source": "wikidata",
+"city": "Odisha, India"
+},
+{
+"email": "careers@socialcops.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:52:40",
+"name": "SocialCops",
+"domain": "socialcops.org",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@yokohama-atg.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:52:55",
+"name": "Yokohama-ATG",
+"domain": "yokohama-atg.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@iqlect.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:00",
+"name": "Iqlect",
+"domain": "iqlect.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@suficomics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:00",
+"name": "Sufi Comics",
+"domain": "suficomics.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@novanet.net",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:04",
+"name": "Novanet",
+"domain": "novanet.net",
+"co_source": "wikidata",
+"city": "San Francisco, India"
+},
+{
+"email": "careers@fiitjee.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:06",
+"name": "FIITJEE",
+"domain": "fiitjee.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@mobikwik.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:07",
+"name": "MobiKwik",
+"domain": "mobikwik.com",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "careers@printvenue.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:10",
+"name": "Printvenue",
+"domain": "printvenue.com",
+"co_source": "wikidata",
+"city": "India, India"
+},
+{
+"email": "marketing@contify.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:10",
+"name": "Contify",
+"domain": "contify.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "partnerships@contify.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:10",
+"name": "Contify",
+"domain": "contify.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "feedback@waghbakritea.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:10",
+"name": "Gujarat Tea Processors & Packers Ltd",
+"domain": "waghbakritea.com",
+"co_source": "wikidata",
+"city": "Ahmedabad, India"
+},
+{
+"email": "careers@niviasports.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:12",
+"name": "Nivia Sports",
+"domain": "niviasports.com",
+"co_source": "wikidata",
+"city": "Jalandhar, India"
+},
+{
+"email": "careers@haldirams.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:15",
+"name": "Haldiram's",
+"domain": "haldirams.com",
+"co_source": "wikidata",
+"city": "Nagpur, India"
+},
+{
+"email": "careers@air-ink.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:16",
+"name": "Air Ink",
+"domain": "air-ink.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@aakash.ac.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:26",
+"name": "Aakash Institute",
+"domain": "aakash.ac.in",
+"co_source": "wikidata",
+"city": "Dwarka Sub City, India"
+},
+{
+"email": "info@archerinfotech.in",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:47",
+"name": "Archer Infotech",
+"domain": "archerinfotech.in",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "contactus@riskpro.co.in",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:52",
+"name": "Riskpro",
+"domain": "riskpro.co.in",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "careers@enveu.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:55",
+"name": "Enveu",
+"domain": "enveu.com",
+"co_source": "wikidata",
+"city": "Noida, India"
+},
+{
+"email": "partner@enveu.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:53:55",
+"name": "Enveu",
+"domain": "enveu.com",
+"co_source": "wikidata",
+"city": "Noida, India"
+},
+{
+"email": "info@felis.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:04",
+"name": "Felis Creations",
+"domain": "felis.in",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@adaptnxt.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:09",
+"name": "AdaptNXT Technology Solutions Private Limited",
+"domain": "adaptnxt.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "queries@adaptnxt.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:09",
+"name": "AdaptNXT Technology Solutions Private Limited",
+"domain": "adaptnxt.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@revalsys.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:17",
+"name": "Revalsys Technologies",
+"domain": "revalsys.com",
+"co_source": "wikidata",
+"city": "Hyderabad, India"
+},
+{
+"email": "info@revalsys.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:17",
+"name": "Revalsys Technologies",
+"domain": "revalsys.com",
+"co_source": "wikidata",
+"city": "Hyderabad, India"
+},
+{
+"email": "careers@coca-colaindia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:35",
+"name": "Coca-Cola India",
+"domain": "coca-colaindia.com",
+"co_source": "wikidata",
+"city": "Atlanta, India"
+},
+{
+"email": "claimshelpdesk@pnbmetlife.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:38",
+"name": "PNB MetLife India Insurance Company",
+"domain": "pnbmetlife.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "connectnationalmanagerimf@pnbmetlife.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:38",
+"name": "PNB MetLife India Insurance Company",
+"domain": "pnbmetlife.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@kodense.ai",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:39",
+"name": "Kodense",
+"domain": "kodense.ai",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "business@kodense.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:39",
+"name": "Kodense",
+"domain": "kodense.ai",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@karvy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:44",
+"name": "Karvy Group",
+"domain": "karvy.com",
+"co_source": "wikidata",
+"city": "Hyderabad, India"
+},
+{
+"email": "careers@iitianspace.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:46",
+"name": "PACE IIT & Medical",
+"domain": "iitianspace.com",
+"co_source": "wikidata",
+"city": "Andheri, India"
+},
+{
+"email": "contact@hotelivate.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:49",
+"name": "Hotelivate",
+"domain": "hotelivate.com",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "manav@hotelivate.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:49",
+"name": "Hotelivate",
+"domain": "hotelivate.com",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
+},
+{
+"email": "careers@terraflock.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:50",
+"name": "Terraflock",
+"domain": "terraflock.com",
+"co_source": "wikidata",
+"city": "Bihar, India"
+},
+{
+"email": "contact@terraflock.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:50",
+"name": "Terraflock",
+"domain": "terraflock.com",
+"co_source": "wikidata",
+"city": "Bihar, India"
+},
+{
+"email": "careers@madrasmindworks.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:52",
+"name": "MadrasMindWorks",
+"domain": "madrasmindworks.com",
+"co_source": "wikidata",
+"city": "Chennai, India"
+},
+{
+"email": "careers@cvefy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:52",
+"name": "CVefy",
+"domain": "cvefy.com",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "info@sportsos.co.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:55",
+"name": "Harish Puri & Co.",
+"domain": "sportsos.co.in",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "careers@lazygeniouz.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:54:58",
+"name": "Lazy Geniouz",
+"domain": "lazygeniouz.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@riskprolearning.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:55:01",
+"name": "Riskpro",
+"domain": "riskprolearning.com",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "info@currae.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:55:04",
+"name": "Currae Hospital",
+"domain": "currae.com",
+"co_source": "wikidata",
+"city": "India, India"
+},
+{
+"email": "hello@chasehaul.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:55:06",
+"name": "Chase Lifestyle Pvt Ltd",
+"domain": "chasehaul.com",
+"co_source": "wikidata",
+"city": "Kolkata, India"
+},
+{
+"email": "careers@megaplast.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:55:10",
+"name": "Megaplast India Pvt. Ltd.",
+"domain": "megaplast.in",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "careers@grahaa.space",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:55:47",
+"name": "Grahaa Space",
+"domain": "grahaa.space",
+"co_source": "wikidata",
+"city": "Mahalakshmipuram, India"
+},
+{
+"email": "info@axczel.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:55:49",
+"name": "Axczel Research Private Limited",
+"domain": "axczel.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "admin@nanoweavecomposites.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:55:52",
+"name": "Nanoweave Composites Private Limited",
+"domain": "nanoweavecomposites.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "contact@akriti.tech",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:56:17",
+"name": "Akriti Precision Systems Private Limited",
+"domain": "akriti.tech",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "partnerships@fleetbloc.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:56:20",
+"name": "FleetBloc",
+"domain": "fleetbloc.com",
+"co_source": "wikidata",
+"city": "Howrah, India"
+},
+{
+"email": "careers@prayagindia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:56:22",
+"name": "Prayag India",
+"domain": "prayagindia.com",
+"co_source": "wikidata",
+"city": "India, India"
+},
+{
+"email": "info@navbharatwater.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:56:25",
+"name": "Navbharat Water Pvt Ltd",
+"domain": "navbharatwater.com",
+"co_source": "wikidata",
+"city": "Andheri, India"
+},
+{
+"email": "careers@nextskills360.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T03:56:31",
+"name": "Next Skills 360 EdTech Private Limited",
+"domain": "nextskills360.in",
+"co_source": "wikidata",
+"city": "Hyderabad, India"
+},
+{
+"email": "social@homemedix.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T03:56:31",
+"name": "Home Medix India",
+"domain": "homemedix.in",
+"co_source": "wikidata",
+"city": "India"
 }
 ]
 }
