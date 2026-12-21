@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-21T15:03:02",
+"updated": "2026-12-21T15:18:09",
 "stats": {
-"companies": 55407,
-"waiting_to_search": 0,
-"no_email": 4720,
-"with_email": 50463
+"companies": 55666,
+"waiting_to_search": 197,
+"no_email": 4729,
+"with_email": 50516
 },
 "contacts": [
 {
@@ -580676,6 +580676,596 @@
 "domain": "answerdancer.com.au",
 "co_source": "wikidata",
 "city": "Australia"
+},
+{
+"email": "data@nzx.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T15:12:59",
+"name": "New Zealand Exchange Ltd",
+"domain": "nzx.com",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "recruitment@nzx.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T15:12:59",
+"name": "New Zealand Exchange Ltd",
+"domain": "nzx.com",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "humanresources@db.co.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T15:13:09",
+"name": "DB Breweries",
+"domain": "db.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@2degrees.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T15:13:31",
+"name": "2degrees",
+"domain": "2degrees.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@icebreaker.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:13:58",
+"name": "Icebreaker",
+"domain": "icebreaker.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@navman.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:01",
+"name": "Navman",
+"domain": "navman.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@bnz.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:15",
+"name": "Bank of New Zealand",
+"domain": "bnz.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@nzsteel.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:28",
+"name": "New Zealand Steel",
+"domain": "nzsteel.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@ballantynes.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:34",
+"name": "Ballantynes",
+"domain": "ballantynes.com",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "info@britten.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:37",
+"name": "Britten Motorcycle Company",
+"domain": "britten.co.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "customerservice@aainsurance.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:39",
+"name": "AA Insurance",
+"domain": "aainsurance.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "info@aainsurance.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:39",
+"name": "AA Insurance",
+"domain": "aainsurance.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@speights.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:39",
+"name": "Speight's",
+"domain": "speights.co.nz",
+"co_source": "wikidata",
+"city": "Dunedin, New Zealand"
+},
+{
+"email": "phishing@asb.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:41",
+"name": "ASB Bank",
+"domain": "asb.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@geneious.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:43",
+"name": "Biomatters",
+"domain": "geneious.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@beca.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:44",
+"name": "Beca Group",
+"domain": "beca.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "jennifer@bonton.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:45",
+"name": "Bon Ton",
+"domain": "bonton.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand, New Zealand"
+},
+{
+"email": "careers@kiwibank.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:49",
+"name": "Kiwibank",
+"domain": "kiwibank.co.nz",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "feedback@interislander.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:50",
+"name": "Interislander",
+"domain": "interislander.co.nz",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "nauticalmiles@interislander.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:50",
+"name": "Interislander",
+"domain": "interislander.co.nz",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "apply@greenstonetv.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:57",
+"name": "Greenstone TV",
+"domain": "greenstonetv.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "greenstone@greenstonetv.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:57",
+"name": "Greenstone TV",
+"domain": "greenstonetv.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@eanetworks.co.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T15:14:58",
+"name": "Electricity Ashburton",
+"domain": "eanetworks.co.nz",
+"co_source": "wikidata",
+"city": "Ashburton, New Zealand"
+},
+{
+"email": "careers@builderscrack.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:15:01",
+"name": "Builderscrack.co.nz",
+"domain": "builderscrack.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@charlies.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:15:05",
+"name": "Charlie's",
+"domain": "charlies.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@chh.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:15:23",
+"name": "Carter Holt Harvey",
+"domain": "chh.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "takaka@nbs.co.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T15:15:24",
+"name": "Nelson Building Society",
+"domain": "nbs.co.nz",
+"co_source": "wikidata",
+"city": "Nelson, New Zealand"
+},
+{
+"email": "info@nbs.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:15:24",
+"name": "Nelson Building Society",
+"domain": "nbs.co.nz",
+"co_source": "wikidata",
+"city": "Nelson, New Zealand"
+},
+{
+"email": "david.rumney@booksinhomes.org.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T15:15:25",
+"name": "Duffy Books in Homes",
+"domain": "booksinhomes.org.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "linda.vagana@booksinhomes.org.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:15:25",
+"name": "Duffy Books in Homes",
+"domain": "booksinhomes.org.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "info@firth.co.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T15:15:30",
+"name": "Firth Concrete",
+"domain": "firth.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@drugs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:15:30",
+"name": "drugs.com",
+"domain": "drugs.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "info@cashforcar.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:15:52",
+"name": "Cash For Cars",
+"domain": "cashforcar.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@hjsmith.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:15:53",
+"name": "H & J Smith's",
+"domain": "hjsmith.co.nz",
+"co_source": "wikidata",
+"city": "Southland Region, New Zealand"
+},
+{
+"email": "careers@mitre10.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:16:01",
+"name": "Mitre 10",
+"domain": "mitre10.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@lic.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:16:03",
+"name": "Livestock Improvement Corporation",
+"domain": "lic.co.nz",
+"co_source": "wikidata",
+"city": "Hamilton, New Zealand"
+},
+{
+"email": "info@cchl.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:16:04",
+"name": "Christchurch City Holdings",
+"domain": "cchl.co.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "careers@nzi.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:16:09",
+"name": "NZI",
+"domain": "nzi.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@fmg.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:16:15",
+"name": "Farmers' Mutual Group",
+"domain": "fmg.co.nz",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "careers@stuff.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:16:17",
+"name": "Stuff Limited",
+"domain": "stuff.co.nz",
+"co_source": "wikidata",
+"city": "Wellington City, New Zealand"
+},
+{
+"email": "careers@educa.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:16:19",
+"name": "Educa",
+"domain": "educa.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@greenbutton.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:16:20",
+"name": "GreenButton",
+"domain": "greenbutton.com",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "jobs@salehoo.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T15:16:30",
+"name": "Salehoo",
+"domain": "salehoo.com",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "careers@mainlandcheese.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:16:43",
+"name": "Mainland",
+"domain": "mainlandcheese.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "info@iceberg.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:16:51",
+"name": "International Antarctic Centre",
+"domain": "iceberg.co.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "careers@nzmint.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:17:08",
+"name": "New Zealand Mint",
+"domain": "nzmint.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@nzas.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:17:08",
+"name": "New Zealand Aluminium Smelters Limited",
+"domain": "nzas.co.nz",
+"co_source": "wikidata",
+"city": "Invercargill, New Zealand"
+},
+{
+"email": "info@northpower.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:17:13",
+"name": "Northpower",
+"domain": "northpower.com",
+"co_source": "wikidata",
+"city": "Whang\u0101rei, New Zealand"
+},
+{
+"email": "careers@railsoc.org.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:17:21",
+"name": "New Zealand Railway and Locomotive Society",
+"domain": "railsoc.org.nz",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "inquiries@talleys.co.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T15:17:32",
+"name": "Talley's Group",
+"domain": "talleys.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@pams.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:17:36",
+"name": "Pams",
+"domain": "pams.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand, New Zealand"
+},
+{
+"email": "careers@greencrosshealth.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:17:41",
+"name": "Green Cross Health",
+"domain": "greencrosshealth.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@tsb.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:17:42",
+"name": "TSB Bank",
+"domain": "tsb.co.nz",
+"co_source": "wikidata",
+"city": "New Plymouth, New Zealand"
+},
+{
+"email": "careers@smithandcaugheys.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:17:45",
+"name": "Smith & Caughey's",
+"domain": "smithandcaugheys.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "operations@paperplusgroup.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:17:47",
+"name": "Paper Plus Group",
+"domain": "paperplusgroup.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@sbsbank.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:17:53",
+"name": "SBS Bank",
+"domain": "sbsbank.co.nz",
+"co_source": "wikidata",
+"city": "Invercargill, New Zealand"
+},
+{
+"email": "customerresolutions@oriongroup.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:18:01",
+"name": "Orion New Zealand Limited",
+"domain": "oriongroup.co.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "info@email.slingshot.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:18:03",
+"name": "Slingshot",
+"domain": "slingshot.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "generalenquiries@powerco.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:18:06",
+"name": "Powerco",
+"domain": "powerco.co.nz",
+"co_source": "wikidata",
+"city": "New Plymouth, New Zealand"
 }
 ]
 }
