@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-21T22:02:01",
+"updated": "2026-12-21T22:16:53",
 "stats": {
-"companies": 55726,
+"companies": 55728,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50757
+"with_email": 50759
 },
 "contacts": [
 {
@@ -584106,6 +584106,26 @@
 "domain": "ecscomputers.co.uk",
 "co_source": "wikidata",
 "city": "King's Lynn, United Kingdom"
+},
+{
+"email": "careers@essixx.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T22:14:53",
+"name": "Essixx Digital Solutions",
+"domain": "essixx.com",
+"co_source": "wikidata",
+"city": "Pune, India"
+},
+{
+"email": "careers@epikdoc.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T22:15:23",
+"name": "EpikDoc",
+"domain": "epikdoc.ai",
+"co_source": "wikidata",
+"city": "India"
 }
 ]
 }
