@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-21T14:04:22",
+"updated": "2026-12-21T14:18:57",
 "stats": {
-"companies": 55386,
+"companies": 55396,
 "waiting_to_search": 0,
 "no_email": 4720,
-"with_email": 50442
+"with_email": 50452
 },
 "contacts": [
 {
@@ -580406,6 +580406,116 @@
 "domain": "primevaluetours.com",
 "co_source": "wikidata",
 "city": "Varanasi, India"
+},
+{
+"email": "careers@pxmembership.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T14:13:31",
+"name": "Pursue Excellence Ltd",
+"domain": "pxmembership.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@centrii.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T14:14:19",
+"name": "Centrii",
+"domain": "centrii.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@rottconn.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T14:14:19",
+"name": "ROTTCONN",
+"domain": "rottconn.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@board-performance.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T14:14:22",
+"name": "Board Performance",
+"domain": "board-performance.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "hello@tekushi.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T14:14:54",
+"name": "Tekushi",
+"domain": "tekushi.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "contact@vintage-luxury.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T14:14:55",
+"name": "Vintage Luxury Watches",
+"domain": "vintage-luxury.co.uk",
+"co_source": "wikidata",
+"city": "Birmingham, United Kingdom"
+},
+{
+"email": "ops@attune-therapeutics.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T14:15:02",
+"name": "Attune Therapeutics",
+"domain": "attune-therapeutics.uk",
+"co_source": "wikidata",
+"city": "Richmond, United Kingdom"
+},
+{
+"email": "hello@attune-therapeutics.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T14:15:02",
+"name": "Attune Therapeutics",
+"domain": "attune-therapeutics.uk",
+"co_source": "wikidata",
+"city": "Richmond, United Kingdom"
+},
+{
+"email": "careers@telecelgroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T14:15:04",
+"name": "Telecel Group",
+"domain": "telecelgroup.com",
+"co_source": "wikidata",
+"city": "Beau Bassin-Rose Hill, United Kingdom"
+},
+{
+"email": "info@skyparksecure.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T14:15:04",
+"name": "SkyParkSecure",
+"domain": "skyparksecure.com",
+"co_source": "wikidata",
+"city": "Manchester, United Kingdom"
+},
+{
+"email": "careers@oneofmany.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T14:15:11",
+"name": "One of many",
+"domain": "oneofmany.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
 }
 ]
 }
