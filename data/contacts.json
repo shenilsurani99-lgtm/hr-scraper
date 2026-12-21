@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-21T08:46:34",
+"updated": "2026-12-21T09:01:05",
 "stats": {
-"companies": 55322,
+"companies": 55324,
 "waiting_to_search": 0,
 "no_email": 4720,
-"with_email": 50380
+"with_email": 50382
 },
 "contacts": [
 {
@@ -579686,6 +579686,26 @@
 "domain": "serbyte.net",
 "co_source": "remoteintech",
 "city": null
+},
+{
+"email": "team@proism.app",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T08:53:50",
+"name": "Proism",
+"domain": "proism.app",
+"co_source": "wikidata",
+"city": "Jaipur, India"
+},
+{
+"email": "info@tricube.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T08:53:50",
+"name": "Tricube",
+"domain": "tricube.ai",
+"co_source": "wikidata",
+"city": "Kochi, India"
 }
 ]
 }
