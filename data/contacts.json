@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-21T15:33:23",
+"updated": "2026-12-21T15:47:56",
 "stats": {
 "companies": 55666,
-"waiting_to_search": 48,
-"no_email": 4742,
-"with_email": 50652
+"waiting_to_search": 0,
+"no_email": 4744,
+"with_email": 50698
 },
 "contacts": [
 {
@@ -582876,6 +582876,556 @@
 "domain": "lisasarah.com",
 "co_source": "wikidata",
 "city": "Auckland Region, New Zealand"
+},
+{
+"email": "info@grasslanz.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:09",
+"name": "Grasslanz Technology Limited (New Zealand)",
+"domain": "grasslanz.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "megan.skiffington@grasslanz.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:09",
+"name": "Grasslanz Technology Limited (New Zealand)",
+"domain": "grasslanz.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@intellectrical.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:10",
+"name": "Intellectrical Limited",
+"domain": "intellectrical.co.nz",
+"co_source": "wikidata",
+"city": "Tauranga, New Zealand"
+},
+{
+"email": "careers@thecgplab.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:11",
+"name": "The cGP Lab Ltd. (New Zealand)",
+"domain": "thecgplab.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@kara.tech",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:13",
+"name": "Kara Technologies (New Zealand)",
+"domain": "kara.tech",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "hello@dearjohn.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:14",
+"name": "Dear John NZ",
+"domain": "dearjohn.nz",
+"co_source": "wikidata",
+"city": "Paraparaumu, New Zealand"
+},
+{
+"email": "marjan@dearjohn.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:14",
+"name": "Dear John NZ",
+"domain": "dearjohn.nz",
+"co_source": "wikidata",
+"city": "Paraparaumu, New Zealand"
+},
+{
+"email": "info@ahau.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:14",
+"name": "\u0100hau",
+"domain": "ahau.io",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "arapeta@trebla.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:16",
+"name": "Trebla Partners Limited",
+"domain": "trebla.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "jo@trebla.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:16",
+"name": "Trebla Partners Limited",
+"domain": "trebla.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "neil@unitytrip.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:17",
+"name": "UnityTrip",
+"domain": "unitytrip.com",
+"co_source": "wikidata",
+"city": "Nelson, New Zealand"
+},
+{
+"email": "careers@nutricia.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:18",
+"name": "Danone Nutricia Early Life Nutrition (New Zealand)",
+"domain": "nutricia.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@upflow.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:19",
+"name": "Upflow (New Zealand)",
+"domain": "upflow.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "info@demolitiontraders.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:20",
+"name": "Demolition Traders",
+"domain": "demolitiontraders.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "pharmacovigilance@virbac.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:20",
+"name": "Virbac New Zealand (New Zealand)",
+"domain": "virbac.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "innovation@virbac.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:20",
+"name": "Virbac New Zealand (New Zealand)",
+"domain": "virbac.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@rentmanager.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:23",
+"name": "RentManager NZ Limited",
+"domain": "rentmanager.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "customerservice@absoluteessential.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:26",
+"name": "Absolute Essential",
+"domain": "absoluteessential.com",
+"co_source": "wikidata",
+"city": "Auckland Region, New Zealand"
+},
+{
+"email": "info@asiaholidays.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:27",
+"name": "Asia Holidays Ltd",
+"domain": "asiaholidays.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "hr@jetts.co.nz",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:27",
+"name": "Jetts Fitness New Zealand",
+"domain": "jetts.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "info@pivotvet.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:28",
+"name": "PIVOT Vet Strategies",
+"domain": "pivotvet.com",
+"co_source": "wikidata",
+"city": "Auckland Region, New Zealand"
+},
+{
+"email": "careers@pggwrightsonseeds.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:31",
+"name": "PGG Wrightson Seeds (New Zealand)",
+"domain": "pggwrightsonseeds.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@abacusbio.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:45",
+"name": "AbacusBio Limited (New Zealand)",
+"domain": "abacusbio.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "canadaoffice@abacusbio.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:45",
+"name": "AbacusBio Limited (New Zealand)",
+"domain": "abacusbio.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "balu@kove.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:54",
+"name": "Kove",
+"domain": "kove.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "contact@octaverum.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:56",
+"name": "Octaverum",
+"domain": "octaverum.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "investors@octaverum.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:35:56",
+"name": "Octaverum",
+"domain": "octaverum.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "careers@zunosmartlabs.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:36:30",
+"name": "ZunoSmart Labs",
+"domain": "zunosmartlabs.com",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "hello@lumobloc.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:36:54",
+"name": "Lumo Bloc Lamps",
+"domain": "lumobloc.com",
+"co_source": "wikidata",
+"city": "Auckland Region, New Zealand"
+},
+{
+"email": "heath@matterstudio.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:02",
+"name": "Matter Studio",
+"domain": "matterstudio.ai",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@themescape.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:03",
+"name": "Themescape Limited",
+"domain": "themescape.co.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "info@healthandsafetyconsultantsauckland.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:03",
+"name": "Health and Safety Consultants Auckland",
+"domain": "healthandsafetyconsultantsauckland.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@cabinking.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:05",
+"name": "Cabin King",
+"domain": "cabinking.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "info@countculture.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:06",
+"name": "Countculture",
+"domain": "countculture.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "skene@ez-ai.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:08",
+"name": "Ez-AI",
+"domain": "ez-ai.nz",
+"co_source": "wikidata",
+"city": "Auckland Region, New Zealand"
+},
+{
+"email": "enquiries@kiwistaroptics.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:10",
+"name": "KiwiStar Optics",
+"domain": "kiwistaroptics.com",
+"co_source": "wikidata",
+"city": "Wellington, New Zealand"
+},
+{
+"email": "blake@harknessai.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:10",
+"name": "Harkness AI",
+"domain": "harknessai.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "info@mealsinsteel.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:11",
+"name": "Meals In Steel",
+"domain": "mealsinsteel.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "info@lanaco.co.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:15",
+"name": "Lanaco",
+"domain": "lanaco.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "careers@egifts.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:19",
+"name": "EGIFTS",
+"domain": "egifts.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "hello@flytte.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:29",
+"name": "FLYTTE",
+"domain": "flytte.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "hello@integrationlab.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:31",
+"name": "Integration Lab Limited",
+"domain": "integrationlab.co.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "hello@charlotteprice.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:38",
+"name": "Charlotte Price Consulting Limited",
+"domain": "charlotteprice.co.nz",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "hello@kahulogic.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:44",
+"name": "KahuLogic",
+"domain": "kahulogic.com",
+"co_source": "wikidata",
+"city": "Christchurch, New Zealand"
+},
+{
+"email": "careers@sunshine.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:44",
+"name": "Sunshine Books",
+"domain": "sunshine.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "hello@hoist.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:47",
+"name": "Hoist Software Limited",
+"domain": "hoist.nz",
+"co_source": "wikidata",
+"city": "Upper Hutt, New Zealand"
+},
+{
+"email": "mgmt@hoist.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:47",
+"name": "Hoist Software Limited",
+"domain": "hoist.nz",
+"co_source": "wikidata",
+"city": "Upper Hutt, New Zealand"
+},
+{
+"email": "info@aucklandwellness.co.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:50",
+"name": "Auckland Wellness Centre",
+"domain": "aucklandwellness.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "jun@aucklandwellness.co.nz",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:50",
+"name": "Auckland Wellness Centre",
+"domain": "aucklandwellness.co.nz",
+"co_source": "wikidata",
+"city": "New Zealand"
+},
+{
+"email": "jon@printroom.co",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-21T15:37:53",
+"name": "Print Room",
+"domain": "printroom.co",
+"co_source": "wikidata",
+"city": "Dunedin, New Zealand"
+},
+{
+"email": "careers@leafland.co.nz",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-21T15:38:03",
+"name": "Leafland",
+"domain": "leafland.co.nz",
+"co_source": "wikidata",
+"city": "Palmerston North, New Zealand"
+},
+{
+"email": "kiaora@pooly.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:38:04",
+"name": "Pooly",
+"domain": "pooly.nz",
+"co_source": "wikidata",
+"city": "M\u0101pua, New Zealand"
+},
+{
+"email": "customer@matchmemoney.co.nz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:38:31",
+"name": "MatchMe Money Limited",
+"domain": "matchmemoney.co.nz",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "hello@northride.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:38:41",
+"name": "Northride",
+"domain": "northride.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "connor@northride.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-21T15:38:41",
+"name": "Northride",
+"domain": "northride.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
 }
 ]
 }
