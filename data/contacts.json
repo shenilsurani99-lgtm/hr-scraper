@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-22T03:04:19",
+"updated": "2026-12-22T03:19:16",
 "stats": {
-"companies": 55728,
+"companies": 55733,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50759
+"with_email": 50764
 },
 "contacts": [
 {
@@ -584126,6 +584126,56 @@
 "domain": "epikdoc.ai",
 "co_source": "wikidata",
 "city": "India"
+},
+{
+"email": "growth@brandmarketian.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-22T03:14:49",
+"name": "Brand Marketian",
+"domain": "brandmarketian.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@sompuratemples.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T03:16:25",
+"name": "Sompura Temples Pvt. Ltd.",
+"domain": "sompuratemples.in",
+"co_source": "wikidata",
+"city": "Ahmedabad, India"
+},
+{
+"email": "grievance@trucksarthi.in",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-22T03:16:27",
+"name": "Sarthitech Private Limited",
+"domain": "trucksarthi.in",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "marketing@iigas.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-22T03:16:30",
+"name": "International Industrial Gases Limited",
+"domain": "iigas.com",
+"co_source": "wikidata",
+"city": "Howrah, India"
+},
+{
+"email": "careers@sompuramarbleindustries.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T03:16:31",
+"name": "Sompura Marble Industries",
+"domain": "sompuramarbleindustries.com",
+"co_source": "wikidata",
+"city": "Ahmedabad, India"
 }
 ]
 }
