@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-22T11:57:49",
+"updated": "2026-12-22T12:12:16",
 "stats": {
 "companies": 55809,
-"waiting_to_search": 24,
+"waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50816
+"with_email": 50840
 },
 "contacts": [
 {
@@ -584776,6 +584776,286 @@
 "domain": "rentman.io",
 "co_source": "arbeitnow",
 "city": "Utrecht"
+},
+{
+"email": "besttalent@apextoolgroup.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-22T11:58:19",
+"name": "Apex Tool Group",
+"domain": "apextoolgroup.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "investors@apextoolgroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-22T11:58:19",
+"name": "Apex Tool Group",
+"domain": "apextoolgroup.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "feedback@pure.app",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-22T11:58:38",
+"name": "Pure Beverage GmbH",
+"domain": "pure.app",
+"co_source": "arbeitnow",
+"city": "Kiel"
+},
+{
+"email": "help@compassmsp.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-22T11:58:43",
+"name": "CompassMSP",
+"domain": "compassmsp.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "pbreitenbach@compassmsp.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-22T11:58:43",
+"name": "CompassMSP",
+"domain": "compassmsp.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "contact@taxforce.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-22T11:58:46",
+"name": "Taxforce",
+"domain": "taxforce.com",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "info@progynyglobal.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-22T11:58:51",
+"name": "Progyny Global",
+"domain": "progynyglobal.com",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "careers@mayoclinic.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T11:58:59",
+"name": "Mayo Clinic",
+"domain": "mayoclinic.org",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@aei.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T11:59:05",
+"name": "AEI Consultants",
+"domain": "aei.org",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "hr@mineralystx.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-22T11:59:16",
+"name": "Mineralys Therapeutics",
+"domain": "mineralystx.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "partnering@mineralystx.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-22T11:59:16",
+"name": "Mineralys Therapeutics",
+"domain": "mineralystx.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "info@digihyre.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-22T11:59:27",
+"name": "DigiHyre",
+"domain": "digihyre.com",
+"co_source": "himalayas",
+"city": "Philippines"
+},
+{
+"email": "careers@qinx.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T11:59:33",
+"name": "qinX",
+"domain": "qinx.ai",
+"co_source": "arbeitnow",
+"city": "M\u00fcnchen, Bayern, Deutschland"
+},
+{
+"email": "careers@solarize.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T11:59:35",
+"name": "Solarize",
+"domain": "solarize.co",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "careers@andreasherrmann.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T11:59:40",
+"name": "Andreas Herrmann",
+"domain": "andreasherrmann.com",
+"co_source": "arbeitnow",
+"city": "Maisach"
+},
+{
+"email": "careers@sparkasse.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T11:59:41",
+"name": "Sparkasse im Landkreis Cham",
+"domain": "sparkasse.de",
+"co_source": "arbeitnow",
+"city": "Cham"
+},
+{
+"email": "info@wellis.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-22T11:59:43",
+"name": "Wellis",
+"domain": "wellis.com",
+"co_source": "arbeitnow",
+"city": "Rotterdam, Zuid-Holland, Netherlands"
+},
+{
+"email": "wellisparts@wellis.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-22T11:59:43",
+"name": "Wellis",
+"domain": "wellis.com",
+"co_source": "arbeitnow",
+"city": "Rotterdam, Zuid-Holland, Netherlands"
+},
+{
+"email": "careers@active.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T11:59:43",
+"name": "Active Nutrition International GmbH",
+"domain": "active.com",
+"co_source": "arbeitnow",
+"city": "Munich"
+},
+{
+"email": "careers@contentstack.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T11:59:46",
+"name": "Contentstack",
+"domain": "contentstack.com",
+"co_source": "arbeitnow",
+"city": ""
+},
+{
+"email": "careers@productiveplayhouse.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T11:59:50",
+"name": "Productive Playhouse",
+"domain": "productiveplayhouse.com",
+"co_source": "himalayas",
+"city": "Zimbabwe"
+},
+{
+"email": "careers@whistle.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T11:59:56",
+"name": "Whistle",
+"domain": "whistle.ai",
+"co_source": "himalayas",
+"city": "Japan"
+},
+{
+"email": "careers@judihealth.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T12:00:12",
+"name": "Judi Health",
+"domain": "judihealth.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@usantibiotics.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T12:00:19",
+"name": "USAntibiotics",
+"domain": "usantibiotics.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@itechsupport.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T12:00:22",
+"name": "i-Tech Support",
+"domain": "itechsupport.co",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "partnerships@motional.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-22T12:00:36",
+"name": "Motional",
+"domain": "motional.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@sapiens.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-22T12:01:02",
+"name": "Sapiens",
+"domain": "sapiens.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "guestexperience@amf.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-22T12:01:31",
+"name": "AMF Bakery Systems B.V.",
+"domain": "amf.com",
+"co_source": "arbeitnow",
+"city": "Gorinchem, Zuid-Holland, Nederland"
 }
 ]
 }
