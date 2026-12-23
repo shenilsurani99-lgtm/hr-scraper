@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-23T01:10:01",
+"updated": "2026-12-23T01:24:32",
 "stats": {
-"companies": 55809,
+"companies": 55810,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50840
+"with_email": 50841
 },
 "contacts": [
 {
@@ -585056,6 +585056,16 @@
 "domain": "amf.com",
 "co_source": "arbeitnow",
 "city": "Gorinchem, Zuid-Holland, Nederland"
+},
+{
+"email": "careers@zuko.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-23T01:16:02",
+"name": "Formisimo Ltd",
+"domain": "zuko.io",
+"co_source": "wikidata",
+"city": "Manchester, United Kingdom"
 }
 ]
 }
