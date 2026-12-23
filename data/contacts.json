@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-23T21:22:18",
+"updated": "2026-12-23T21:36:54",
 "stats": {
-"companies": 55909,
+"companies": 55910,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50940
+"with_email": 50941
 },
 "contacts": [
 {
@@ -586166,6 +586166,16 @@
 "domain": "matrix-innovations.com",
 "co_source": "wikidata",
 "city": "Ostfildern, Germany"
+},
+{
+"email": "kontakt@black-gonzalez.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T21:36:24",
+"name": "Black Gonzalez GmbH",
+"domain": "black-gonzalez.de",
+"co_source": "wikidata",
+"city": "Alsdorf, Germany"
 }
 ]
 }
