@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-23T06:41:47",
+"updated": "2026-12-23T06:56:51",
 "stats": {
-"companies": 55830,
+"companies": 55834,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50861
+"with_email": 50865
 },
 "contacts": [
 {
@@ -585276,6 +585276,56 @@
 "domain": "eikona-logistics.de",
 "co_source": "wikidata",
 "city": "Volkach, Germany"
+},
+{
+"email": "myclaim@bingle.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T06:56:47",
+"name": "Bingle",
+"domain": "bingle.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "opsctp@aami.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T06:56:49",
+"name": "Australian Associated Motor Insurers Limited",
+"domain": "aami.com.au",
+"co_source": "wikidata",
+"city": "Brisbane, Australia"
+},
+{
+"email": "actmaiinsurance@aami.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T06:56:49",
+"name": "Australian Associated Motor Insurers Limited",
+"domain": "aami.com.au",
+"co_source": "wikidata",
+"city": "Brisbane, Australia"
+},
+{
+"email": "admin@australiantradelogisticscorporation.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T06:56:50",
+"name": "Australian Trade & Logistics Corporation",
+"domain": "australiantradelogisticscorporation.com.au",
+"co_source": "wikidata",
+"city": "Australia"
+},
+{
+"email": "hello@wovenwoven.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T06:56:51",
+"name": "Woven Woven",
+"domain": "wovenwoven.com.au",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
 }
 ]
 }
