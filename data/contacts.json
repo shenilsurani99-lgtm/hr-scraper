@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-23T07:25:47",
+"updated": "2026-12-23T07:40:12",
 "stats": {
-"companies": 55835,
+"companies": 55836,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50866
+"with_email": 50867
 },
 "contacts": [
 {
@@ -585346,6 +585346,16 @@
 "domain": "tradingagentapp.com",
 "co_source": "wikidata",
 "city": "Auckland, New Zealand"
+},
+{
+"email": "enquiry@atticagoldcompany.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T07:36:41",
+"name": "Attica Gold Company",
+"domain": "atticagoldcompany.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
 }
 ]
 }
