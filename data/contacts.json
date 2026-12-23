@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-23T06:12:43",
+"updated": "2026-12-23T06:27:16",
 "stats": {
-"companies": 55813,
+"companies": 55825,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50844
+"with_email": 50856
 },
 "contacts": [
 {
@@ -585096,6 +585096,126 @@
 "domain": "tapwebs.in",
 "co_source": "wikidata",
 "city": "Jaipur, India"
+},
+{
+"email": "enquiries@hexarad.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-23T06:15:42",
+"name": "Hexarad",
+"domain": "hexarad.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "hello@metamindz.co.uk",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-23T06:15:46",
+"name": "Metamindz",
+"domain": "metamindz.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@kilowatts.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-23T06:16:05",
+"name": "Kilowatts UK",
+"domain": "kilowatts.uk",
+"co_source": "wikidata",
+"city": "Broadstairs, United Kingdom"
+},
+{
+"email": "hello@knetminer.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T06:16:41",
+"name": "KnetMiner Ltd (United Kingdom)",
+"domain": "knetminer.com",
+"co_source": "wikidata",
+"city": "Harpenden, United Kingdom"
+},
+{
+"email": "info@yourspinstate.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T06:16:42",
+"name": "Spin State Limited",
+"domain": "yourspinstate.com",
+"co_source": "wikidata",
+"city": "Belfast, United Kingdom"
+},
+{
+"email": "careers@techsignature.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-23T06:16:46",
+"name": "Techsign Ltd",
+"domain": "techsignature.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@luxotees.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-23T06:16:46",
+"name": "Luxo Clothing",
+"domain": "luxotees.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@samotech.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-23T06:16:47",
+"name": "Samotech",
+"domain": "samotech.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@jobrack.eu",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-23T06:16:48",
+"name": "JobRack",
+"domain": "jobrack.eu",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "help@hellobill.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T06:16:49",
+"name": "helloBill",
+"domain": "hellobill.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@homeofdirectcommerce.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-23T06:17:01",
+"name": "Direct Commerce Association",
+"domain": "homeofdirectcommerce.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@hurricanecommerce.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T06:17:01",
+"name": "Hurricane Commerce",
+"domain": "hurricanecommerce.com",
+"co_source": "wikidata",
+"city": "St Albans, United Kingdom"
 }
 ]
 }
