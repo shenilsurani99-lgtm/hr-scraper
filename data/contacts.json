@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-23T19:11:34",
+"updated": "2026-12-23T19:26:04",
 "stats": {
-"companies": 55899,
+"companies": 55904,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50930
+"with_email": 50935
 },
 "contacts": [
 {
@@ -586056,6 +586056,66 @@
 "domain": "planetrgb.com",
 "co_source": "wikidata",
 "city": "Cambridge, United Kingdom"
+},
+{
+"email": "careers@pinnacleedits.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-23T19:16:35",
+"name": "Pinnacle Edits",
+"domain": "pinnacleedits.com",
+"co_source": "wikidata",
+"city": "Mumbai, India"
+},
+{
+"email": "marketing@tallysolutions.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T19:16:37",
+"name": "Tally Solutions",
+"domain": "tallysolutions.com",
+"co_source": "wikidata",
+"city": "Bengaluru, India"
+},
+{
+"email": "contact@rrbworld.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T19:16:37",
+"name": "RRB World",
+"domain": "rrbworld.com",
+"co_source": "wikidata",
+"city": "Delhi, India"
+},
+{
+"email": "careers@remedialhealthcare.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-23T19:16:41",
+"name": "Remedial Healthcare India Private Limited",
+"domain": "remedialhealthcare.in",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "marketing@suresafety.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T19:17:04",
+"name": "Sure Safety (India) Limited",
+"domain": "suresafety.com",
+"co_source": "wikidata",
+"city": "Vadodara, India"
+},
+{
+"email": "onlinestore@suresafety.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T19:17:04",
+"name": "Sure Safety (India) Limited",
+"domain": "suresafety.com",
+"co_source": "wikidata",
+"city": "Vadodara, India"
 }
 ]
 }
