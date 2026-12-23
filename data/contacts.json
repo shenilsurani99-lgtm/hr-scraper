@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-23T19:56:07",
+"updated": "2026-12-23T20:10:28",
 "stats": {
 "companies": 55909,
-"waiting_to_search": 4,
+"waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50936
+"with_email": 50940
 },
 "contacts": [
 {
@@ -586126,6 +586126,46 @@
 "domain": "pluggin.org",
 "co_source": "wikidata",
 "city": "United Kingdom"
+},
+{
+"email": "careers@fun-zone.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-23T19:57:52",
+"name": "FunZone Erlebniswelten",
+"domain": "fun-zone.de",
+"co_source": "wikidata",
+"city": "Germany"
+},
+{
+"email": "careers@auto-china.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-23T19:57:56",
+"name": "Auto China",
+"domain": "auto-china.com",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "info@stuhl-braun.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T19:57:56",
+"name": "Braun Stuhlfabrik",
+"domain": "stuhl-braun.de",
+"co_source": "wikidata",
+"city": "Bad Rappenau, Germany"
+},
+{
+"email": "info@matrix-innovations.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T19:57:58",
+"name": "MATRIX GmbH",
+"domain": "matrix-innovations.com",
+"co_source": "wikidata",
+"city": "Ostfildern, Germany"
 }
 ]
 }
