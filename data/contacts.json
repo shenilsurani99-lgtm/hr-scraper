@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-23T12:43:03",
+"updated": "2026-12-23T12:57:32",
 "stats": {
-"companies": 55897,
+"companies": 55898,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50928
+"with_email": 50929
 },
 "contacts": [
 {
@@ -586026,6 +586026,26 @@
 "domain": "air.com",
 "co_source": "himalayas",
 "city": "Brazil"
+},
+{
+"email": "info@htg.co.uk",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-23T12:55:01",
+"name": "Howell Technology Group",
+"domain": "htg.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "complaints@htg.co.uk",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-23T12:55:01",
+"name": "Howell Technology Group",
+"domain": "htg.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
 }
 ]
 }
