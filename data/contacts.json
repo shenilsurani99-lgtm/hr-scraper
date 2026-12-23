@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-23T19:26:04",
+"updated": "2026-12-23T19:40:59",
 "stats": {
-"companies": 55904,
+"companies": 55905,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50935
+"with_email": 50936
 },
 "contacts": [
 {
@@ -586116,6 +586116,16 @@
 "domain": "suresafety.com",
 "co_source": "wikidata",
 "city": "Vadodara, India"
+},
+{
+"email": "careers@pluggin.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-23T19:35:59",
+"name": "Pluggin Ecosystem",
+"domain": "pluggin.org",
+"co_source": "wikidata",
+"city": "United Kingdom"
 }
 ]
 }
