@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-23T07:11:13",
+"updated": "2026-12-23T07:25:47",
 "stats": {
-"companies": 55834,
+"companies": 55835,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50865
+"with_email": 50866
 },
 "contacts": [
 {
@@ -585326,6 +585326,26 @@
 "domain": "wovenwoven.com.au",
 "co_source": "wikidata",
 "city": "Sydney, Australia"
+},
+{
+"email": "contact@tradingagentapp.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T07:16:02",
+"name": "WU Capital Limited",
+"domain": "tradingagentapp.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
+},
+{
+"email": "william@tradingagentapp.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-23T07:16:02",
+"name": "WU Capital Limited",
+"domain": "tradingagentapp.com",
+"co_source": "wikidata",
+"city": "Auckland, New Zealand"
 }
 ]
 }
