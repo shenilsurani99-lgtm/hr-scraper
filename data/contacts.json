@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-23T05:43:57",
+"updated": "2026-12-23T05:58:21",
 "stats": {
-"companies": 55811,
+"companies": 55813,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50842
+"with_email": 50844
 },
 "contacts": [
 {
@@ -585076,6 +585076,26 @@
 "domain": "sandan.ai",
 "co_source": "wikidata",
 "city": "Berlin, Germany"
+},
+{
+"email": "help@posttely.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-23T05:55:35",
+"name": "Posttely Tech Private Limited",
+"domain": "posttely.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "careers@tapwebs.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-23T05:55:51",
+"name": "TAPWEBS",
+"domain": "tapwebs.in",
+"co_source": "wikidata",
+"city": "Jaipur, India"
 }
 ]
 }
