@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-24T17:03:03",
+"updated": "2026-12-24T17:17:33",
 "stats": {
-"companies": 55979,
+"companies": 55980,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51010
+"with_email": 51011
 },
 "contacts": [
 {
@@ -586966,6 +586966,16 @@
 "domain": "movu-robotics.com",
 "co_source": "arbeitnow",
 "city": "Z\u00fcrich"
+},
+{
+"email": "info@intmaa.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-24T17:16:33",
+"name": "INTMaa",
+"domain": "intmaa.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
 }
 ]
 }
