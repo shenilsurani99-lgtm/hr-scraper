@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-24T08:53:26",
+"updated": "2026-12-24T09:08:01",
 "stats": {
-"companies": 55915,
+"companies": 55917,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50946
+"with_email": 50948
 },
 "contacts": [
 {
@@ -586236,6 +586236,26 @@
 "domain": "fusioncx.com",
 "co_source": "wikidata",
 "city": "Kolkata, India"
+},
+{
+"email": "contact@dia-bec.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-24T08:56:58",
+"name": "NIBARTECH LTD",
+"domain": "dia-bec.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@nutritionchemist.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-24T08:57:01",
+"name": "Nutrition Chemist",
+"domain": "nutritionchemist.com",
+"co_source": "wikidata",
+"city": "Stevenage, United Kingdom"
 }
 ]
 }
