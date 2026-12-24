@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-24T03:51:00",
+"updated": "2026-12-24T04:05:26",
 "stats": {
-"companies": 55910,
+"companies": 55911,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50941
+"with_email": 50942
 },
 "contacts": [
 {
@@ -586176,6 +586176,16 @@
 "domain": "black-gonzalez.de",
 "co_source": "wikidata",
 "city": "Alsdorf, Germany"
+},
+{
+"email": "team@crediflow.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-24T03:56:41",
+"name": "Crediflow AI",
+"domain": "crediflow.ai",
+"co_source": "wikidata",
+"city": "Manchester, United Kingdom"
 }
 ]
 }
