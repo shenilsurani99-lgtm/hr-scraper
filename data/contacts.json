@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-24T08:24:36",
+"updated": "2026-12-24T08:39:03",
 "stats": {
-"companies": 55913,
+"companies": 55915,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 50944
+"with_email": 50946
 },
 "contacts": [
 {
@@ -586216,6 +586216,26 @@
 "domain": "pdf24.org",
 "co_source": "wikidata",
 "city": "Berlin, Germany"
+},
+{
+"email": "careers@ivaura.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-24T08:35:59",
+"name": "Ivaura Lifestyle Private Limited",
+"domain": "ivaura.com",
+"co_source": "wikidata",
+"city": "Indore, India"
+},
+{
+"email": "contact@fusioncx.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-24T08:36:48",
+"name": "Fusion CX",
+"domain": "fusioncx.com",
+"co_source": "wikidata",
+"city": "Kolkata, India"
 }
 ]
 }
