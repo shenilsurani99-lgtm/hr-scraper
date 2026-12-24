@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-24T22:34:06",
+"updated": "2026-12-24T22:48:31",
 "stats": {
-"companies": 55980,
+"companies": 55982,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51011
+"with_email": 51013
 },
 "contacts": [
 {
@@ -586976,6 +586976,26 @@
 "domain": "intmaa.co.uk",
 "co_source": "wikidata",
 "city": "London, United Kingdom"
+},
+{
+"email": "careers@eschenbachporzellan.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-24T22:36:50",
+"name": "VEB Triptis Porzellan",
+"domain": "eschenbachporzellan.com",
+"co_source": "wikidata",
+"city": "Triptis, Germany"
+},
+{
+"email": "info@bernotat.eu",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-24T22:38:31",
+"name": "Bernotat&Co",
+"domain": "bernotat.eu",
+"co_source": "wikidata",
+"city": "Geldermalsen, Germany"
 }
 ]
 }
