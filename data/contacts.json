@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-25T11:02:54",
+"updated": "2026-12-25T11:17:20",
 "stats": {
-"companies": 55985,
+"companies": 55988,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51016
+"with_email": 51019
 },
 "contacts": [
 {
@@ -587026,6 +587026,36 @@
 "domain": "mayter.ai",
 "co_source": "yc",
 "city": "San Francisco, CA, USA"
+},
+{
+"email": "info@nirkana.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-25T11:16:30",
+"name": "Nirkana",
+"domain": "nirkana.com",
+"co_source": "wikidata",
+"city": "Chennai, India"
+},
+{
+"email": "careers@earthtwin.eco",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:17:20",
+"name": "eArthTwin",
+"domain": "earthtwin.eco",
+"co_source": "wikidata",
+"city": "New Delhi, India"
+},
+{
+"email": "careers@asirex.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:17:20",
+"name": "Asirex Labs",
+"domain": "asirex.in",
+"co_source": "wikidata",
+"city": "Gurgaon, India"
 }
 ]
 }
