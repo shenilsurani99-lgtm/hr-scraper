@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-25T11:31:43",
+"updated": "2026-12-25T11:46:17",
 "stats": {
-"companies": 55988,
+"companies": 55993,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51019
+"with_email": 51024
 },
 "contacts": [
 {
@@ -587056,6 +587056,76 @@
 "domain": "asirex.in",
 "co_source": "wikidata",
 "city": "Gurgaon, India"
+},
+{
+"email": "careers@especiallyforyouparties.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:36:50",
+"name": "Especially For You Parties",
+"domain": "especiallyforyouparties.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "londonoffice@empiredesign.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:37:30",
+"name": "Empire Design",
+"domain": "empiredesign.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "newyorkoffice@empiredesign.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:37:30",
+"name": "Empire Design",
+"domain": "empiredesign.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "tony.green@aiaistudios.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:37:30",
+"name": "AiAi Studios",
+"domain": "aiaistudios.com",
+"co_source": "wikidata",
+"city": "Leeds, United Kingdom"
+},
+{
+"email": "hello@aiaistudios.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:37:30",
+"name": "AiAi Studios",
+"domain": "aiaistudios.com",
+"co_source": "wikidata",
+"city": "Leeds, United Kingdom"
+},
+{
+"email": "careers@theplanur.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:37:31",
+"name": "Planur",
+"domain": "theplanur.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "careers@britainsfarmtoys.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:37:31",
+"name": "William Britain",
+"domain": "britainsfarmtoys.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
 }
 ]
 }
