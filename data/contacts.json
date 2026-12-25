@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-25T21:51:53",
+"updated": "2026-12-25T22:06:43",
 "stats": {
-"companies": 56067,
+"companies": 56070,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51098
+"with_email": 51101
 },
 "contacts": [
 {
@@ -587976,6 +587976,36 @@
 "domain": "sedex.com",
 "co_source": "wikidata",
 "city": "United Kingdom"
+},
+{
+"email": "info@secova.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T21:57:08",
+"name": "Secova",
+"domain": "secova.de",
+"co_source": "wikidata",
+"city": "Rheine, Germany"
+},
+{
+"email": "careers@holidu.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T21:57:22",
+"name": "Holidu",
+"domain": "holidu.de",
+"co_source": "wikidata",
+"city": "Munich, Germany"
+},
+{
+"email": "careers@meet5.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T21:57:28",
+"name": "Meet5",
+"domain": "meet5.de",
+"co_source": "wikidata",
+"city": "Frankfurt, Germany"
 }
 ]
 }
