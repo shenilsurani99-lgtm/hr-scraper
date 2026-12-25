@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-25T16:49:39",
+"updated": "2026-12-25T17:04:32",
 "stats": {
-"companies": 56065,
+"companies": 56066,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51096
+"with_email": 51097
 },
 "contacts": [
 {
@@ -587936,6 +587936,26 @@
 "domain": "engine.com",
 "co_source": "ats:greenhouse",
 "city": "Remote - US"
+},
+{
+"email": "career@mobotix.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-25T16:56:02",
+"name": "Mobotix",
+"domain": "mobotix.com",
+"co_source": "wikidata",
+"city": "Alsenbr\u00fcck-Langmeil, Germany"
+},
+{
+"email": "campus@mobotix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T16:56:02",
+"name": "Mobotix",
+"domain": "mobotix.com",
+"co_source": "wikidata",
+"city": "Alsenbr\u00fcck-Langmeil, Germany"
 }
 ]
 }
