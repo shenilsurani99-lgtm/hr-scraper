@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-25T12:15:33",
+"updated": "2026-12-25T12:30:06",
 "stats": {
-"companies": 56060,
-"waiting_to_search": 1,
+"companies": 56061,
+"waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51090
+"with_email": 51092
 },
 "contacts": [
 {
@@ -587876,6 +587876,26 @@
 "domain": "azurreo.co",
 "co_source": "arbeitnow",
 "city": "Paris"
+},
+{
+"email": "careers@coachingcentre.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T12:17:23",
+"name": "Coaching Centre",
+"domain": "coachingcentre.com.au",
+"co_source": "wikidata",
+"city": "Brisbane, Australia"
+},
+{
+"email": "careers@supportyourapp.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T12:24:51",
+"name": "SupportYourApp",
+"domain": "supportyourapp.com",
+"co_source": "ats:workable",
+"city": "Curitiba Brazil"
 }
 ]
 }
