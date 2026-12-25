@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-25T08:09:25",
+"updated": "2026-12-25T08:23:53",
 "stats": {
-"companies": 55982,
+"companies": 55983,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51013
+"with_email": 51014
 },
 "contacts": [
 {
@@ -586996,6 +586996,16 @@
 "domain": "bernotat.eu",
 "co_source": "wikidata",
 "city": "Geldermalsen, Germany"
+},
+{
+"email": "careers@integrityglobal.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T08:16:52",
+"name": "Integrity Global Ltd",
+"domain": "integrityglobal.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
 }
 ]
 }
