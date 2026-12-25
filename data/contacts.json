@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-25T10:05:14",
+"updated": "2026-12-25T10:19:46",
 "stats": {
 "companies": 55985,
-"waiting_to_search": 1,
+"waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51015
+"with_email": 51016
 },
 "contacts": [
 {
@@ -587016,6 +587016,16 @@
 "domain": "cifrato.co",
 "co_source": "yc",
 "city": "Bogot\u00e1, Bogota, Colombia; Remote"
+},
+{
+"email": "swayam@mayter.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T10:07:01",
+"name": "Mayter",
+"domain": "mayter.ai",
+"co_source": "yc",
+"city": "San Francisco, CA, USA"
 }
 ]
 }
