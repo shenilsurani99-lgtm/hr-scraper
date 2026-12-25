@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-25T11:46:17",
+"updated": "2026-12-25T12:01:11",
 "stats": {
-"companies": 55993,
+"companies": 56059,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51024
+"with_email": 51090
 },
 "contacts": [
 {
@@ -587126,6 +587126,756 @@
 "domain": "britainsfarmtoys.co.uk",
 "co_source": "wikidata",
 "city": "London, United Kingdom"
+},
+{
+"email": "careers@solvative.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-25T11:50:20",
+"name": "Solvative",
+"domain": "solvative.com",
+"co_source": "remoteok",
+"city": "Asia"
+},
+{
+"email": "contact@solvative.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-25T11:50:20",
+"name": "Solvative",
+"domain": "solvative.com",
+"co_source": "remoteok",
+"city": "Asia"
+},
+{
+"email": "careers@opsmill.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:51:37",
+"name": "OpsMill",
+"domain": "opsmill.com",
+"co_source": "remoteok",
+"city": ""
+},
+{
+"email": "careers@petvetcarecenters.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:51:47",
+"name": "PetVet Care Centers",
+"domain": "petvetcarecenters.com",
+"co_source": "remoteok",
+"city": "Memphis"
+},
+{
+"email": "careers@wns.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:51:49",
+"name": "WNS Global Services",
+"domain": "wns.com",
+"co_source": "remoteok",
+"city": "UK Only"
+},
+{
+"email": "careers@junipersquare.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:51:53",
+"name": "Juniper Square",
+"domain": "junipersquare.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "careers@labottegausa.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:51:56",
+"name": "LaBottega USA",
+"domain": "labottegausa.com",
+"co_source": "remoteok",
+"city": ""
+},
+{
+"email": "hello@elevetalent.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-25T11:52:34",
+"name": "Eleve Talent",
+"domain": "elevetalent.com",
+"co_source": "arbeitnow",
+"city": "Remote"
+},
+{
+"email": "info@brillio.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-25T11:52:40",
+"name": "Brillio",
+"domain": "brillio.com",
+"co_source": "arbeitnow",
+"city": "London, England, United Kingdom"
+},
+{
+"email": "email: info@brillio.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-25T11:52:40",
+"name": "Brillio",
+"domain": "brillio.com",
+"co_source": "arbeitnow",
+"city": "London, England, United Kingdom"
+},
+{
+"email": "careers@weekday.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:52:56",
+"name": "Weekday 1",
+"domain": "weekday.com",
+"co_source": "arbeitnow",
+"city": "Germany"
+},
+{
+"email": "careers@langchain.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:32",
+"name": "LangChain",
+"domain": "langchain.com",
+"co_source": "arbeitnow",
+"city": "Remote"
+},
+{
+"email": "careers@midnite.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:32",
+"name": "Midnite",
+"domain": "midnite.com",
+"co_source": "arbeitnow",
+"city": "United Kingdom"
+},
+{
+"email": "info@nebuly.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:33",
+"name": "Nebuly",
+"domain": "nebuly.com",
+"co_source": "arbeitnow",
+"city": "Remote"
+},
+{
+"email": "careers@realchemistry.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:34",
+"name": "Realchemistry",
+"domain": "realchemistry.com",
+"co_source": "arbeitnow",
+"city": ""
+},
+{
+"email": "careers@sensmore.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:34",
+"name": "Sensmore",
+"domain": "sensmore.com",
+"co_source": "arbeitnow",
+"city": "Berlin Office"
+},
+{
+"email": "careers@resonance.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:38",
+"name": "Resonance",
+"domain": "resonance.co",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "careers@ogury.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:39",
+"name": "Ogury",
+"domain": "ogury.com",
+"co_source": "arbeitnow",
+"city": "Cologne"
+},
+{
+"email": "careers@motorway.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:40",
+"name": "Motorway",
+"domain": "motorway.com",
+"co_source": "arbeitnow",
+"city": "Brighton"
+},
+{
+"email": "careers@neotaste.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:40",
+"name": "Neotaste",
+"domain": "neotaste.com",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "marina.soika@packmatic.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:41",
+"name": "Packmatic",
+"domain": "packmatic.io",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "info@packmatic.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:41",
+"name": "Packmatic",
+"domain": "packmatic.io",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "careers@motork.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:41",
+"name": "Motork",
+"domain": "motork.com",
+"co_source": "arbeitnow",
+"city": "Germany"
+},
+{
+"email": "helpai@quantium.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:44",
+"name": "Quantium",
+"domain": "quantium.com",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "careers@kinly.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:46",
+"name": "Kinly",
+"domain": "kinly.com",
+"co_source": "arbeitnow",
+"city": "London, England, United Kingdom"
+},
+{
+"email": "taiwan@optotune.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:59",
+"name": "Optotune",
+"domain": "optotune.com",
+"co_source": "arbeitnow",
+"city": "Dietikon, Zurich"
+},
+{
+"email": "info@optotune.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:53:59",
+"name": "Optotune",
+"domain": "optotune.com",
+"co_source": "arbeitnow",
+"city": "Dietikon, Zurich"
+},
+{
+"email": "careers@olix.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:54:30",
+"name": "Olix",
+"domain": "olix.com",
+"co_source": "arbeitnow",
+"city": "London, UK"
+},
+{
+"email": "careers@modal.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:54:32",
+"name": "Modal",
+"domain": "modal.com",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "careers@epicgames.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:54:38",
+"name": "Epicgames",
+"domain": "epicgames.io",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "info@riverflex.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-25T11:54:38",
+"name": "Riverflex",
+"domain": "riverflex.com",
+"co_source": "arbeitnow",
+"city": "Amsterdam, Noord-Holland, Netherlands"
+},
+{
+"email": "people@seccl.tech",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-25T11:54:48",
+"name": "Seccl",
+"domain": "seccl.tech",
+"co_source": "arbeitnow",
+"city": "Edinburgh"
+},
+{
+"email": "marketing@seccl.tech",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:54:48",
+"name": "Seccl",
+"domain": "seccl.tech",
+"co_source": "arbeitnow",
+"city": "Edinburgh"
+},
+{
+"email": "careers@odaseva.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:55:10",
+"name": "Odaseva",
+"domain": "odaseva.com",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "careers@zeneducate.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:55:14",
+"name": "Zen Educate",
+"domain": "zeneducate.com",
+"co_source": "arbeitnow",
+"city": "Truro"
+},
+{
+"email": "careers@karsteninternational.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:55:16",
+"name": "Karsten International",
+"domain": "karsteninternational.com",
+"co_source": "arbeitnow",
+"city": "Amsterdam, Noord-Holland, Netherlands"
+},
+{
+"email": "careers@nubank.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:55:17",
+"name": "Nubank",
+"domain": "nubank.com",
+"co_source": "arbeitnow",
+"city": "Zurich"
+},
+{
+"email": "careers@orasio.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:55:18",
+"name": "Orasio",
+"domain": "orasio.com",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "careers@blablacar.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:55:18",
+"name": "Blablacar",
+"domain": "blablacar.com",
+"co_source": "arbeitnow",
+"city": "Paris, France"
+},
+{
+"email": "careers@coalesce.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:55:18",
+"name": "Coalesce",
+"domain": "coalesce.com",
+"co_source": "arbeitnow",
+"city": "Paris, France"
+},
+{
+"email": "careers@channable.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:55:21",
+"name": "Channable",
+"domain": "channable.ai",
+"co_source": "arbeitnow",
+"city": "Utrecht, Utrecht, Netherlands"
+},
+{
+"email": "careers@rogo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:55:21",
+"name": "Rogo",
+"domain": "rogo.com",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "roland.kuijsten@allyourbi.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:55:25",
+"name": "All Your BI",
+"domain": "allyourbi.com",
+"co_source": "arbeitnow",
+"city": "Rotterdam, Zuid-Holland, Netherlands"
+},
+{
+"email": "pim.vanderkwaak@allyourbi.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:55:25",
+"name": "All Your BI",
+"domain": "allyourbi.com",
+"co_source": "arbeitnow",
+"city": "Rotterdam, Zuid-Holland, Netherlands"
+},
+{
+"email": "careers@unlimit.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:55:25",
+"name": "Unlimit",
+"domain": "unlimit.com",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "juan.gonzalez@priva.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:55:32",
+"name": "Priva",
+"domain": "priva.com",
+"co_source": "arbeitnow",
+"city": "De Lier, Zuid-Holland, Netherlands"
+},
+{
+"email": "bill.whittaker@priva.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:55:32",
+"name": "Priva",
+"domain": "priva.com",
+"co_source": "arbeitnow",
+"city": "De Lier, Zuid-Holland, Netherlands"
+},
+{
+"email": "contact@qualinx.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:56:12",
+"name": "Qualinx",
+"domain": "qualinx.com",
+"co_source": "arbeitnow",
+"city": "Delft, Zuid-Holland, Netherlands"
+},
+{
+"email": "careers@radiant.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:56:14",
+"name": "Radiant",
+"domain": "radiant.io",
+"co_source": "arbeitnow",
+"city": "Gloucester"
+},
+{
+"email": "info@futurewhiz.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:56:20",
+"name": "Futurewhiz",
+"domain": "futurewhiz.com",
+"co_source": "arbeitnow",
+"city": "Amsterdam, Noord-Holland, Netherlands"
+},
+{
+"email": "martijn@aptura.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:56:33",
+"name": "Aptura",
+"domain": "aptura.io",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "careers@voleon.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:56:51",
+"name": "Voleon",
+"domain": "voleon.com",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "careers@fanvue.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:56:57",
+"name": "Fanvue.com",
+"domain": "fanvue.com",
+"co_source": "arbeitnow",
+"city": "Hybrid (London)"
+},
+{
+"email": "sascha@corti.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:56:59",
+"name": "Corti",
+"domain": "corti.com",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "procurement@paddle.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:57:02",
+"name": "Paddle",
+"domain": "paddle.com",
+"co_source": "arbeitnow",
+"city": "UK"
+},
+{
+"email": "sellers@paddle.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:57:02",
+"name": "Paddle",
+"domain": "paddle.com",
+"co_source": "arbeitnow",
+"city": "UK"
+},
+{
+"email": "careers@cxg.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-25T11:57:15",
+"name": "CXG",
+"domain": "cxg.com",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "info@rascasse.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-25T11:57:45",
+"name": "Rascasse",
+"domain": "rascasse.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
+},
+{
+"email": "allgemein@speziell.net",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-25T11:57:50",
+"name": "Speziell productgestaltung",
+"domain": "speziell.net",
+"co_source": "wikidata",
+"city": "Offenbach am Main, Germany"
+},
+{
+"email": "careers@palmettogba.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:32",
+"name": "Palmetto GBA",
+"domain": "palmettogba.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@scarlet.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:35",
+"name": "Scarlet",
+"domain": "scarlet.ai",
+"co_source": "arbeitnow",
+"city": "UK - London Office"
+},
+{
+"email": "careers@modernexecutivesolutions.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:36",
+"name": "Modern Executive Solutions",
+"domain": "modernexecutivesolutions.com",
+"co_source": "himalayas",
+"city": "United Kingdom"
+},
+{
+"email": "careers@conduct.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:39",
+"name": "Conduct",
+"domain": "conduct.com",
+"co_source": "arbeitnow",
+"city": "London, UK"
+},
+{
+"email": "careers@harris.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:41",
+"name": "Harris",
+"domain": "harris.com",
+"co_source": "himalayas",
+"city": "Australia"
+},
+{
+"email": "marketing@batch.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:41",
+"name": "Batch Robotics GmbH",
+"domain": "batch.com",
+"co_source": "arbeitnow",
+"city": "Munich"
+},
+{
+"email": "careers@trustly.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:42",
+"name": "Trustly",
+"domain": "trustly.com",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "careers@wallee.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:43",
+"name": "Wallee Group AG",
+"domain": "wallee.com",
+"co_source": "arbeitnow",
+"city": "Winterthur"
+},
+{
+"email": "careers@mercor.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:44",
+"name": "Mercor",
+"domain": "mercor.com",
+"co_source": "himalayas",
+"city": "Albania Algeria Angola Antigua and Barbuda Argentina Australia Austria Bahrain Bangladesh Belgium Benin Bolivia Bosnia and Herzegovina Botswana Brazil Brunei Darussalam Bulgaria Canada Chile Colombia Costa Rica Croatia Cyprus Czechia C\u00f4te d'Ivoire Denmark Dominican Republic Ecuador Egypt El Salvador Estonia Finland France Gabon Gambia Germany Ghana Greece Guatemala Guyana Hungary Iceland India Indonesia Ireland Israel Italy Jamaica Japan Jordan Kuwait Lao People's Democratic Republic Latvia Lithuania Luxembourg Madagascar Malaysia Malta Mauritius Mexico Monaco Mongolia Morocco Mozambique Namibia Nepal Netherlands New Zealand Nigeria North Macedonia Norway Oman Panama Paraguay Peru Philippines Poland Portugal Qatar Romania Rwanda Saint Lucia San Marino Saudi Arabia Senegal Serbia Singapore Slovakia Slovenia South Africa South Korea Spain Sri Lanka Sweden Switzerland Taiwan Tanzania Thailand Trinidad and Tobago Tunisia Turkey United Arab Emirates United Kingdom United States Uruguay Uzbekistan Vietnam"
+},
+{
+"email": "careers@btadesignservices.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:44",
+"name": "BTA Design Services",
+"domain": "btadesignservices.com",
+"co_source": "himalayas",
+"city": "Canada"
+},
+{
+"email": "careers@forwardnetworks.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:45",
+"name": "Forwardnetworks",
+"domain": "forwardnetworks.com",
+"co_source": "arbeitnow",
+"city": ""
+},
+{
+"email": "careers@shi.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:47",
+"name": "SHI International Corp.",
+"domain": "shi.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@pragmatike.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:48",
+"name": "Pragmatike",
+"domain": "pragmatike.com",
+"co_source": "arbeitnow",
+"city": "Toulouse"
+},
+{
+"email": "thomas@mindrift.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:53",
+"name": "Mindrift",
+"domain": "mindrift.io",
+"co_source": "himalayas",
+"city": "Pakistan"
+},
+{
+"email": "contact@mindrift.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T11:58:53",
+"name": "Mindrift",
+"domain": "mindrift.io",
+"co_source": "himalayas",
+"city": "Pakistan"
+},
+{
+"email": "careers@azurreo.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T11:59:11",
+"name": "AZURREO",
+"domain": "azurreo.co",
+"co_source": "arbeitnow",
+"city": "Paris"
 }
 ]
 }
