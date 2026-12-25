@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-25T21:23:01",
+"updated": "2026-12-25T21:37:31",
 "stats": {
-"companies": 56066,
+"companies": 56067,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51097
+"with_email": 51098
 },
 "contacts": [
 {
@@ -587956,6 +587956,26 @@
 "domain": "mobotix.com",
 "co_source": "wikidata",
 "city": "Alsenbr\u00fcck-Langmeil, Germany"
+},
+{
+"email": "olivia.thomson@sedex.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T21:37:30",
+"name": "Sedex",
+"domain": "sedex.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "finance@sedex.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-25T21:37:30",
+"name": "Sedex",
+"domain": "sedex.com",
+"co_source": "wikidata",
+"city": "United Kingdom"
 }
 ]
 }
