@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-25T12:59:44",
+"updated": "2026-12-25T13:14:16",
 "stats": {
 "companies": 56065,
-"waiting_to_search": 3,
+"waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51093
+"with_email": 51096
 },
 "contacts": [
 {
@@ -587906,6 +587906,36 @@
 "domain": "kin.com",
 "co_source": "ats:ashby",
 "city": "Remote"
+},
+{
+"email": "careers@upbound.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T13:01:29",
+"name": "Upbound",
+"domain": "upbound.io",
+"co_source": "ats:greenhouse",
+"city": "North America - Remote"
+},
+{
+"email": "careers@anteriad.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T13:01:31",
+"name": "Anteriad ",
+"domain": "anteriad.com",
+"co_source": "ats:greenhouse",
+"city": "Remote-US"
+},
+{
+"email": "careers@engine.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-25T13:01:31",
+"name": "Engine",
+"domain": "engine.com",
+"co_source": "ats:greenhouse",
+"city": "Remote - US"
 }
 ]
 }
