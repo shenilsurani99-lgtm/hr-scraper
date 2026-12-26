@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-26T01:13:44",
+"updated": "2026-12-26T01:28:09",
 "stats": {
-"companies": 56075,
+"companies": 56076,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51106
+"with_email": 51107
 },
 "contacts": [
 {
@@ -588066,6 +588066,16 @@
 "domain": "coolmonkeystudios.com",
 "co_source": "wikidata",
 "city": "London, United Kingdom"
+},
+{
+"email": "careers@md-spot.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-26T01:17:54",
+"name": "mdspot",
+"domain": "md-spot.com",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
 }
 ]
 }
