@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-26T10:49:27",
+"updated": "2026-12-26T11:04:01",
 "stats": {
-"companies": 56077,
+"companies": 56078,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51108
+"with_email": 51109
 },
 "contacts": [
 {
@@ -588086,6 +588086,16 @@
 "domain": "novellioninnovations.com",
 "co_source": "wikidata",
 "city": "Howrah, India"
+},
+{
+"email": "careers@naimaudio.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-26T10:57:30",
+"name": "Naim Audio",
+"domain": "naimaudio.com",
+"co_source": "wikidata",
+"city": "Salisbury, United Kingdom"
 }
 ]
 }
