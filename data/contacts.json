@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-26T00:30:22",
+"updated": "2026-12-26T00:44:51",
 "stats": {
-"companies": 56070,
+"companies": 56071,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51101
+"with_email": 51102
 },
 "contacts": [
 {
@@ -588006,6 +588006,16 @@
 "domain": "meet5.de",
 "co_source": "wikidata",
 "city": "Frankfurt, Germany"
+},
+{
+"email": "careers@nexsphere.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-26T00:38:21",
+"name": "NexSphere",
+"domain": "nexsphere.in",
+"co_source": "wikidata",
+"city": "Bageshwar, India"
 }
 ]
 }
