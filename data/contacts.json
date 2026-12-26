@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-26T13:57:43",
+"updated": "2026-12-26T14:12:06",
 "stats": {
 "companies": 56086,
-"waiting_to_search": 1,
+"waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51116
+"with_email": 51117
 },
 "contacts": [
 {
@@ -588176,6 +588176,16 @@
 "domain": "freightos.com",
 "co_source": "himalayas",
 "city": "Hong Kong"
+},
+{
+"email": "careers@riyongrc.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-26T13:58:51",
+"name": "Riyon Industries",
+"domain": "riyongrc.com",
+"co_source": "wikidata",
+"city": "Palanpur, India"
 }
 ]
 }
