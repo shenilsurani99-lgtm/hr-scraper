@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-26T11:47:08",
+"updated": "2026-12-26T12:01:42",
 "stats": {
-"companies": 56078,
+"companies": 56085,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51109
+"with_email": 51116
 },
 "contacts": [
 {
@@ -588096,6 +588096,86 @@
 "domain": "naimaudio.com",
 "co_source": "wikidata",
 "city": "Salisbury, United Kingdom"
+},
+{
+"email": "careers@aocentral.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-26T11:54:21",
+"name": "AO Central",
+"domain": "aocentral.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "recruiter@neolytix.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-26T11:54:24",
+"name": "Neolytix",
+"domain": "neolytix.com",
+"co_source": "himalayas",
+"city": "Bolivia"
+},
+{
+"email": "procurement@neolytix.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-26T11:54:24",
+"name": "Neolytix",
+"domain": "neolytix.com",
+"co_source": "himalayas",
+"city": "Bolivia"
+},
+{
+"email": "careers@study.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-26T11:55:23",
+"name": "Study.com",
+"domain": "study.com",
+"co_source": "himalayas",
+"city": "Philippines"
+},
+{
+"email": "careers@cfotech.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-26T11:55:58",
+"name": "CFOTech",
+"domain": "cfotech.co",
+"co_source": "himalayas",
+"city": "Argentina"
+},
+{
+"email": "hello@zenarahealth.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-26T11:56:00",
+"name": "Zenara Health",
+"domain": "zenarahealth.com",
+"co_source": "himalayas",
+"city": "Colombia Costa Rica Mexico Philippines"
+},
+{
+"email": "careers@capitaltechnologygroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-26T11:56:01",
+"name": "Capital Technology Group",
+"domain": "capitaltechnologygroup.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@freightos.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-26T11:56:12",
+"name": "Freightos",
+"domain": "freightos.com",
+"co_source": "himalayas",
+"city": "Hong Kong"
 }
 ]
 }
