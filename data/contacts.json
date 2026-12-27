@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-27T16:49:36",
+"updated": "2026-12-27T17:04:06",
 "stats": {
-"companies": 56148,
+"companies": 56150,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51179
+"with_email": 51181
 },
 "contacts": [
 {
@@ -588926,6 +588926,26 @@
 "domain": "chariot.in",
 "co_source": "wikidata",
 "city": "India"
+},
+{
+"email": "careers@mleetalk.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-27T16:58:04",
+"name": "Murphylee Ltd",
+"domain": "mleetalk.com",
+"co_source": "wikidata",
+"city": "Clacton-on-Sea, United Kingdom"
+},
+{
+"email": "contact@heimdell-tech.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-27T16:58:06",
+"name": "Heimdell Tech Ai",
+"domain": "heimdell-tech.co.uk",
+"co_source": "wikidata",
+"city": "Preston, United Kingdom"
 }
 ]
 }
