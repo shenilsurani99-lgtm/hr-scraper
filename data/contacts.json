@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-27T03:38:17",
+"updated": "2026-12-27T03:52:39",
 "stats": {
 "companies": 56088,
-"waiting_to_search": 2,
+"waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51117
+"with_email": 51119
 },
 "contacts": [
 {
@@ -588186,6 +588186,36 @@
 "domain": "riyongrc.com",
 "co_source": "wikidata",
 "city": "Palanpur, India"
+},
+{
+"email": "terry@turbomgmt.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-27T03:40:10",
+"name": "TURBO MGMT",
+"domain": "turbomgmt.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "hello@jellycat.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-27T03:40:23",
+"name": "Jellycat",
+"domain": "jellycat.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "pr@jellycat.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-27T03:40:23",
+"name": "Jellycat",
+"domain": "jellycat.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
 }
 ]
 }
