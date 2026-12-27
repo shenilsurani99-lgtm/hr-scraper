@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-27T04:07:01",
+"updated": "2026-12-27T04:21:38",
 "stats": {
-"companies": 56088,
+"companies": 56090,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51119
+"with_email": 51121
 },
 "contacts": [
 {
@@ -588216,6 +588216,36 @@
 "domain": "jellycat.com",
 "co_source": "wikidata",
 "city": "London, United Kingdom"
+},
+{
+"email": "careers@presciaiq.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-27T04:17:47",
+"name": "PresciaIQ",
+"domain": "presciaiq.ai",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
+},
+{
+"email": "info@lincdigital.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-27T04:18:08",
+"name": "Linc Digital",
+"domain": "lincdigital.com.au",
+"co_source": "wikidata",
+"city": "Perth, Australia"
+},
+{
+"email": "ben@lincdigital.com.au",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-27T04:18:08",
+"name": "Linc Digital",
+"domain": "lincdigital.com.au",
+"co_source": "wikidata",
+"city": "Perth, Australia"
 }
 ]
 }
