@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-28T06:16:03",
+"updated": "2026-12-28T06:30:27",
 "stats": {
-"companies": 56170,
+"companies": 56172,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51196
+"with_email": 51198
 },
 "contacts": [
 {
@@ -589136,6 +589136,36 @@
 "domain": "arthone.in",
 "co_source": "wikidata",
 "city": "Jaipur, India"
+},
+{
+"email": "careers@forbiddenplanet.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-28T06:17:48",
+"name": "Forbidden Planet",
+"domain": "forbiddenplanet.co.uk",
+"co_source": "wikidata",
+"city": "United Kingdom"
+},
+{
+"email": "info@angels.co.uk",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-28T06:18:12",
+"name": "Angels Costumes",
+"domain": "angels.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "tours@angels.co.uk",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-28T06:18:12",
+"name": "Angels Costumes",
+"domain": "angels.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
 }
 ]
 }
