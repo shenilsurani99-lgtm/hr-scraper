@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-28T16:35:24",
+"updated": "2026-12-28T16:49:57",
 "stats": {
-"companies": 56182,
+"companies": 56183,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51208
+"with_email": 51209
 },
 "contacts": [
 {
@@ -589276,6 +589276,26 @@
 "domain": "resin-pro.co.uk",
 "co_source": "wikidata",
 "city": "Doncaster, United Kingdom"
+},
+{
+"email": "info@kabelwerk.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-28T16:37:27",
+"name": "Kabelwerk GmbH",
+"domain": "kabelwerk.com",
+"co_source": "wikidata",
+"city": "Bad Salzuflen, Germany"
+},
+{
+"email": "beschwerde@kabelwerk.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-28T16:37:27",
+"name": "Kabelwerk GmbH",
+"domain": "kabelwerk.com",
+"co_source": "wikidata",
+"city": "Bad Salzuflen, Germany"
 }
 ]
 }
