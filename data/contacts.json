@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-28T03:08:28",
+"updated": "2026-12-28T03:22:59",
 "stats": {
-"companies": 56152,
+"companies": 56153,
 "waiting_to_search": 0,
 "no_email": 4745,
-"with_email": 51183
+"with_email": 51184
 },
 "contacts": [
 {
@@ -588986,6 +588986,16 @@
 "domain": "adstark.de",
 "co_source": "wikidata",
 "city": "Freiburg im Breisgau, Germany"
+},
+{
+"email": "careers@glaetzer-cnc.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-28T03:17:59",
+"name": "Rautenbach",
+"domain": "glaetzer-cnc.de",
+"co_source": "wikidata",
+"city": "Solingen, Germany"
 }
 ]
 }
