@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-28T19:28:17",
+"updated": "2026-12-28T19:42:48",
 "stats": {
-"companies": 56184,
+"companies": 56185,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51210
+"with_email": 51211
 },
 "contacts": [
 {
@@ -589306,6 +589306,16 @@
 "domain": "devnagri.com",
 "co_source": "wikidata",
 "city": "Noida, India"
+},
+{
+"email": "hello@earningsalmanac.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-28T19:37:48",
+"name": "PL Photography Limited",
+"domain": "earningsalmanac.com",
+"co_source": "wikidata",
+"city": "Bridgend, United Kingdom"
 }
 ]
 }
