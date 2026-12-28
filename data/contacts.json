@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-28T05:18:07",
+"updated": "2026-12-28T05:32:51",
 "stats": {
 "companies": 56169,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51196
+"with_email": 51195
 },
 "contacts": [
 {
@@ -589084,16 +589084,6 @@
 "created_at": "2026-12-28T05:05:41",
 "name": "AngelList",
 "domain": "angellist.com",
-"co_source": "hww",
-"city": null
-},
-{
-"email": "careers@smartrecruiters.com",
-"confidence": 55,
-"source": "crawl",
-"created_at": "2026-12-28T05:05:42",
-"name": "ASOS",
-"domain": "smartrecruiters.com",
 "co_source": "hww",
 "city": null
 },
