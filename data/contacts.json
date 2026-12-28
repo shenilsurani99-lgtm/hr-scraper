@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-28T19:13:50",
+"updated": "2026-12-28T19:28:17",
 "stats": {
-"companies": 56183,
+"companies": 56184,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51209
+"with_email": 51210
 },
 "contacts": [
 {
@@ -589296,6 +589296,16 @@
 "domain": "kabelwerk.com",
 "co_source": "wikidata",
 "city": "Bad Salzuflen, Germany"
+},
+{
+"email": "demo@devnagri.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-28T19:19:31",
+"name": "Devnagri AI",
+"domain": "devnagri.com",
+"co_source": "wikidata",
+"city": "Noida, India"
 }
 ]
 }
