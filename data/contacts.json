@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-28T05:47:14",
+"updated": "2026-12-28T06:01:41",
 "stats": {
-"companies": 56169,
+"companies": 56170,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51195
+"with_email": 51196
 },
 "contacts": [
 {
@@ -589126,6 +589126,16 @@
 "domain": "frontside.com",
 "co_source": "hww",
 "city": null
+},
+{
+"email": "careers@arthone.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-28T05:57:40",
+"name": "ArthOne Fintech",
+"domain": "arthone.in",
+"co_source": "wikidata",
+"city": "Jaipur, India"
 }
 ]
 }
