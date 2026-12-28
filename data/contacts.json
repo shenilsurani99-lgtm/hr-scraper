@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-28T15:52:16",
+"updated": "2026-12-28T16:06:38",
 "stats": {
-"companies": 56178,
+"companies": 56179,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51204
+"with_email": 51205
 },
 "contacts": [
 {
@@ -589236,6 +589236,16 @@
 "domain": "exl.com",
 "co_source": "himalayas",
 "city": "India"
+},
+{
+"email": "contact@techpebi.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-28T15:58:37",
+"name": "TechPEBI",
+"domain": "techpebi.com",
+"co_source": "wikidata",
+"city": "New Delhi, India"
 }
 ]
 }
