@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-28T07:28:01",
+"updated": "2026-12-28T07:42:26",
 "stats": {
-"companies": 56172,
+"companies": 56173,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51198
+"with_email": 51199
 },
 "contacts": [
 {
@@ -589166,6 +589166,16 @@
 "domain": "angels.co.uk",
 "co_source": "wikidata",
 "city": "London, United Kingdom"
+},
+{
+"email": "hello@pakkomitra.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-28T07:38:11",
+"name": "Pakko Mitra",
+"domain": "pakkomitra.com",
+"co_source": "wikidata",
+"city": "India"
 }
 ]
 }
