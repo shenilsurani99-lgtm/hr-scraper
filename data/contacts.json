@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-29T09:38:28",
+"updated": "2026-12-29T09:52:57",
 "stats": {
 "companies": 56186,
-"waiting_to_search": 1,
+"waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51211
+"with_email": 51212
 },
 "contacts": [
 {
@@ -589316,6 +589316,16 @@
 "domain": "earningsalmanac.com",
 "co_source": "wikidata",
 "city": "Bridgend, United Kingdom"
+},
+{
+"email": "verify@idmetagroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-29T09:40:11",
+"name": "IDmeta",
+"domain": "idmetagroup.com",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
 }
 ]
 }
