@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-30T11:48:51",
+"updated": "2026-12-30T12:03:25",
 "stats": {
-"companies": 56248,
+"companies": 56302,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51274
+"with_email": 51328
 },
 "contacts": [
 {
@@ -590006,6 +590006,636 @@
 "domain": "autonomous.investments",
 "co_source": "wikidata",
 "city": "Bristol, United Kingdom"
+},
+{
+"email": "careers.in@entrata.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-30T11:50:08",
+"name": "Entrata",
+"domain": "entrata.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "connect.in@entrata.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-30T11:50:08",
+"name": "Entrata",
+"domain": "entrata.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "hr@uvation.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-30T11:50:11",
+"name": "Uvation",
+"domain": "uvation.com",
+"co_source": "remoteok",
+"city": "Asia"
+},
+{
+"email": "inquiries@uvation.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:50:11",
+"name": "Uvation",
+"domain": "uvation.com",
+"co_source": "remoteok",
+"city": "Asia"
+},
+{
+"email": "careers@keepersecurity.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:51:37",
+"name": "Keeper Security",
+"domain": "keepersecurity.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "careers@pditechnologies.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:51:39",
+"name": "PDI Technologies",
+"domain": "pditechnologies.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "careers@supremenewyork.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:54:15",
+"name": "Supreme Sports Hospitality GmbH",
+"domain": "supremenewyork.com",
+"co_source": "arbeitnow",
+"city": "Bremen, Bremen, Deutschland"
+},
+{
+"email": "careers@twk.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:54:16",
+"name": "TWK",
+"domain": "twk.co",
+"co_source": "arbeitnow",
+"city": "Wedel"
+},
+{
+"email": "careers@globalizationpartners.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-30T11:54:45",
+"name": "Globalizationpartners",
+"domain": "globalizationpartners.com",
+"co_source": "arbeitnow",
+"city": ""
+},
+{
+"email": "info@globalizationpartners.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-30T11:54:45",
+"name": "Globalizationpartners",
+"domain": "globalizationpartners.com",
+"co_source": "arbeitnow",
+"city": ""
+},
+{
+"email": "careers@nlighten.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:55:52",
+"name": "Nlighten",
+"domain": "nlighten.ai",
+"co_source": "arbeitnow",
+"city": ""
+},
+{
+"email": "careers@adclear.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:55:53",
+"name": "Adclear",
+"domain": "adclear.com",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "careers@kahoot.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:55:54",
+"name": "Kahoot",
+"domain": "kahoot.com",
+"co_source": "arbeitnow",
+"city": "Paris, France"
+},
+{
+"email": "careers@akur8.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:55:55",
+"name": "Akur8",
+"domain": "akur8.com",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "careers@braintrust.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:55:55",
+"name": "Braintrust",
+"domain": "braintrust.com",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "contact@vocca.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:55:56",
+"name": "Vocca",
+"domain": "vocca.com",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "careers@p1security.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:55:56",
+"name": "P1 Security",
+"domain": "p1security.com",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "info@kubermatic.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:55:57",
+"name": "Kubermatic",
+"domain": "kubermatic.com",
+"co_source": "arbeitnow",
+"city": "Germany"
+},
+{
+"email": "info@coeo.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:55:57",
+"name": "Coeo",
+"domain": "coeo.com",
+"co_source": "arbeitnow",
+"city": "Reading"
+},
+{
+"email": "careers@zilch.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:55:59",
+"name": "Zilch",
+"domain": "zilch.com",
+"co_source": "arbeitnow",
+"city": "Zilch UK"
+},
+{
+"email": "careers@coni.im",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:56:00",
+"name": "coni+partner AG",
+"domain": "coni.im",
+"co_source": "arbeitnow",
+"city": "Z\u00fcrich"
+},
+{
+"email": "hin@alma.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:56:01",
+"name": "Alma",
+"domain": "alma.com",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "info@alma.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:56:01",
+"name": "Alma",
+"domain": "alma.com",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "careers@testerwork.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:56:03",
+"name": "Tester Work",
+"domain": "testerwork.com",
+"co_source": "arbeitnow",
+"city": "Remote job"
+},
+{
+"email": "hello@lattention.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:56:05",
+"name": "l'attention",
+"domain": "lattention.com",
+"co_source": "arbeitnow",
+"city": "Hamburg"
+},
+{
+"email": "careers@sitsgroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:56:21",
+"name": "Sitsgroup",
+"domain": "sitsgroup.com",
+"co_source": "arbeitnow",
+"city": "Jona, St. Gallen"
+},
+{
+"email": "careers@icam.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:56:24",
+"name": "Icam",
+"domain": "icam.com",
+"co_source": "arbeitnow",
+"city": "Schiltigheim"
+},
+{
+"email": "careers@lithic.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:57:30",
+"name": "Lithic",
+"domain": "lithic.com",
+"co_source": "arbeitnow",
+"city": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)"
+},
+{
+"email": "ilyas@coprod.app",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:57:32",
+"name": "Coprod",
+"domain": "coprod.app",
+"co_source": "arbeitnow",
+"city": "Lausanne"
+},
+{
+"email": "licenses@coprod.app",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:57:32",
+"name": "Coprod",
+"domain": "coprod.app",
+"co_source": "arbeitnow",
+"city": "Lausanne"
+},
+{
+"email": "group@heras.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:57:35",
+"name": "Heras B.V.",
+"domain": "heras.com",
+"co_source": "arbeitnow",
+"city": "Oirschot, Noord-Brabant, Nederland"
+},
+{
+"email": "careers@driftrock.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:57:37",
+"name": "Driftrock",
+"domain": "driftrock.com",
+"co_source": "arbeitnow",
+"city": "Netherlands"
+},
+{
+"email": "careers@translink.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:57:38",
+"name": "Translink",
+"domain": "translink.io",
+"co_source": "arbeitnow",
+"city": "Amersfoort, Utrecht, Nederland"
+},
+{
+"email": "info@igh.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:57:38",
+"name": "IG&H",
+"domain": "igh.com",
+"co_source": "arbeitnow",
+"city": "Utrecht, Utrecht, Nederland"
+},
+{
+"email": "investorrelations@prosus.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:57:39",
+"name": "Prosus",
+"domain": "prosus.com",
+"co_source": "arbeitnow",
+"city": "Amsterdam"
+},
+{
+"email": "communications@prosus.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:57:39",
+"name": "Prosus",
+"domain": "prosus.com",
+"co_source": "arbeitnow",
+"city": "Amsterdam"
+},
+{
+"email": "jobs@carbonrobotics.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-30T11:57:43",
+"name": "Carbon Robotics",
+"domain": "carbonrobotics.com",
+"co_source": "arbeitnow",
+"city": "Bad Neustadt an der Saale, Germany"
+},
+{
+"email": "info@carbonrobotics.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-30T11:57:43",
+"name": "Carbon Robotics",
+"domain": "carbonrobotics.com",
+"co_source": "arbeitnow",
+"city": "Bad Neustadt an der Saale, Germany"
+},
+{
+"email": "accuserve.recruiting@accuserve.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-30T11:57:58",
+"name": "Accuserve Solutions",
+"domain": "accuserve.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@hyprservice.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-30T11:58:05",
+"name": "HYPR Service",
+"domain": "hyprservice.com",
+"co_source": "himalayas",
+"city": "Anguilla Antigua and Barbuda Argentina Aruba Bahamas Barbados Belize Bermuda Bolivia Bonaire, Sint Eustatius and Saba Brazil Cayman Islands Chile Colombia Costa Rica Cuba Dominica Dominican Republic Ecuador El Salvador Falkland Islands (Malvinas) Grenada Guatemala Guyana Haiti Honduras Jamaica Mexico Montserrat Nicaragua Panama Paraguay Peru Puerto Rico Saint Kitts and Nevis Saint Lucia Saint Vincent and the Grenadines South Georgia and the South Sandwich Islands Suriname Trinidad and Tobago Turks and Caicos Islands Uruguay Venezuela Virgin Islands, British Virgin Islands, U.S."
+},
+{
+"email": "hello@netbird.io",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-30T11:58:17",
+"name": "NetBird",
+"domain": "netbird.io",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "community@netbird.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:58:17",
+"name": "NetBird",
+"domain": "netbird.io",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "customercare@languageline.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-30T11:58:22",
+"name": "LanguageLine Solutions",
+"domain": "languageline.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@idealo.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:58:43",
+"name": "idealo internet GmbH",
+"domain": "idealo.de",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "careers@madeinweb.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:15",
+"name": "MadeinWeb",
+"domain": "madeinweb.co",
+"co_source": "himalayas",
+"city": "Brazil"
+},
+{
+"email": "careers@laneone.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:16",
+"name": "Lane One",
+"domain": "laneone.ai",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "careers@clipbook.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:18",
+"name": "Clipbook",
+"domain": "clipbook.com",
+"co_source": "arbeitnow",
+"city": "Netherlands"
+},
+{
+"email": "contact@trustoo.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:19",
+"name": "Trustoo",
+"domain": "trustoo.com",
+"co_source": "arbeitnow",
+"city": "Amsterdam"
+},
+{
+"email": "careers@perfectjobs.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:19",
+"name": "Perfect Jobs",
+"domain": "perfectjobs.ai",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "careers@resourcefultalentgroup.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:19",
+"name": "Resourceful Talent Group",
+"domain": "resourcefultalentgroup.com",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "kontakt@futurejobinstitute.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:23",
+"name": "Future Job Institute",
+"domain": "futurejobinstitute.com",
+"co_source": "arbeitnow",
+"city": "Leipzig"
+},
+{
+"email": "careers@atrya.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:23",
+"name": "Atrya",
+"domain": "atrya.com",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "careers@oktoberagency.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:26",
+"name": "Oktoberagency",
+"domain": "oktoberagency.com",
+"co_source": "arbeitnow",
+"city": "Amsterdam"
+},
+{
+"email": "help@shopwise.now",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:26",
+"name": "Shopwise GmbH",
+"domain": "shopwise.now",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "plus@shopwise.now",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:26",
+"name": "Shopwise GmbH",
+"domain": "shopwise.now",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "careers@ehotelag.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:29",
+"name": "ehotel AG",
+"domain": "ehotelag.com",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "info@optics11.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:29",
+"name": "Optics11",
+"domain": "optics11.com",
+"co_source": "arbeitnow",
+"city": "Amsterdam, Noord-Holland, Netherlands"
+},
+{
+"email": "careers@radiologypartners.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:39",
+"name": "Radiology Partners",
+"domain": "radiologypartners.ai",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@highstreet.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T11:59:55",
+"name": "Highstreet",
+"domain": "highstreet.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@brown.edu",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T12:00:04",
+"name": "Brown & Brown Insurance",
+"domain": "brown.edu",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@brq.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T12:00:23",
+"name": "BRQ",
+"domain": "brq.com",
+"co_source": "himalayas",
+"city": "Brazil"
+},
+{
+"email": "contact@staffvirtual.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T12:00:53",
+"name": "STAFFVIRTUAL",
+"domain": "staffvirtual.com",
+"co_source": "himalayas",
+"city": "Philippines"
+},
+{
+"email": "careers@firstamerican.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T12:00:55",
+"name": "First American",
+"domain": "firstamerican.ai",
+"co_source": "himalayas",
+"city": "United States"
 }
 ]
 }
