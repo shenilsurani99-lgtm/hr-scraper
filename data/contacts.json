@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-30T12:17:58",
+"updated": "2026-12-30T12:32:32",
 "stats": {
 "companies": 56303,
-"waiting_to_search": 1,
+"waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51327
+"with_email": 51328
 },
 "contacts": [
 {
@@ -590626,6 +590626,16 @@
 "domain": "firstamerican.ai",
 "co_source": "himalayas",
 "city": "United States"
+},
+{
+"email": "careers@cybersecuritylink.com.au",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-30T12:19:47",
+"name": "Cybersecurity Link",
+"domain": "cybersecuritylink.com.au",
+"co_source": "wikidata",
+"city": "Melbourne, Australia"
 }
 ]
 }
