@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-30T08:12:51",
+"updated": "2026-12-30T08:27:21",
 "stats": {
-"companies": 56239,
+"companies": 56240,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51265
+"with_email": 51266
 },
 "contacts": [
 {
@@ -589906,6 +589906,16 @@
 "domain": "famulor.io",
 "co_source": "wikidata",
 "city": "Kempten, Germany"
+},
+{
+"email": "investor.relations@volex.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T08:18:51",
+"name": "Volex",
+"domain": "volex.com",
+"co_source": "wikidata",
+"city": "Hampshire, United Kingdom"
 }
 ]
 }
