@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-30T04:36:41",
+"updated": "2026-12-30T04:51:07",
 "stats": {
-"companies": 56237,
+"companies": 56238,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51263
+"with_email": 51264
 },
 "contacts": [
 {
@@ -589876,6 +589876,26 @@
 "domain": "matiks.com",
 "co_source": "wikidata",
 "city": "Bengaluru, India"
+},
+{
+"email": "hr@leadzentechnologies.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2026-12-30T04:37:06",
+"name": "Leadzen Technologies",
+"domain": "leadzentechnologies.com",
+"co_source": "wikidata",
+"city": "India"
+},
+{
+"email": "sri@leadzentechnologies.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-30T04:37:06",
+"name": "Leadzen Technologies",
+"domain": "leadzentechnologies.com",
+"co_source": "wikidata",
+"city": "India"
 }
 ]
 }
