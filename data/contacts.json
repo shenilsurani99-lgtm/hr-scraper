@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-31T14:27:58",
+"updated": "2026-12-31T14:42:27",
 "stats": {
-"companies": 56384,
+"companies": 56385,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51409
+"with_email": 51410
 },
 "contacts": [
 {
@@ -591526,6 +591526,16 @@
 "domain": "overnights.tv",
 "co_source": "wikidata",
 "city": "United Kingdom"
+},
+{
+"email": "careers@jomiconpartners.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-31T14:39:42",
+"name": "Jomicon",
+"domain": "jomiconpartners.com",
+"co_source": "wikidata",
+"city": "Rhineland-Palatinate, Germany"
 }
 ]
 }
