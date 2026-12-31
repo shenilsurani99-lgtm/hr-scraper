@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-31T11:34:39",
+"updated": "2026-12-31T11:49:09",
 "stats": {
-"companies": 56313,
+"companies": 56314,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51338
+"with_email": 51339
 },
 "contacts": [
 {
@@ -590756,6 +590756,16 @@
 "domain": "datadynamicsau.com",
 "co_source": "wikidata",
 "city": "Sydney, Australia"
+},
+{
+"email": "tech@sparrowxpl.com.au",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-31T11:38:08",
+"name": "Sparrow XPL",
+"domain": "sparrowxpl.com.au",
+"co_source": "wikidata",
+"city": "Australia"
 }
 ]
 }
