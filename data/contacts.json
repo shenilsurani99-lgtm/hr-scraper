@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-31T01:30:13",
+"updated": "2026-12-31T01:44:40",
 "stats": {
-"companies": 56312,
+"companies": 56313,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51337
+"with_email": 51338
 },
 "contacts": [
 {
@@ -590746,6 +590746,16 @@
 "domain": "filius-werbetechnik.de",
 "co_source": "wikidata",
 "city": "Frickenhausen, Germany"
+},
+{
+"email": "contact@datadynamicsau.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-31T01:38:40",
+"name": "Data Dynamics Australia",
+"domain": "datadynamicsau.com",
+"co_source": "wikidata",
+"city": "Sydney, Australia"
 }
 ]
 }
