@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-31T01:15:41",
+"updated": "2026-12-31T01:30:13",
 "stats": {
-"companies": 56307,
+"companies": 56312,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51332
+"with_email": 51337
 },
 "contacts": [
 {
@@ -590686,6 +590686,66 @@
 "domain": "pdpl.xyz",
 "co_source": "wikidata",
 "city": "New Delhi, India"
+},
+{
+"email": "buero@sachverstaendiger-haertel.de",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-31T01:18:58",
+"name": "Andreas H\u00e4rtel \u2013 expert for gardening and landscaping",
+"domain": "sachverstaendiger-haertel.de",
+"co_source": "wikidata",
+"city": "Rastatt, Germany"
+},
+{
+"email": "mail@frankfurter-fahnen.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-31T01:19:42",
+"name": "Frankfurter Fahnen Jungmann GmbH",
+"domain": "frankfurter-fahnen.de",
+"co_source": "wikidata",
+"city": "Offenbach am Main, Germany"
+},
+{
+"email": "verkauf@frankfurter-fahnen.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-31T01:19:42",
+"name": "Frankfurter Fahnen Jungmann GmbH",
+"domain": "frankfurter-fahnen.de",
+"co_source": "wikidata",
+"city": "Offenbach am Main, Germany"
+},
+{
+"email": "careers@2nd-home.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-31T01:19:47",
+"name": "2nd home",
+"domain": "2nd-home.io",
+"co_source": "wikidata",
+"city": "Bielefeld, Germany"
+},
+{
+"email": "info@nmmn.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-31T01:19:56",
+"name": "NMMN GmbH",
+"domain": "nmmn.com",
+"co_source": "wikidata",
+"city": "Hamburg, Germany"
+},
+{
+"email": "info@filius-werbetechnik.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-31T01:20:27",
+"name": "Filius Werbe- & Folientechnik",
+"domain": "filius-werbetechnik.de",
+"co_source": "wikidata",
+"city": "Frickenhausen, Germany"
 }
 ]
 }
