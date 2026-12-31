@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-31T14:13:26",
+"updated": "2026-12-31T14:27:58",
 "stats": {
-"companies": 56380,
+"companies": 56384,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51405
+"with_email": 51409
 },
 "contacts": [
 {
@@ -591486,6 +591486,46 @@
 "domain": "mactool.com",
 "co_source": "wikidata",
 "city": "New Delhi, India"
+},
+{
+"email": "concierge@leblanq.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-31T14:18:28",
+"name": "LeBlanq",
+"domain": "leblanq.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@cyberunited.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-31T14:18:50",
+"name": "Cyber United",
+"domain": "cyberunited.co.uk",
+"co_source": "wikidata",
+"city": "Worthing, United Kingdom"
+},
+{
+"email": "careers@iuex.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2026-12-31T14:18:55",
+"name": "IUEX",
+"domain": "iuex.co.uk",
+"co_source": "wikidata",
+"city": "Lewes, United Kingdom"
+},
+{
+"email": "hello@overnights.tv",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-31T14:19:28",
+"name": "Overnights.tv",
+"domain": "overnights.tv",
+"co_source": "wikidata",
+"city": "United Kingdom"
 }
 ]
 }
