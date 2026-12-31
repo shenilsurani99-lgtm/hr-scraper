@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-31T00:32:25",
+"updated": "2026-12-31T00:46:54",
 "stats": {
-"companies": 56305,
+"companies": 56307,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51330
+"with_email": 51332
 },
 "contacts": [
 {
@@ -590666,6 +590666,26 @@
 "domain": "ees-online.de",
 "co_source": "wikidata",
 "city": "Backnang, Germany"
+},
+{
+"email": "hello@snaprabbitindia.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2026-12-31T00:38:21",
+"name": "SnapRabbit India",
+"domain": "snaprabbitindia.com",
+"co_source": "wikidata",
+"city": "Delhi, India"
+},
+{
+"email": "hello@pdpl.xyz",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2026-12-31T00:39:24",
+"name": "Parallax Digital Private Limited",
+"domain": "pdpl.xyz",
+"co_source": "wikidata",
+"city": "New Delhi, India"
 }
 ]
 }
