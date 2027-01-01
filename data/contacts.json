@@ -1,10 +1,10 @@
 {
-"updated": "2027-01-01T13:15:50",
+"updated": "2027-01-01T13:30:15",
 "stats": {
-"companies": 56432,
+"companies": 56437,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51457
+"with_email": 51462
 },
 "contacts": [
 {
@@ -592086,6 +592086,76 @@
 "domain": "linear.io",
 "co_source": "ats:ashby",
 "city": "North America"
+},
+{
+"email": "careers@kindred.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T13:18:34",
+"name": "Kindred",
+"domain": "kindred.io",
+"co_source": "ats:ashby",
+"city": "Remote - US"
+},
+{
+"email": "partnerships@rula.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-01T13:19:13",
+"name": "Rula",
+"domain": "rula.com",
+"co_source": "ats:ashby",
+"city": "Remote - United States"
+},
+{
+"email": "offer.verifications@rula.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-01T13:19:13",
+"name": "Rula",
+"domain": "rula.com",
+"co_source": "ats:ashby",
+"city": "Remote - United States"
+},
+{
+"email": "careers@optery.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T13:20:10",
+"name": "Optery",
+"domain": "optery.com",
+"co_source": "ats:ashby",
+"city": "United States"
+},
+{
+"email": "careers@going.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T13:20:14",
+"name": "Going",
+"domain": "going.com",
+"co_source": "ats:ashby",
+"city": "Remote"
+},
+{
+"email": "business@propel.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T13:20:14",
+"name": "Propel",
+"domain": "propel.io",
+"co_source": "ats:ashby",
+"city": "USA"
+},
+{
+"email": "hello@propel.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T13:20:14",
+"name": "Propel",
+"domain": "propel.io",
+"co_source": "ats:ashby",
+"city": "USA"
 }
 ]
 }
