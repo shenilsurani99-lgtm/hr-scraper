@@ -1,10 +1,10 @@
 {
-"updated": "2027-01-01T12:32:38",
+"updated": "2027-01-01T12:47:04",
 "stats": {
 "companies": 56432,
-"waiting_to_search": 3,
+"waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51454
+"with_email": 51457
 },
 "contacts": [
 {
@@ -592056,6 +592056,36 @@
 "domain": "compound.io",
 "co_source": "ats:ashby",
 "city": "Remote"
+},
+{
+"email": "careers@hirehangar.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T12:34:15",
+"name": "Hirehangar",
+"domain": "hirehangar.com",
+"co_source": "ats:ashby",
+"city": "South Africa"
+},
+{
+"email": "careers@archouse.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T12:34:19",
+"name": "Archouse",
+"domain": "archouse.com",
+"co_source": "ats:ashby",
+"city": "Remote - US"
+},
+{
+"email": "careers@linear.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T12:34:19",
+"name": "Linear",
+"domain": "linear.io",
+"co_source": "ats:ashby",
+"city": "North America"
 }
 ]
 }
