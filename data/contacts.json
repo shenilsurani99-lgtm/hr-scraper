@@ -1,10 +1,10 @@
 {
-"updated": "2027-01-01T11:49:26",
+"updated": "2027-01-01T12:03:47",
 "stats": {
-"companies": 56389,
+"companies": 56427,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51414
+"with_email": 51452
 },
 "contacts": [
 {
@@ -591576,6 +591576,466 @@
 "domain": "gradon.ai",
 "co_source": "yc",
 "city": "San Francisco, CA, USA"
+},
+{
+"email": "help@neuroscale.ai",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-01T11:50:39",
+"name": "Neuroscale AI",
+"domain": "neuroscale.ai",
+"co_source": "remoteok",
+"city": ""
+},
+{
+"email": "careers@nabi.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:51:05",
+"name": "Nabi",
+"domain": "nabi.ai",
+"co_source": "remoteok",
+"city": "Shreveport"
+},
+{
+"email": "careers@fullscript.in",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:51:33",
+"name": "Fullscript",
+"domain": "fullscript.in",
+"co_source": "remoteok",
+"city": "Canada Only"
+},
+{
+"email": "careers@yubico.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:51:41",
+"name": "Yubico Inc.",
+"domain": "yubico.com",
+"co_source": "remoteok",
+"city": "US Only"
+},
+{
+"email": "careers@ritternet.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:54:10",
+"name": "Ritter von Gral GmbH",
+"domain": "ritternet.com",
+"co_source": "arbeitnow",
+"city": "Homeoffice"
+},
+{
+"email": "careers@weride.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:54:15",
+"name": "Weride",
+"domain": "weride.io",
+"co_source": "arbeitnow",
+"city": "Europe"
+},
+{
+"email": "careers@0g.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:54:17",
+"name": "0G",
+"domain": "0g.com",
+"co_source": "arbeitnow",
+"city": "Remote"
+},
+{
+"email": "hello@luminovo.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T11:54:18",
+"name": "Luminovo GmbH",
+"domain": "luminovo.com",
+"co_source": "arbeitnow",
+"city": "\ud83c\uddea\ud83c\uddfa Germany (remote)"
+},
+{
+"email": "marketing@luminovo.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T11:54:18",
+"name": "Luminovo GmbH",
+"domain": "luminovo.com",
+"co_source": "arbeitnow",
+"city": "\ud83c\uddea\ud83c\uddfa Germany (remote)"
+},
+{
+"email": "careers@dewarmte.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:54:24",
+"name": "DeWarmte",
+"domain": "dewarmte.com",
+"co_source": "arbeitnow",
+"city": "D\u00fcsseldorf"
+},
+{
+"email": "na.hr@ecovacs.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2027-01-01T11:54:35",
+"name": "Ecovacs Europe Gmbh",
+"domain": "ecovacs.com",
+"co_source": "arbeitnow",
+"city": "D\u00fcsseldorf"
+},
+{
+"email": "na.career@ecovacs.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2027-01-01T11:54:35",
+"name": "Ecovacs Europe Gmbh",
+"domain": "ecovacs.com",
+"co_source": "arbeitnow",
+"city": "D\u00fcsseldorf"
+},
+{
+"email": "recruiting@certania.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2027-01-01T11:54:41",
+"name": "Certania",
+"domain": "certania.com",
+"co_source": "arbeitnow",
+"city": "M\u00fcnchen"
+},
+{
+"email": "info@certania.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T11:54:41",
+"name": "Certania",
+"domain": "certania.com",
+"co_source": "arbeitnow",
+"city": "M\u00fcnchen"
+},
+{
+"email": "info@edel.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-01T11:55:00",
+"name": "Edel",
+"domain": "edel.com",
+"co_source": "arbeitnow",
+"city": "Hamburg"
+},
+{
+"email": "customerservice@calumet.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-01T11:55:02",
+"name": "Calumet",
+"domain": "calumet.com",
+"co_source": "arbeitnow",
+"city": "Hamburg - Office"
+},
+{
+"email": "technical@calumet.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-01T11:55:02",
+"name": "Calumet",
+"domain": "calumet.com",
+"co_source": "arbeitnow",
+"city": "Hamburg - Office"
+},
+{
+"email": "info@lanch.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-01T11:55:03",
+"name": "LANCH",
+"domain": "lanch.com",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "careers@chrono24.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:55:25",
+"name": "Chrono24",
+"domain": "chrono24.com",
+"co_source": "arbeitnow",
+"city": "Karlsruhe"
+},
+{
+"email": "careers@contabo.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:55:31",
+"name": "Contabo",
+"domain": "contabo.com",
+"co_source": "arbeitnow",
+"city": "Lauterbourg"
+},
+{
+"email": "careers@westwing.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:55:56",
+"name": "Westwing Group SE",
+"domain": "westwing.com",
+"co_source": "arbeitnow",
+"city": "Munich Office"
+},
+{
+"email": "careers@vier.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:00",
+"name": "Vier",
+"domain": "vier.io",
+"co_source": "arbeitnow",
+"city": "Hannover"
+},
+{
+"email": "careers@reos.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:01",
+"name": "reos",
+"domain": "reos.io",
+"co_source": "arbeitnow",
+"city": "K\u00f6ln"
+},
+{
+"email": "careers@tablemedia.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:01",
+"name": "Tablemedia",
+"domain": "tablemedia.com",
+"co_source": "arbeitnow",
+"city": "Berlin"
+},
+{
+"email": "careers@source.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:01",
+"name": "Source",
+"domain": "source.io",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "pr@equativ.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:02",
+"name": "Equativ",
+"domain": "equativ.com",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "careers@omniit.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:02",
+"name": "Omniit",
+"domain": "omniit.com",
+"co_source": "arbeitnow",
+"city": "Germany"
+},
+{
+"email": "careers@quibiq.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:03",
+"name": "Quibiq",
+"domain": "quibiq.com",
+"co_source": "arbeitnow",
+"city": "Hamburg"
+},
+{
+"email": "careers@ahead.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:05",
+"name": "Ahead Gmbh",
+"domain": "ahead.com",
+"co_source": "arbeitnow",
+"city": "Hamburg Office"
+},
+{
+"email": "daten@inovisco.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:21",
+"name": "Inovisco",
+"domain": "inovisco.com",
+"co_source": "arbeitnow",
+"city": "Remote - Leipzig"
+},
+{
+"email": "kampagnen@inovisco.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:21",
+"name": "Inovisco",
+"domain": "inovisco.com",
+"co_source": "arbeitnow",
+"city": "Remote - Leipzig"
+},
+{
+"email": "info@checkmk.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:29",
+"name": "Checkmk GmbH",
+"domain": "checkmk.com",
+"co_source": "arbeitnow",
+"city": "Hybrid"
+},
+{
+"email": "marketing@checkmk.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:29",
+"name": "Checkmk GmbH",
+"domain": "checkmk.com",
+"co_source": "arbeitnow",
+"city": "Hybrid"
+},
+{
+"email": "connect@mujin-corp.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:32",
+"name": "Mujin",
+"domain": "mujin-corp.com",
+"co_source": "arbeitnow",
+"city": "Best, Netherlands"
+},
+{
+"email": "careers@comandai.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:36",
+"name": "Comand Ai",
+"domain": "comandai.com",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "info@signalfisher.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:46",
+"name": "Signalfisher",
+"domain": "signalfisher.com",
+"co_source": "arbeitnow",
+"city": "Z\u00fcrich"
+},
+{
+"email": "careers@rentscape.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:56:46",
+"name": "RENTSCAPE",
+"domain": "rentscape.com",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "hello@athebio.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T11:57:05",
+"name": "Athebio",
+"domain": "athebio.com",
+"co_source": "arbeitnow",
+"city": "Z\u00fcrich"
+},
+{
+"email": "careers@pharmapartners.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:57:06",
+"name": "PharmaPartners",
+"domain": "pharmapartners.co",
+"co_source": "arbeitnow",
+"city": "Oosterhout, Noord-Brabant, Nederland"
+},
+{
+"email": "info-hybeta@normecgroup.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2027-01-01T11:57:07",
+"name": "Normec Foodcare NL",
+"domain": "normecgroup.com",
+"co_source": "arbeitnow",
+"city": "Utrecht, Utrecht, Nederland"
+},
+{
+"email": "contact.abiolab@normecgroup.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T11:57:07",
+"name": "Normec Foodcare NL",
+"domain": "normecgroup.com",
+"co_source": "arbeitnow",
+"city": "Utrecht, Utrecht, Nederland"
+},
+{
+"email": "info@bowatt.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-01T11:57:37",
+"name": "Bowatt",
+"domain": "bowatt.com",
+"co_source": "arbeitnow",
+"city": "Munich"
+},
+{
+"email": "careers@adaption.tech",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-01T11:58:41",
+"name": "Adaption",
+"domain": "adaption.tech",
+"co_source": "arbeitnow",
+"city": "United Kingdom"
+},
+{
+"email": "info@bookboost.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T11:58:45",
+"name": "Bookboost",
+"domain": "bookboost.io",
+"co_source": "arbeitnow",
+"city": "the Netherlands Remote"
+},
+{
+"email": "hello@holies.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T11:58:47",
+"name": "Holies",
+"domain": "holies.com",
+"co_source": "arbeitnow",
+"city": "Amsterdam"
+},
+{
+"email": "business@holies.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T11:58:47",
+"name": "Holies",
+"domain": "holies.com",
+"co_source": "arbeitnow",
+"city": "Amsterdam"
 }
 ]
 }
