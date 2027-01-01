@@ -1,10 +1,10 @@
 {
-"updated": "2027-01-01T09:53:57",
+"updated": "2027-01-01T10:08:32",
 "stats": {
-"companies": 56387,
+"companies": 56389,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51412
+"with_email": 51414
 },
 "contacts": [
 {
@@ -591556,6 +591556,26 @@
 "domain": "allratestoday.com",
 "co_source": "wikidata",
 "city": "London, United Kingdom"
+},
+{
+"email": "contact@archean.bio",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-01T10:04:58",
+"name": "Archean Sciences",
+"domain": "archean.bio",
+"co_source": "yc",
+"city": "Champaign, IL, USA"
+},
+{
+"email": "hello@gradon.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-01T10:06:02",
+"name": "Gradon",
+"domain": "gradon.ai",
+"co_source": "yc",
+"city": "San Francisco, CA, USA"
 }
 ]
 }
