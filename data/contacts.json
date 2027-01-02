@@ -1,10 +1,10 @@
 {
-"updated": "2027-01-02T11:48:05",
+"updated": "2027-01-02T12:02:36",
 "stats": {
-"companies": 56445,
+"companies": 56477,
 "waiting_to_search": 0,
 "no_email": 4750,
-"with_email": 51469
+"with_email": 51501
 },
 "contacts": [
 {
@@ -592246,6 +592246,366 @@
 "domain": "ekomi.de",
 "co_source": "wikidata",
 "city": "Berlin, Germany"
+},
+{
+"email": "hello@wppproduction.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-02T11:53:21",
+"name": "Wppproduction",
+"domain": "wppproduction.com",
+"co_source": "arbeitnow",
+"city": "Hamburg"
+},
+{
+"email": "careers@ecosia.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:53:45",
+"name": "Ecosia",
+"domain": "ecosia.org",
+"co_source": "arbeitnow",
+"city": "Berlin / fully remote"
+},
+{
+"email": "careers@remberg.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:54:18",
+"name": "remberg",
+"domain": "remberg.com",
+"co_source": "arbeitnow",
+"city": "Munich Office"
+},
+{
+"email": "careers@aikidosecurity.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:54:21",
+"name": "Aikido Security",
+"domain": "aikidosecurity.com",
+"co_source": "arbeitnow",
+"city": "Remote job"
+},
+{
+"email": "customercare@innova.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-02T11:54:21",
+"name": "Innova Market Insights",
+"domain": "innova.com",
+"co_source": "arbeitnow",
+"city": "Remote job"
+},
+{
+"email": "careers@daphnethelabel.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:54:24",
+"name": "Daphne Laser Skincare GmbH",
+"domain": "daphnethelabel.com",
+"co_source": "arbeitnow",
+"city": "Munich"
+},
+{
+"email": "careers@machacademy.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:54:26",
+"name": "MACHacademy",
+"domain": "machacademy.com",
+"co_source": "arbeitnow",
+"city": "Osnabr\u00fcck"
+},
+{
+"email": "jobs@kestling.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2027-01-02T11:54:29",
+"name": "Kestling",
+"domain": "kestling.com",
+"co_source": "arbeitnow",
+"city": "F\u00fcllinsdorf"
+},
+{
+"email": "hello@kestling.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-02T11:54:29",
+"name": "Kestling",
+"domain": "kestling.com",
+"co_source": "arbeitnow",
+"city": "F\u00fcllinsdorf"
+},
+{
+"email": "talentops@stackadapt.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2027-01-02T11:54:33",
+"name": "Stackadapt",
+"domain": "stackadapt.com",
+"co_source": "arbeitnow",
+"city": ""
+},
+{
+"email": "careers@stackadapt.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2027-01-02T11:54:33",
+"name": "Stackadapt",
+"domain": "stackadapt.com",
+"co_source": "arbeitnow",
+"city": ""
+},
+{
+"email": "ellie@isometric.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-02T11:55:04",
+"name": "Isometric",
+"domain": "isometric.com",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "lukas@isometric.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-02T11:55:04",
+"name": "Isometric",
+"domain": "isometric.com",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "careers@letly.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:56:00",
+"name": "Letly",
+"domain": "letly.ai",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "careers@anttech.co",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:56:01",
+"name": "Ant-Tech",
+"domain": "anttech.co",
+"co_source": "arbeitnow",
+"city": "Paris"
+},
+{
+"email": "careers@proton.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:56:02",
+"name": "Proton",
+"domain": "proton.io",
+"co_source": "arbeitnow",
+"city": "Geneva, Switzerland, Paris"
+},
+{
+"email": "careers@physicsx.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:56:03",
+"name": "Physicsx",
+"domain": "physicsx.io",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "careers@tem.io",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:56:03",
+"name": "tem",
+"domain": "tem.io",
+"co_source": "arbeitnow",
+"city": "United Kingdom"
+},
+{
+"email": "careers@nous.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:56:09",
+"name": "Nous",
+"domain": "nous.com",
+"co_source": "arbeitnow",
+"city": "Nous HQ"
+},
+{
+"email": "careers@ledger.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:56:10",
+"name": "Ledger",
+"domain": "ledger.com",
+"co_source": "arbeitnow",
+"city": "Paris, France"
+},
+{
+"email": "careers@theflex.ai",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:56:11",
+"name": "The Flex",
+"domain": "theflex.ai",
+"co_source": "arbeitnow",
+"city": "London"
+},
+{
+"email": "hola@avisia.tech",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-02T11:56:12",
+"name": "AVISIA",
+"domain": "avisia.tech",
+"co_source": "arbeitnow",
+"city": "Paris, \u00cele-de-France, France"
+},
+{
+"email": "info@saliencelabs.ai",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-02T11:56:15",
+"name": "Salience Labs",
+"domain": "saliencelabs.ai",
+"co_source": "arbeitnow",
+"city": "Oxford, United Kingdom"
+},
+{
+"email": "info@aphex.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-02T11:56:16",
+"name": "Aphex",
+"domain": "aphex.com",
+"co_source": "arbeitnow",
+"city": "London Office"
+},
+{
+"email": "info@dealhub.io",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-02T11:56:57",
+"name": "DealHub",
+"domain": "dealhub.io",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "mkt.brasil@softtek.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-02T11:57:01",
+"name": "Softtek",
+"domain": "softtek.com",
+"co_source": "himalayas",
+"city": "Brazil"
+},
+{
+"email": "dpo.br@softtek.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-02T11:57:01",
+"name": "Softtek",
+"domain": "softtek.com",
+"co_source": "himalayas",
+"city": "Brazil"
+},
+{
+"email": "careers@pacemate.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:57:50",
+"name": "PaceMate\u2122",
+"domain": "pacemate.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@softgames.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:57:53",
+"name": "SOFTGAMES",
+"domain": "softgames.com",
+"co_source": "arbeitnow",
+"city": "Remote job"
+},
+{
+"email": "careers@techinsights.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:57:54",
+"name": "TechInsights",
+"domain": "techinsights.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@workerbase.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:57:57",
+"name": "Workerbase",
+"domain": "workerbase.com",
+"co_source": "arbeitnow",
+"city": "Munich"
+},
+{
+"email": "hello@patientiq.io",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-02T11:57:58",
+"name": "PatientIQ",
+"domain": "patientiq.io",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@evidencebasedassociates.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:57:58",
+"name": "Evidence Based Associates",
+"domain": "evidencebasedassociates.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@alliantcreditunion.org",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:57:59",
+"name": "Alliant Insurance Services, Inc.",
+"domain": "alliantcreditunion.org",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "careers@netwrix.com",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T11:58:01",
+"name": "Netwrix",
+"domain": "netwrix.com",
+"co_source": "himalayas",
+"city": "United States"
+},
+{
+"email": "compliance@lifestance.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-02T11:58:05",
+"name": "LifeStance Health",
+"domain": "lifestance.com",
+"co_source": "himalayas",
+"city": "United States"
 }
 ]
 }
