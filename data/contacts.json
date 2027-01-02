@@ -1,10 +1,10 @@
 {
-"updated": "2027-01-02T06:31:32",
+"updated": "2027-01-02T06:46:04",
 "stats": {
-"companies": 56443,
+"companies": 56445,
 "waiting_to_search": 0,
 "no_email": 4750,
-"with_email": 51467
+"with_email": 51469
 },
 "contacts": [
 {
@@ -592226,6 +592226,26 @@
 "domain": "chauffeurserviceslondon.co.uk",
 "co_source": "wikidata",
 "city": "London, United Kingdom"
+},
+{
+"email": "careers@humave.de",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T06:39:27",
+"name": "HUMAVE",
+"domain": "humave.de",
+"co_source": "wikidata",
+"city": "D\u00fcsseldorf, Germany"
+},
+{
+"email": "info@ekomi.de",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-02T06:40:04",
+"name": "eKomi",
+"domain": "ekomi.de",
+"co_source": "wikidata",
+"city": "Berlin, Germany"
 }
 ]
 }
