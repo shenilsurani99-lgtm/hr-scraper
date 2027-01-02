@@ -1,10 +1,10 @@
 {
-"updated": "2027-01-02T05:47:43",
+"updated": "2027-01-02T06:02:17",
 "stats": {
-"companies": 56437,
+"companies": 56439,
 "waiting_to_search": 0,
 "no_email": 4749,
-"with_email": 51462
+"with_email": 51464
 },
 "contacts": [
 {
@@ -592156,6 +592156,46 @@
 "domain": "propel.io",
 "co_source": "ats:ashby",
 "city": "USA"
+},
+{
+"email": "careers@hrdyam.com",
+"confidence": 90,
+"source": "crawl",
+"created_at": "2027-01-02T05:58:51",
+"name": "HRDYAM",
+"domain": "hrdyam.com",
+"co_source": "wikidata",
+"city": "Rishikesh, India"
+},
+{
+"email": "hello@hrdyam.com",
+"confidence": 75,
+"source": "crawl",
+"created_at": "2027-01-02T05:58:51",
+"name": "HRDYAM",
+"domain": "hrdyam.com",
+"co_source": "wikidata",
+"city": "Rishikesh, India"
+},
+{
+"email": "contact@mahatharise.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-02T06:00:17",
+"name": "MahathaRise",
+"domain": "mahatharise.com",
+"co_source": "wikidata",
+"city": "Nandyal, India"
+},
+{
+"email": "store@mahatharise.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-02T06:00:17",
+"name": "MahathaRise",
+"domain": "mahatharise.com",
+"co_source": "wikidata",
+"city": "Nandyal, India"
 }
 ]
 }
