@@ -1,10 +1,10 @@
 {
-"updated": "2027-01-02T06:16:40",
+"updated": "2027-01-02T06:31:32",
 "stats": {
-"companies": 56439,
+"companies": 56443,
 "waiting_to_search": 0,
-"no_email": 4749,
-"with_email": 51464
+"no_email": 4750,
+"with_email": 51467
 },
 "contacts": [
 {
@@ -592196,6 +592196,36 @@
 "domain": "mahatharise.com",
 "co_source": "wikidata",
 "city": "Nandyal, India"
+},
+{
+"email": "hello@eagerdragon.com",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-02T06:20:10",
+"name": "Eager Dragon Publishing Ltd",
+"domain": "eagerdragon.com",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "careers@fileminder.co.uk",
+"confidence": 55,
+"source": "crawl",
+"created_at": "2027-01-02T06:20:13",
+"name": "Fileminder Ltd",
+"domain": "fileminder.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
+},
+{
+"email": "info@chauffeurserviceslondon.co.uk",
+"confidence": 50,
+"source": "crawl",
+"created_at": "2027-01-02T06:20:16",
+"name": "Chauffeur Services London",
+"domain": "chauffeurserviceslondon.co.uk",
+"co_source": "wikidata",
+"city": "London, United Kingdom"
 }
 ]
 }
